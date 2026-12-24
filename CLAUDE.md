@@ -23,7 +23,7 @@ Claude loads this file at the start of every session. Follow it without being as
 
 - **Astro 7**: static output, `i18n` with `prefixDefaultLocale` and default `hi`.
 - **React 19 islands**, mainly `RoadmapViewer` and `EligibilityChecker`.
-- **@xyflow/react 13** (React Flow). v13 follows the OS theme through CSS `light-dark()` and has no `colorMode` prop. `global.css` pins it to light.
+- **@xyflow/react 13** (React Flow). v13 themes itself through CSS `light-dark()` and has no `colorMode` prop. `global.css` sets its `color-scheme` from the site theme (`.dark .react-flow`).
 - **Tailwind 4** through `@tailwindcss/vite`. Design tokens live in `src/styles/global.css` under `@theme`.
 - **lucide-react** for all icons. Don't add another icon library.
 - **Zod 4** for schemas, `yaml` for parsing YAML, `marked` for node Markdown.
@@ -65,7 +65,7 @@ src/
   pages/index.astro             redirects to /hi/
   pages/[lang]/index.astro      roadmap index
   pages/[lang]/[roadmap].astro  roadmap page
-  styles/global.css             tokens, React Flow overrides, .node-body, tooltips, animations
+  styles/global.css             tokens, dark palette, React Flow overrides, .node-body, tooltips, animations
 scripts/validate-content.ts     CI content gate
 tests/*.test.ts                 unit tests (node:test)
 public/                         static assets (favicon.svg)
@@ -97,6 +97,11 @@ public/                         static assets (favicon.svg)
 - Use `className` (not `class`) on React components, including lucide icons, inside `.astro` files.
 - Performance budget: keep JS on content pages small, use no web fonts beyond system fonts and Devanagari, and prefer SVG to images.
 - Respect `prefers-reduced-motion`.
+- **Light and dark themes.** `<html class="dark">` is set before first paint from `localStorage['disha:theme']`, falling back to the OS preference. The header Sun/Moon button toggles it.
+  - Dark mode works by **remapping the palette variables** under `.dark` in `global.css`: the zinc scale is inverted and accent tints become translucent washes. Write normal light-mode classes (`bg-white`, `text-zinc-900`, `bg-emerald-50`), and they flip automatically.
+  - If you use a colour shade that isn't remapped yet, add it to the `.dark` block. Use `dark:` classes only when remapping can't express the style (for example the modal backdrop uses `bg-black/…`).
+  - Never hard-code hex colours in components. For SVG or JS styles, use the CSS variables `--edge-*` and `--ring-*`, passed through `style={{…}}`, because SVG attributes don't resolve `var()`.
+  - Check every UI change in both themes.
 
 ## 8. Git workflow (always follow)
 
@@ -143,7 +148,7 @@ The repository's default branch is **`main`**. `main` must always build and pass
 - [ ] On a feature, content, fix or chore branch, not `main`
 - [ ] `validate`, `test`, `check` and `build` all pass
 - [ ] New UI strings exist in both `hi` and `en`
-- [ ] Works at both 375 px and 1280 px wide
+- [ ] Works at both 375 px and 1280 px wide, in light and dark themes
 - [ ] Every new fact has a source, and an unverified one has `verified_on: null`
 - [ ] Tests added or updated for logic changes (eligibility, schema, loaders)
 - [ ] `CHANGELOG.md` entry added under `[Unreleased]`
@@ -162,7 +167,7 @@ The repository's default branch is **`main`**. `main` must always build and pass
   5. Sector maps.
   6. Exam calendar and alerts (V1).
   7. More languages (V1).
-- Not yet: dark mode, accounts, a backend, the AI counsellor (V2).
+- Not yet: accounts, a backend, the AI counsellor (V2).
 
 ## 11. Gotchas
 
