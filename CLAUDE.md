@@ -25,7 +25,7 @@ Claude loads this file at the start of every session. Follow it without being as
 - **React 19 islands**, mainly `RoadmapViewer` and `EligibilityChecker`.
 - **@xyflow/react 13** (React Flow). v13 themes itself through CSS `light-dark()` and has no `colorMode` prop. `global.css` sets its `color-scheme` from the site theme (`.dark .react-flow`).
 - **Tailwind 4** through `@tailwindcss/vite`. Design tokens live in `src/styles/global.css` under `@theme`.
-- **lucide-react** for all icons. Don't add another icon library.
+- **lucide-react** for all UI icons. Brand logos (social links only) come from **simple-icons** (CC0), used at build time in `Footer.astro`. Don't add another icon library.
 - **Zod 4** for schemas, `yaml` for parsing YAML, `marked` for node Markdown.
 - **Node 24.** `.ts` scripts and tests run natively (type stripping), so imports must use the `.ts` extension.
 - OS: Windows. The shells are PowerShell and Git Bash.
@@ -58,6 +58,7 @@ src/
   lib/viewmodel.ts              loaded content -> serialisable props for islands
   lib/eligibility.ts            pure client-side checker (no exam policy hard-coded)
   lib/i18n.ts                   UI strings for hi + en (keys must exist in both)
+  lib/site.ts                   site settings: social profile links (url: null = placeholder)
   lib/icons.ts                  node-type, badge and roadmap-kind -> lucide icon mapping
   components/RoadmapViewer.tsx  map (desktop) / timeline (mobile), toolbar, progress, share
   components/Sheet.tsx          shared drawer/bottom-sheet shell (node details, eligibility)

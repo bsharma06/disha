@@ -60,6 +60,8 @@ const strings = {
     footerDisclaimer:
       'Disha is an independent guide, not a government website. Always confirm dates and eligibility on the official recruitment site before applying.',
     footerNav: 'Explore',
+    followUs: 'Follow us',
+    comingSoon: 'coming soon',
     faqTitle: 'Frequently asked questions',
     themeToggle: 'Switch light / dark theme',
     qual: { '10th': 'Class 10', '12th': 'Class 12', graduate_any: 'Graduate (any)', postgraduate_any: 'Postgraduate' },
@@ -131,6 +133,8 @@ const strings = {
     footerDisclaimer:
       'दिशा एक स्वतंत्र मार्गदर्शिका है, सरकारी वेबसाइट नहीं। आवेदन से पहले तिथियाँ और पात्रता हमेशा आधिकारिक भर्ती साइट पर जाँच लें।',
     footerNav: 'देखें',
+    followUs: 'हमसे जुड़ें',
+    comingSoon: 'जल्द आ रहा है',
     faqTitle: 'अक्सर पूछे जाने वाले प्रश्न',
     themeToggle: 'लाइट / डार्क थीम बदलें',
     qual: { '10th': 'कक्षा 10', '12th': 'कक्षा 12', graduate_any: 'स्नातक (कोई भी)', postgraduate_any: 'स्नातकोत्तर' },

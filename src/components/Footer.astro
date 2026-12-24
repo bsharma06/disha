@@ -1,7 +1,7 @@
 ---
-import { Compass, ShieldCheck, Lock, Languages } from 'lucide-react';
+import { Compass, ShieldCheck, Lock, Languages, LayoutGrid } from 'lucide-react';
 import type { Locale } from '../lib/schema.ts';
-import { listRoadmaps, loadRoadmap } from '../lib/content.ts';
+import { SOCIAL_LINKS } from '../lib/site.ts';
 import { t } from '../lib/i18n.ts';
 
 interface Props {
@@ -10,19 +10,16 @@ interface Props {
 const { locale } = Astro.props;
 const s = t(locale);
 const year = new Date().getFullYear();
-const roadmaps = listRoadmaps().map((slug) => {
-  const g = loadRoadmap(slug).graph;
-  return { slug, title: g.title[locale] ?? g.title.en ?? slug };
-});
 const trust = [
   { icon: ShieldCheck, text: s.footerTrustSources },
   { icon: Lock, text: s.footerTrustPrivacy },
   { icon: Languages, text: s.footerTrustLanguages },
 ];
+const iconBox = 'grid size-9 place-items-center rounded-lg border border-zinc-200 text-zinc-500';
 ---
 
 <footer class="mt-16 border-t border-zinc-100">
-  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-10 sm:px-6 md:grid-cols-[1.4fr_1fr]">
+  <div class="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-10 sm:px-6 md:flex-row md:items-start md:justify-between">
     <div>
       <a href={`/${locale}/`} class="inline-flex items-center gap-2 font-bold tracking-tight">
         <span class="grid size-8 place-items-center rounded-lg bg-zinc-900 text-white">
@@ -42,21 +39,55 @@ const trust = [
         }
       </ul>
     </div>
-    <nav aria-label={s.footerNav}>
-      <h2 class="text-xs font-semibold uppercase tracking-wider text-zinc-400">{s.footerNav}</h2>
-      <ul class="mt-3 space-y-2 text-sm">
-        <li><a href={`/${locale}/`} class="text-zinc-600 hover:text-zinc-900">{s.home}</a></li>
-        {
-          roadmaps.map((r) => (
-            <li>
-              <a href={`/${locale}/${r.slug}`} class="text-zinc-600 hover:text-zinc-900">
-                {r.title}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </nav>
+
+    <div class="flex flex-col gap-5 md:items-end">
+      <a
+        href={`/${locale}/`}
+        class="inline-flex items-center gap-2 self-start rounded-xl border border-zinc-200 px-4 py-2 text-sm font-medium text-zinc-700 transition hover:border-zinc-900 hover:text-zinc-900 md:self-end"
+      >
+        <LayoutGrid size={16} />
+        {s.home}
+      </a>
+      <div>
+        <h2 class="mb-2 text-xs font-semibold uppercase tracking-wider text-zinc-400 md:text-right">{s.followUs}</h2>
+        <ul class="flex flex-wrap gap-2">
+          {
+            SOCIAL_LINKS.map(({ icon, url }) => {
+              const svg = (
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d={icon.path} />
+                </svg>
+              );
+              return (
+                <li>
+                  {url ? (
+                    <a
+                      href={url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={icon.title}
+                      data-tip={icon.title}
+                      class={`${iconBox} transition hover:border-zinc-900 hover:text-zinc-900`}
+                    >
+                      {svg}
+                    </a>
+                  ) : (
+                    <span
+                      role="img"
+                      aria-label={`${icon.title}: ${s.comingSoon}`}
+                      data-tip={`${icon.title} · ${s.comingSoon}`}
+                      class={`${iconBox} cursor-default opacity-50`}
+                    >
+                      {svg}
+                    </span>
+                  )}
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+    </div>
   </div>
   <div class="border-t border-zinc-100">
     <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-5 text-xs text-zinc-400 sm:px-6 md:flex-row md:items-center md:justify-between">
