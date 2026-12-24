@@ -1,5 +1,16 @@
 ---
 title: Graduate (any stream)
+resources:
+  - title: Staff Selection Commission (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Staff_Selection_Commission
+    type: article
+    provider: Wikipedia
+    language: en
+  - title: Staff Selection Commission (Wikipedia, Hindi)
+    url: https://hi.wikipedia.org/wiki/कर्मचारी_चयन_आयोग
+    type: article
+    provider: Wikipedia
+    language: hi
 ---
 SSC CGL is open to anyone with a **bachelor's degree in any discipline** from a recognised university. BA, B.Com, B.Sc and B.Tech graduates all qualify.
 

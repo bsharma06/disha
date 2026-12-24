@@ -24,7 +24,6 @@ import {
   CircleCheckBig,
   SkipForward,
   ExternalLink,
-  Landmark,
   ShieldCheck,
   ShieldExclamationPoint,
   Languages,
@@ -37,6 +36,7 @@ import { t, type Strings } from '../lib/i18n.ts';
 import { TYPE_ICON, TYPE_TINT, BADGE_ICON } from '../lib/icons.ts';
 import type { ExamCycle } from '../lib/schema.ts';
 import Sheet from './Sheet.tsx';
+import Resources from './Resources.tsx';
 import EligibilityChecker from './EligibilityChecker.tsx';
 
 type Status = 'preparing' | 'done' | 'skip';
@@ -328,28 +328,7 @@ function Drawer({
         </a>
       )}
 
-      {node.resources.length > 0 && (
-        <ul className="mt-5 space-y-2">
-          {[...node.resources]
-            .sort((a, b) => Number(b.kind === 'official') - Number(a.kind === 'official'))
-            .map((r) => (
-              <li key={r.url}>
-                <a
-                  href={r.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 rounded-xl border border-zinc-200 p-3 text-sm transition hover:border-zinc-900"
-                >
-                  <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-zinc-100 text-zinc-700">
-                    {r.kind === 'official' ? <Landmark size={16} /> : <ExternalLink size={16} />}
-                  </span>
-                  <span className="min-w-0 flex-1 font-medium text-zinc-800">{r.title}</span>
-                  <ExternalLink size={14} className="text-zinc-400" />
-                </a>
-              </li>
-            ))}
-        </ul>
-      )}
+      <Resources resources={node.resources} s={s} />
     </Sheet>
   );
 }

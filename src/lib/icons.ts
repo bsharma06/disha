@@ -15,9 +15,28 @@ import {
   Route,
   BriefcaseBusiness,
   Building2,
+  CirclePlay,
+  Newspaper,
+  PenLine,
+  BookOpen,
+  FileText as FileTextIcon,
+  Wrench,
+  Smartphone,
   type LucideIcon,
 } from 'lucide-react';
-import type { GraphNode, RoadmapGraph } from './schema.ts';
+import type { GraphNode, RoadmapGraph, ResourceType } from './schema.ts';
+
+export const RESOURCE_ICON: Record<ResourceType, LucideIcon> = {
+  official: Landmark,
+  video: CirclePlay,
+  article: Newspaper,
+  blog: PenLine,
+  course: GraduationCap,
+  book: BookOpen,
+  pdf: FileTextIcon,
+  tool: Wrench,
+  app: Smartphone,
+};
 
 export const TYPE_ICON: Record<GraphNode['type'], LucideIcon> = {
   start: GraduationCap,

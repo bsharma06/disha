@@ -26,6 +26,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - Footer on every page: three trust points (sources, privacy, languages), an "All roadmaps" link, social icons (YouTube, Instagram, WhatsApp, Telegram, X, GitHub; dimmed "coming soon" placeholders until the profiles exist), and a notice that Disha is not a government website.
 - Frequently asked questions below each roadmap: an accordion stored as validated `faq/<locale>.yaml` content, with FAQPage structured data for search engines.
 - Light and dark themes with a Sun/Moon toggle in the header. The choice is remembered on the device, defaults to the system setting, and applies before the page paints, so there's no flash.
+- Collapsible **Free resources** and **Premium resources** sections in each node drawer, below the official links. Resources have a type (video, article, blog, course, book, PDF, tool, app), provider, language, and an optional price and sponsored label. The Premium section appears only when a node has premium items and carries a neutrality note.
 - `CLAUDE.md` with project rules, structure and git workflow. `README.md` with run instructions.
 
 ### Changed
@@ -34,5 +35,6 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - Widened node spacing in the SSC CGL graph for the larger node cards.
 
 ### Content
+- First free resources: the Staff Selection Commission article on English and Hindi Wikipedia, on the SSC CGL "Graduate" node. Both links were checked.
 - SSC CGL roadmap, 2025 cycle (EN/HI): 12 nodes and 4 posts (ASO, Income Tax Inspector, Tax Assistant, Postal Assistant). **All facts are unverified.** They come from the secondary sources cited in PLAN.md and must be checked against the official SSC notice. Post-wise age bands, relaxations, tier patterns and promotion ladders are still to be entered.
 - SSC CGL FAQs (EN/HI), 6 questions. They restate only facts already in the roadmap data, so they are unverified too.
