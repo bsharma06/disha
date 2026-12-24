@@ -39,7 +39,7 @@ export default function Sheet({
   return (
     <div className="fixed inset-0 z-40" role="dialog" aria-modal="true" aria-labelledby={titleId}>
       <div className="anim-fade absolute inset-0 bg-black/20 backdrop-blur-[2px] dark:bg-black/60" onClick={onClose} />
-      <aside className="anim-sheet absolute inset-x-0 bottom-0 flex max-h-[88dvh] flex-col rounded-t-3xl bg-white shadow-2xl md:inset-y-0 md:left-auto md:right-0 md:max-h-none md:w-[440px] md:rounded-none md:rounded-l-3xl">
+      <aside className="anim-sheet absolute inset-x-0 bottom-0 flex max-h-[88dvh] flex-col rounded-t-3xl bg-white shadow-2xl md:inset-y-0 md:left-auto md:right-0 md:max-h-none md:w-[min(560px,92vw)] lg:w-[600px] md:rounded-none md:rounded-l-3xl">
         <div className="mx-auto mt-2.5 h-1 w-10 rounded-full bg-zinc-200 md:hidden" aria-hidden="true" />
         <header className="flex items-start gap-3 px-5 pb-3 pt-4 md:px-6 md:pt-6">
           {icon}

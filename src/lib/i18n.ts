@@ -65,7 +65,6 @@ const strings = {
     themeToggle: 'Switch light / dark theme',
     freeResources: 'Free resources',
     premiumResources: 'Premium resources',
-    noFreeResources: 'No free resources added for this step yet.',
     premiumNote:
       'Paid and optional. Everything you need to decide is free on this page and on official sites. Disha does not rank paid resources above free ones.',
     sponsored: 'Sponsored',
@@ -149,7 +148,6 @@ const strings = {
     themeToggle: 'लाइट / डार्क थीम बदलें',
     freeResources: 'मुफ़्त संसाधन',
     premiumResources: 'प्रीमियम संसाधन',
-    noFreeResources: 'इस चरण के लिए अभी कोई मुफ़्त संसाधन नहीं जोड़ा गया है।',
     premiumNote:
       'सशुल्क और वैकल्पिक। निर्णय के लिए ज़रूरी सारी जानकारी इस पेज और आधिकारिक साइटों पर मुफ़्त है। दिशा सशुल्क संसाधनों को मुफ़्त से ऊपर नहीं रखती।',
     sponsored: 'प्रायोजित',
