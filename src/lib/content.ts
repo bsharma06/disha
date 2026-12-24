@@ -1,0 +1,98 @@
+/**
+ * Loads roadmap content from `content/` at build time. Used by Astro pages and
+ * by `scripts/validate-content.ts`, so both see exactly the same rules.
+ */
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { parse as parseYaml } from 'yaml';
+import { marked } from 'marked';
+import {
+  RoadmapGraphSchema,
+  NodeFrontmatterSchema,
+  ExamCycleSchema,
+  LOCALES,
+  type Locale,
+  type RoadmapGraph,
+  type NodeFrontmatter,
+  type ExamCycle,
+} from './schema.ts';
+
+export const CONTENT_DIR = join(process.cwd(), 'content');
+
+export interface NodeContent extends NodeFrontmatter {
+  id: string;
+  slug: string;
+  html: string;
+}
+
+export interface LoadedRoadmap {
+  graph: RoadmapGraph;
+  /** Node content per locale, keyed by node id. */
+  nodes: Record<Locale, Record<string, NodeContent>>;
+  cycle: ExamCycle | null;
+}
+
+const FILE_RE = /^([a-z0-9-]+)@(n\d+)\.md$/;
+
+function splitFrontmatter(raw: string, file: string): { data: unknown; body: string } {
+  const m = raw.replace(/^\uFEFF/, '').match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+  if (!m) throw new Error(`${file}: missing YAML frontmatter`);
+  return { data: parseYaml(m[1]), body: m[2] };
+}
+
+export function listRoadmaps(): string[] {
+  const dir = join(CONTENT_DIR, 'roadmaps');
+  return existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name) : [];
+}
+
+export function loadExamCycle(ref: string): ExamCycle {
+  const file = join(CONTENT_DIR, 'exams', `${ref}.yaml`);
+  const parsed = ExamCycleSchema.safeParse(parseYaml(readFileSync(file, 'utf8')));
+  if (!parsed.success) throw new Error(`${file}:\n${parsed.error.message}`);
+  return parsed.data;
+}
+
+export function loadRoadmap(slug: string): LoadedRoadmap {
+  const base = join(CONTENT_DIR, 'roadmaps', slug);
+  const graphFile = join(base, 'graph.json');
+  const parsedGraph = RoadmapGraphSchema.safeParse(JSON.parse(readFileSync(graphFile, 'utf8')));
+  if (!parsedGraph.success) throw new Error(`${graphFile}:\n${parsedGraph.error.message}`);
+  const graph = parsedGraph.data;
+  const byId = new Map(graph.nodes.map((n) => [n.id, n]));
+
+  const nodes = {} as LoadedRoadmap['nodes'];
+  for (const locale of LOCALES) {
+    nodes[locale] = {};
+    const dir = join(base, 'nodes', locale);
+    if (!existsSync(dir)) continue;
+    for (const name of readdirSync(dir)) {
+      const file = join(dir, name);
+      const m = name.match(FILE_RE);
+      if (!m) throw new Error(`${file}: file name must be <slug>@<node-id>.md`);
+      const [, fileSlug, id] = m;
+      const node = byId.get(id);
+      if (!node) throw new Error(`${file}: node ${id} is not in graph.json`);
+      if (node.slug !== fileSlug) throw new Error(`${file}: slug "${fileSlug}" does not match graph slug "${node.slug}"`);
+      const { data, body } = splitFrontmatter(readFileSync(file, 'utf8'), file);
+      const fm = NodeFrontmatterSchema.safeParse(data);
+      if (!fm.success) throw new Error(`${file}:\n${fm.error.message}`);
+      nodes[locale][id] = { ...fm.data, id, slug: fileSlug, html: marked.parse(body, { async: false }) };
+    }
+  }
+
+  const cycle = graph.exam_cycle ? loadExamCycle(graph.exam_cycle) : null;
+  if (cycle) {
+    for (const post of cycle.posts) {
+      if (!byId.has(post.node)) throw new Error(`exam cycle ${graph.exam_cycle}: post "${post.name}" points at unknown node ${post.node}`);
+    }
+  }
+  return { graph, nodes, cycle };
+}
+
+/** Node content for a locale, falling back to English so a half-translated roadmap still renders. */
+export function nodeFor(r: LoadedRoadmap, locale: Locale, id: string): (NodeContent & { fallback: boolean }) | null {
+  const own = r.nodes[locale][id];
+  if (own) return { ...own, fallback: false };
+  const en = r.nodes.en[id];
+  return en ? { ...en, fallback: true } : null;
+}

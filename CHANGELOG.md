@@ -1,0 +1,33 @@
+# Changelog
+
+All notable changes to Disha are recorded here.
+
+The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/). Content changes (new roadmaps, new exam cycles, verified facts) are listed under **Content**.
+
+## [Unreleased]
+
+### Added
+- Project scaffold with Astro 7, React 19 islands, React Flow 13, Tailwind 4, Zod 4 and lucide-react.
+- Content model:
+  - `graph.json` per roadmap
+  - `<slug>@<id>.md` node files per language
+  - exam-cycle YAML files with a source, verified-on date and verifier on every fact
+- Zod schemas (`src/lib/schema.ts`) and a content check (`npm run validate`), which runs before every build. `STRICT_VERIFIED=1` turns unverified facts into errors for releases.
+- Hindi-first routes (`/hi/`, `/en/`) with hreflang links and a language switch.
+- Roadmap viewer:
+  - graph map on desktop (canvas sized to the graph)
+  - vertical timeline on mobile
+  - drawer (right-hand on desktop, bottom sheet on mobile)
+  - legend for recommended, alternative and flexible routes
+- Progress tracking per node (not started, preparing, done, skip), stored only on the device, with a progress ring and a reset button.
+- Share button: opens the phone's share sheet, or copies the link on desktop.
+- Client-side eligibility checker: checks qualification and age by category for each post, and gives the age-out date. Unit tests use a synthetic fixture.
+- Roadmap index page with icon cards.
+- `CLAUDE.md` with project rules, structure and git workflow. `README.md` with run instructions.
+
+### Changed
+- Redesigned the UI in a minimal, modern style: zinc palette with a saffron accent, icon-first controls with tooltips and aria-labels, and responsive layouts for 375 px and 1280 px wide screens.
+- Widened node spacing in the SSC CGL graph for the larger node cards.
+
+### Content
+- SSC CGL roadmap, 2025 cycle (EN/HI): 12 nodes and 4 posts (ASO, Income Tax Inspector, Tax Assistant, Postal Assistant). **All facts are unverified.** They come from the secondary sources cited in PLAN.md and must be checked against the official SSC notice. Post-wise age bands, relaxations, tier patterns and promotion ladders are still to be entered.

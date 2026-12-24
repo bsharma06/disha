@@ -1,0 +1,170 @@
+# CLAUDE.md: Disha
+
+Claude loads this file at the start of every session. Follow it without being asked. When the project changes (new folders, commands or conventions), update this file in the same branch.
+
+## 1. What this project is
+
+**Disha** is a free, visual, multilingual "roadmap.sh for Indian careers". It shows Indian job seekers, after Class 12 or after graduation, which jobs exist, how to get there (eligibility, then selection stages, then post, pay level and promotions), and where each path leads.
+
+- The core unit is an **exam or job pathway**, not a skill tree.
+- The site is **Hindi-first, mobile-first, low-data**, and tied to official sources.
+- Full analysis and phased plan: [PLAN.md](PLAN.md). Read the relevant part before designing a new feature.
+- MVP target (PLAN.md §3.2): about 25 roadmaps (EN/HI), an eligibility checker, PWA/offline, shareable images, and progress stored on the device.
+
+## 2. Non-negotiables
+
+1. **Never fabricate facts.** Vacancies, ages, dates, pay, relaxations, exam patterns and NCO codes must come from a cited source. If a value is unknown, leave it `null` and add an editor to-do. Never guess.
+2. **Every fact carries provenance:** `source` URL, `verified_on`, `verified_by`. `verified_on` stays `null` until a human has checked it against the official notification PDF. The UI shows "unverified" for any null.
+3. **Clean-room only.** Don't copy roadmap.sh code, content, editor or visual design assets; its licence forbids reuse. Generic ideas, such as clickable node graphs and legend semantics, are fine. React Flow (MIT) is fine.
+4. **Privacy (DPDP Act).** Many users are minors. The eligibility checker and progress run **client-side only**. No personal data goes to a server, URL or analytics. Get legal review before adding accounts.
+5. **Neutrality.** Sponsors or partners never change eligibility results or ranking.
+
+## 3. Tech stack
+
+- **Astro 7**: static output, `i18n` with `prefixDefaultLocale` and default `hi`.
+- **React 19 islands**, mainly `RoadmapViewer` and `EligibilityChecker`.
+- **@xyflow/react 13** (React Flow). v13 follows the OS theme through CSS `light-dark()` and has no `colorMode` prop. `global.css` pins it to light.
+- **Tailwind 4** through `@tailwindcss/vite`. Design tokens live in `src/styles/global.css` under `@theme`.
+- **lucide-react** for all icons. Don't add another icon library.
+- **Zod 4** for schemas, `yaml` for parsing YAML, `marked` for node Markdown.
+- **Node 24.** `.ts` scripts and tests run natively (type stripping), so imports must use the `.ts` extension.
+- OS: Windows. The shells are PowerShell and Git Bash.
+
+## 4. Commands
+
+```
+npm run dev        # dev server at http://localhost:4321 (redirects to /hi/)
+npm run validate   # content schema and cross-reference check (CI gate)
+npm test           # node:test unit tests in tests/
+npm run check      # astro check (TypeScript + .astro)
+npm run build      # validate + static build to dist/
+STRICT_VERIFIED=1 npm run validate   # release gate: unverified facts become errors
+```
+
+## 5. Directory structure
+
+```
+PLAN.md                         product analysis and roadmap (source of intent)
+CLAUDE.md                       this file
+CHANGELOG.md                    Keep a Changelog; update in every branch (§8a)
+content/                        ALL roadmap content (Git is the CMS)
+  roadmaps/<slug>/graph.json    nodes (id, slug, type, route, badges, nco?, position) + edges
+  roadmaps/<slug>/nodes/<locale>/<node-slug>@<node-id>.md   node text; frontmatter: title, resources[]
+  exams/<exam>/<cycle>.yaml     exam-cycle facts (status, age_ref_date, qualification, vacancies, posts[])
+src/
+  lib/schema.ts                 Zod schemas: the content contract. Change it here first.
+  lib/content.ts                build-time loader + cross-checks (slug/id match, unknown nodes)
+  lib/viewmodel.ts              loaded content -> serialisable props for islands
+  lib/eligibility.ts            pure client-side checker (no exam policy hard-coded)
+  lib/i18n.ts                   UI strings for hi + en (keys must exist in both)
+  lib/icons.ts                  node-type, badge and roadmap-kind -> lucide icon mapping
+  components/RoadmapViewer.tsx  map (desktop) / timeline (mobile), drawer, progress, share
+  components/EligibilityChecker.tsx
+  layouts/Base.astro            header, language switch, hreflang
+  pages/index.astro             redirects to /hi/
+  pages/[lang]/index.astro      roadmap index
+  pages/[lang]/[roadmap].astro  roadmap page
+  styles/global.css             tokens, React Flow overrides, .node-body, tooltips, animations
+scripts/validate-content.ts     CI content gate
+tests/*.test.ts                 unit tests (node:test)
+public/                         static assets (favicon.svg)
+.claude/launch.json             dev-server config for the preview pane
+.claude/settings.json           project settings (mobile-app plugin disabled here)
+```
+
+## 6. Content rules
+
+- **Node IDs** (`n1`, `n2`, …) are permanent once published. Never renumber them. Add new IDs instead.
+- Each node needs an English file (required) and a Hindi file (expected; a missing one is a warning). The file name must be `<slug>@<id>.md`, and the slug must match `graph.json`.
+- `route`: `recommended` | `alternative` | `flexible`. `type`: `start` | `eligibility` | `stage` | `post` | `promotion` | `info`.
+- Badges come only from the enum in `schema.ts`. If you need a new badge, add it to the schema, `i18n.ts` (both languages) and `icons.ts`.
+- **Exam cycles:** create a new YAML file per cycle (for example `2026.yaml`) so history is kept. Never overwrite an old cycle's facts.
+- **Age rules:** enter `min`, `max` and `relax` only as stated in the notification. Combined relaxations (PwBD plus category, ex-servicemen) are not modelled yet; don't fake them.
+- Use `NCO-2015` codes on job and post nodes only when you have the verified code.
+- Hindi should use the terms aspirants actually search for. Keep exam names recognisable, for example "एसएससी सीजीएल".
+- After any content change, run `npm run validate`.
+
+## 7. UI and design conventions
+
+- **Minimal and modern.** Use the zinc neutral palette with one saffron accent (`orange-500/600`), generous whitespace, `rounded-xl` to `rounded-3xl` cards, thin `zinc-200` borders, and soft shadows only on hover.
+- **Icons before text.** Controls are icon buttons, and each one **must** have an `aria-label` and a `data-tip` tooltip. Primary form actions may keep a short text label on mobile.
+- **Responsive on both phone and PC, always.** Test at 375×812 and 1280×800.
+  - Desktop shows the graph map, a right-hand drawer, and a canvas sized to the graph (mouse-wheel zoom off).
+  - Mobile shows the vertical timeline and a bottom sheet with a drag handle. The server render is the timeline (SEO and no-JS).
+- Every UI string goes in `src/lib/i18n.ts` for **both** `hi` and `en`. Never hard-code visible text in components.
+- Islands receive only serialisable props: pass `locale` and call `t(locale)` inside, because functions can't cross the island boundary.
+- Use `className` (not `class`) on React components, including lucide icons, inside `.astro` files.
+- Performance budget: keep JS on content pages small, use no web fonts beyond system fonts and Devanagari, and prefer SVG to images.
+- Respect `prefers-reduced-motion`.
+
+## 8. Git workflow (always follow)
+
+The repository's default branch is **`main`**. `main` must always build and pass every check.
+
+1. **Never commit directly to `main`.** Before starting any work, check the branch (`git status`). If you're on `main`, create a branch first.
+2. **One branch per feature or roadmap**, created from an up-to-date `main`:
+   - `feat/<short-name>`: new feature (for example `feat/pwa-offline`, `feat/exam-alerts`)
+   - `content/<roadmap-slug>`: new or updated roadmap (for example `content/after-12th-science`, `content/ssc-chsl`)
+   - `fix/<short-name>`: bug fix
+   - `chore/<short-name>`: tooling, deps, config, docs (for example `chore/claude-md`)
+3. **Commits:** small and focused, using [Conventional Commits](https://www.conventionalcommits.org/):
+   - `feat(viewer): add share button`
+   - `content(ssc-cgl): add 2026 cycle facts`
+   - `fix(eligibility): correct age boundary on ref date`
+   - `chore(deps): bump astro`, `docs: update CLAUDE.md`, `test: …`, `refactor: …`, `style: …`
+
+   Write the subject in the imperative, at most 72 characters, with no full stop at the end. Use the body for the *why*, and cite sources for content facts.
+4. **Before every commit**, run `npm run validate`, `npm test` and `npm run check`. All must pass. Never skip hooks (`--no-verify`).
+5. **Before merging into `main`**, run `npm run build` successfully, rebase on or merge the latest `main`, and do a quick visual check of affected pages on mobile and desktop.
+6. **Merging:** open a PR if a GitHub remote exists. Otherwise merge locally with `git merge --no-ff <branch>`, so each feature stays visible in history. Delete the branch after merging.
+7. **Never** force-push `main`, rewrite published history, or commit secrets. Keep `.env*`, keys and tokens out of the repo; `.gitignore` already covers `.env*`.
+8. Commit or merge only when the user asks, or when the task they gave clearly includes it. Always confirm before merging into `main` or pushing.
+9. **Changelog:** see §8a. Every branch that changes behaviour, UI or content updates `CHANGELOG.md` before it merges.
+10. For releases, tag `main` with `vMAJOR.MINOR.PATCH` (see §8a).
+
+## 8a. Changelog (always follow)
+
+[CHANGELOG.md](CHANGELOG.md) follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
+
+- **Add your entry in the same branch as the change**, under `## [Unreleased]`. Never write it as a separate follow-up.
+- Sections, in this order: `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed`, `Security`, `Content`. Use **Content** for new or updated roadmaps, new exam cycles and newly verified facts, and say whether facts are verified.
+- Write one line per change, for users, not for Git. Say what changed and why it matters, not the file names. Don't paste commit messages.
+- Skip pure refactors, test-only changes and CI tweaks unless they change behaviour.
+- **On release:**
+  1. Rename `[Unreleased]` to `## [x.y.z] - YYYY-MM-DD` and start a fresh empty `[Unreleased]` above it.
+  2. Bump `version` in `package.json`.
+  3. Commit as `chore(release): vx.y.z`, then tag `vx.y.z` on `main`.
+- Version rules while below 1.0: MINOR for new features or roadmap batches, PATCH for fixes and fact corrections. 1.0.0 is the public MVP launch.
+- Once a GitHub remote exists, add compare links at the bottom (`[Unreleased]: …/compare/vx.y.z...HEAD`).
+
+## 9. Definition of done (any task)
+
+- [ ] On a feature, content, fix or chore branch, not `main`
+- [ ] `validate`, `test`, `check` and `build` all pass
+- [ ] New UI strings exist in both `hi` and `en`
+- [ ] Works at both 375 px and 1280 px wide
+- [ ] Every new fact has a source, and an unverified one has `verified_on: null`
+- [ ] Tests added or updated for logic changes (eligibility, schema, loaders)
+- [ ] `CHANGELOG.md` entry added under `[Unreleased]`
+- [ ] CLAUDE.md, README.md or PLAN.md updated if structure or behaviour changed
+- [ ] Conventional commit(s) written; the user told what is not done or not verified
+
+## 10. Current status and next steps
+
+- Done: scaffold, content model, Zod validation, SSC CGL sample (EN/HI, **all facts unverified**), map, timeline and drawer UI, progress tracking, eligibility checker, minimal redesign.
+- SSC CGL gaps: post-wise age bands, category relaxations, tier patterns and marks, promotion ladders, NCO codes, all to come from the official SSC notice.
+- Next, in the order PLAN.md gives:
+  1. More roadmaps: After 12th (by stream), SSC CHSL, RRB NTPC, IBPS PO/Clerk, UPSC CSE, state police, Agniveer.
+  2. PWA with offline caching.
+  3. Shareable roadmap images for WhatsApp.
+  4. Pagefind search.
+  5. Sector maps.
+  6. Exam calendar and alerts (V1).
+  7. More languages (V1).
+- Not yet: dark mode, accounts, a backend, the AI counsellor (V2).
+
+## 11. Gotchas
+
+- Plugin hooks from Power Platform plugins (mobile-app, power-pages, model-apps) can fire in this project and demand things like `@expo/vector-icons`. They don't apply to this Astro web project. The mobile-app plugin is disabled in `.claude/settings.json`. If another one blocks work, tell the user rather than working around it.
+- React's controlled inputs ignore programmatic value changes when the value is unchanged. Keep this in mind when testing the checker through browser automation.
+- `astro.config.mjs` `site` is a placeholder (`https://disha.example.in`). Replace it before launch, because hreflang URLs depend on it.

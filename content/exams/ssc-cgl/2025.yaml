@@ -1,0 +1,47 @@
+# SSC CGL 2025 cycle facts.
+# Every figure below is copied from PLAN.md, which took it from secondary
+# trackers of the official notice. None has been checked against the official
+# SSC notification PDF yet, so verified_on is null and the site shows an
+# "unverified" banner. An editor must verify on ssc.gov.in before launch.
+exam: ssc-cgl
+cycle: "2025"
+status: result # PLAN.md source [47] reports a revised Tier II result
+age_ref_date: "2025-08-01"
+qualification: [graduate_any]
+vacancies:
+  total: 14582
+  provenance:
+    source: https://niyuktishakha.com/Admit-Cards/SSC-CGL-Recruitment-2025
+    verified_on: null
+    verified_by: null
+posts:
+  # Post-wise age bands are 18-27 / 20-30 / 18-30 / 18-32 per PLAN.md, but the
+  # mapping of band to post is not in PLAN.md, so age stays null until an
+  # editor fills it from the notification.
+  - node: n7
+    name: Assistant Section Officer
+    pay_level: 7
+    age: null
+    provenance: { source: "https://niyuktishakha.com/Admit-Cards/SSC-CGL-Recruitment-2025", verified_on: null, verified_by: null }
+  - node: n8
+    name: Income Tax Inspector
+    pay_level: 7
+    age: null
+    provenance: { source: "https://niyuktishakha.com/Admit-Cards/SSC-CGL-Recruitment-2025", verified_on: null, verified_by: null }
+  - node: n9
+    name: Tax Assistant
+    pay_level: 4
+    age: null
+    provenance: { source: "https://niyuktishakha.com/Admit-Cards/SSC-CGL-Recruitment-2025", verified_on: null, verified_by: null }
+  - node: n10
+    name: Postal Assistant
+    pay_level: 4
+    age: null
+    provenance: { source: "https://niyuktishakha.com/Admit-Cards/SSC-CGL-Recruitment-2025", verified_on: null, verified_by: null }
+provenance:
+  source: https://ssc.gov.in
+  verified_on: null
+  verified_by: null
+notes:
+  - "Post-wise age bands 18-27 / 20-30 / 18-30 / 18-32 as on 1 Aug 2025; band per post still to be entered."
+  - "Some trackers list Level 8 posts (e.g. AAO); confirm against the official vacancy table."

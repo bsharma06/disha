@@ -1,0 +1,159 @@
+{
+  "roadmap": "ssc-cgl",
+  "kind": "exam",
+  "exam_cycle": "ssc-cgl/2025",
+  "title": {
+    "en": "SSC CGL (Combined Graduate Level)",
+    "hi": "एसएससी सीजीएल (संयुक्त स्नातक स्तरीय परीक्षा)"
+  },
+  "summary": {
+    "en": "From graduation to a central government Group B/C post: eligibility, exam stages, posts and pay levels.",
+    "hi": "स्नातक से केंद्र सरकार की ग्रुप B/C नौकरी तक: पात्रता, परीक्षा के चरण, पद और वेतन स्तर।"
+  },
+  "nodes": [
+    {
+      "id": "n1",
+      "slug": "graduate",
+      "type": "start",
+      "badges": [
+        "graduate-only"
+      ],
+      "position": { "x": 345, "y": 0 }
+    },
+    {
+      "id": "n2",
+      "slug": "eligibility",
+      "type": "eligibility",
+      "badges": [
+        "age-capped",
+        "category-relaxation"
+      ],
+      "position": { "x": 345, "y": 120 }
+    },
+    {
+      "id": "n3",
+      "slug": "application",
+      "type": "stage",
+      "position": { "x": 345, "y": 240 }
+    },
+    {
+      "id": "n4",
+      "slug": "tier-1",
+      "type": "stage",
+      "position": { "x": 345, "y": 360 }
+    },
+    {
+      "id": "n5",
+      "slug": "tier-2",
+      "type": "stage",
+      "position": { "x": 345, "y": 480 }
+    },
+    {
+      "id": "n6",
+      "slug": "skill-test-dv",
+      "type": "stage",
+      "position": { "x": 345, "y": 600 }
+    },
+    {
+      "id": "n7",
+      "slug": "assistant-section-officer",
+      "type": "post",
+      "position": { "x": 0, "y": 750 }
+    },
+    {
+      "id": "n8",
+      "slug": "income-tax-inspector",
+      "type": "post",
+      "position": { "x": 230, "y": 750 }
+    },
+    {
+      "id": "n9",
+      "slug": "tax-assistant",
+      "type": "post",
+      "position": { "x": 460, "y": 750 }
+    },
+    {
+      "id": "n10",
+      "slug": "postal-assistant",
+      "type": "post",
+      "position": { "x": 690, "y": 750 }
+    },
+    {
+      "id": "n11",
+      "slug": "promotions",
+      "type": "promotion",
+      "route": "flexible",
+      "position": { "x": 345, "y": 900 }
+    },
+    {
+      "id": "n12",
+      "slug": "other-graduate-exams",
+      "type": "info",
+      "route": "alternative",
+      "position": { "x": 700, "y": 0 }
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "to": "n12",
+      "route": "alternative"
+    },
+    {
+      "from": "n2",
+      "to": "n3"
+    },
+    {
+      "from": "n3",
+      "to": "n4"
+    },
+    {
+      "from": "n4",
+      "to": "n5"
+    },
+    {
+      "from": "n5",
+      "to": "n6"
+    },
+    {
+      "from": "n6",
+      "to": "n7"
+    },
+    {
+      "from": "n6",
+      "to": "n8"
+    },
+    {
+      "from": "n6",
+      "to": "n9"
+    },
+    {
+      "from": "n6",
+      "to": "n10"
+    },
+    {
+      "from": "n7",
+      "to": "n11",
+      "route": "flexible"
+    },
+    {
+      "from": "n8",
+      "to": "n11",
+      "route": "flexible"
+    },
+    {
+      "from": "n9",
+      "to": "n11",
+      "route": "flexible"
+    },
+    {
+      "from": "n10",
+      "to": "n11",
+      "route": "flexible"
+    }
+  ]
+}

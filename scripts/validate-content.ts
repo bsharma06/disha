@@ -1,0 +1,41 @@
+/**
+ * CI gate for content. Run with `npm run validate`.
+ * Fails if any graph, node file or exam-cycle file breaks the schema, if a
+ * node file points at an unknown node, or if a graph node has no English text.
+ * Unverified facts are reported as warnings, not errors, so drafts can merge;
+ * set STRICT_VERIFIED=1 (e.g. on the release branch) to make them errors.
+ */
+import { listRoadmaps, loadRoadmap } from '../src/lib/content.ts';
+import { LOCALES } from '../src/lib/schema.ts';
+
+const strict = process.env.STRICT_VERIFIED === '1';
+const errors: string[] = [];
+const warnings: string[] = [];
+
+for (const slug of listRoadmaps()) {
+  try {
+    const r = loadRoadmap(slug);
+    for (const n of r.graph.nodes) {
+      if (!r.nodes.en[n.id]) errors.push(`${slug}: node ${n.id} (${n.slug}) has no English content file`);
+      for (const loc of LOCALES) {
+        if (loc !== 'en' && !r.nodes[loc][n.id]) warnings.push(`${slug}: node ${n.id} missing ${loc} translation`);
+      }
+    }
+    if (r.cycle) {
+      const unverified = [
+        r.cycle.provenance,
+        r.cycle.vacancies.provenance,
+        ...r.cycle.posts.map((p) => p.provenance),
+      ].filter((p) => !p.verified_on).length;
+      if (unverified) (strict ? errors : warnings).push(`${slug}: ${unverified} unverified fact group(s) in ${r.graph.exam_cycle}`);
+    }
+    console.log(`ok  ${slug} (${r.graph.nodes.length} nodes)`);
+  } catch (e) {
+    errors.push(e instanceof Error ? e.message : String(e));
+  }
+}
+
+for (const w of warnings) console.warn(`warn ${w}`);
+for (const e of errors) console.error(`FAIL ${e}`);
+if (errors.length) process.exit(1);
+console.log(`Content valid${warnings.length ? ` with ${warnings.length} warning(s)` : ''}.`);

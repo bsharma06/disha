@@ -1,0 +1,35 @@
+{
+  "name": "disha",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Disha: free, visual, multilingual career roadmaps for Indian job seekers",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run validate && astro build",
+    "preview": "astro preview",
+    "validate": "node scripts/validate-content.ts",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.11",
+    "@tailwindcss/vite": "^4.3.5",
+    "@xyflow/react": "^13.1.0",
+    "astro": "^7.5.3",
+    "lucide-react": "^1.96.0",
+    "marked": "^18.4.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^6.0.3"
+  }
+}
