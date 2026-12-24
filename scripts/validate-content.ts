@@ -21,6 +21,11 @@ for (const slug of listRoadmaps()) {
         if (loc !== 'en' && !r.nodes[loc][n.id]) warnings.push(`${slug}: node ${n.id} missing ${loc} translation`);
       }
     }
+    for (const loc of LOCALES) {
+      if (loc !== 'en' && r.faq.en.length && !r.faq[loc].length) warnings.push(`${slug}: FAQ missing ${loc} translation`);
+      if (loc !== 'en' && r.faq[loc].length && r.faq[loc].length !== r.faq.en.length)
+        warnings.push(`${slug}: FAQ ${loc} has ${r.faq[loc].length} items, en has ${r.faq.en.length}`);
+    }
     if (r.cycle) {
       const unverified = [
         r.cycle.provenance,

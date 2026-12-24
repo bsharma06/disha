@@ -50,6 +50,7 @@ CHANGELOG.md                    Keep a Changelog; update in every branch (§8a)
 content/                        ALL roadmap content (Git is the CMS)
   roadmaps/<slug>/graph.json    nodes (id, slug, type, route, badges, nco?, position) + edges
   roadmaps/<slug>/nodes/<locale>/<node-slug>@<node-id>.md   node text; frontmatter: title, resources[]
+  roadmaps/<slug>/faq/<locale>.yaml   FAQ list [{q, a(markdown)}]; answers restate only sourced facts
   exams/<exam>/<cycle>.yaml     exam-cycle facts (status, age_ref_date, qualification, vacancies, posts[])
 src/
   lib/schema.ts                 Zod schemas: the content contract. Change it here first.

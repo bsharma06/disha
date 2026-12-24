@@ -71,3 +71,8 @@ body {
 .anim-fade { animation: fade-in 180ms ease-out; }
 @media (min-width: 768px) { .anim-sheet { animation: drawer-in 220ms cubic-bezier(.2,.8,.2,1); } }
 @media (prefers-reduced-motion: reduce) { .anim-sheet, .anim-fade { animation: none; } }
+
+/* FAQ accordion */
+.faq summary::-webkit-details-marker { display: none; }
+.faq[open] .faq-chevron { transform: rotate(180deg); }
+.faq summary:hover { color: var(--color-orange-600); }

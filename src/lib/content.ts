@@ -10,6 +10,7 @@ import {
   RoadmapGraphSchema,
   NodeFrontmatterSchema,
   ExamCycleSchema,
+  FaqFileSchema,
   LOCALES,
   type Locale,
   type RoadmapGraph,
@@ -30,6 +31,36 @@ export interface LoadedRoadmap {
   /** Node content per locale, keyed by node id. */
   nodes: Record<Locale, Record<string, NodeContent>>;
   cycle: ExamCycle | null;
+  /** FAQs per locale (empty when the roadmap has none in that locale). */
+  faq: Record<Locale, FaqEntry[]>;
+}
+
+export interface FaqEntry {
+  q: string;
+  html: string;
+  /** Answer as plain text, for FAQPage structured data. */
+  text: string;
+}
+
+function loadFaq(base: string): Record<Locale, FaqEntry[]> {
+  const out = {} as Record<Locale, FaqEntry[]>;
+  for (const locale of LOCALES) {
+    const file = join(base, 'faq', `${locale}.yaml`);
+    out[locale] = [];
+    if (!existsSync(file)) continue;
+    const parsed = FaqFileSchema.safeParse(parseYaml(readFileSync(file, 'utf8')));
+    if (!parsed.success) throw new Error(`${file}:\n${parsed.error.message}`);
+    out[locale] = parsed.data.map(({ q, a }) => {
+      const html = marked.parse(a, { async: false });
+      return { q, html, text: html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() };
+    });
+  }
+  return out;
+}
+
+/** FAQs for a locale, falling back to English. */
+export function faqFor(r: LoadedRoadmap, locale: Locale): FaqEntry[] {
+  return r.faq[locale].length ? r.faq[locale] : r.faq.en;
 }
 
 const FILE_RE = /^([a-z0-9-]+)@(n\d+)\.md$/;
@@ -86,7 +117,7 @@ export function loadRoadmap(slug: string): LoadedRoadmap {
       if (!byId.has(post.node)) throw new Error(`exam cycle ${graph.exam_cycle}: post "${post.name}" points at unknown node ${post.node}`);
     }
   }
-  return { graph, nodes, cycle };
+  return { graph, nodes, cycle, faq: loadFaq(base) };
 }
 
 /** Node content for a locale, falling back to English so a half-translated roadmap still renders. */

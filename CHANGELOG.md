@@ -24,6 +24,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - Client-side eligibility checker: checks qualification and age by category for each post, and gives the age-out date. Unit tests use a synthetic fixture.
 - Roadmap index page with icon cards.
 - Footer on every page: three trust points (sources, privacy, languages), links to all roadmaps, and a notice that Disha is not a government website.
+- Frequently asked questions below each roadmap: an accordion stored as validated `faq/<locale>.yaml` content, with FAQPage structured data for search engines.
 - `CLAUDE.md` with project rules, structure and git workflow. `README.md` with run instructions.
 
 ### Changed
@@ -32,3 +33,4 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 
 ### Content
 - SSC CGL roadmap, 2025 cycle (EN/HI): 12 nodes and 4 posts (ASO, Income Tax Inspector, Tax Assistant, Postal Assistant). **All facts are unverified.** They come from the secondary sources cited in PLAN.md and must be checked against the official SSC notice. Post-wise age bands, relaxations, tier patterns and promotion ladders are still to be entered.
+- SSC CGL FAQs (EN/HI), 6 questions. They restate only facts already in the roadmap data, so they are unverified too.

@@ -94,6 +94,17 @@ export const NodeFrontmatterSchema = z.object({
 export type NodeFrontmatter = z.infer<typeof NodeFrontmatterSchema>;
 
 /**
+ * `roadmaps/<slug>/faq/<locale>.yaml`: a list of questions with Markdown answers.
+ * Answers may only restate facts that exist (with provenance) in the roadmap's
+ * nodes or exam-cycle file; they are not a place for new figures.
+ */
+export const FaqItemSchema = z.object({
+  q: z.string().min(1),
+  a: z.string().min(1),
+});
+export const FaqFileSchema = z.array(FaqItemSchema).min(1).max(12);
+
+/**
  * Every fact carries provenance. `verified_on` stays null until an editor has
  * checked it against the official notification PDF; the UI shows an
  * "unverified" banner for any null.
