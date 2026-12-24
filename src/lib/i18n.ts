@@ -54,6 +54,12 @@ const strings = {
     unverifiedShort: 'Unverified',
     kinds: { exam: 'Exam', stream: 'After school', 'job-role': 'Job role', sector: 'Sector' },
     nodesCount: (n: number) => `${n} steps`,
+    footerTrustSources: 'Every fact linked to its source',
+    footerTrustPrivacy: 'Your details stay on your device',
+    footerTrustLanguages: 'Hindi and English',
+    footerDisclaimer:
+      'Disha is an independent guide, not a government website. Always confirm dates and eligibility on the official recruitment site before applying.',
+    footerNav: 'Explore',
     qual: { '10th': 'Class 10', '12th': 'Class 12', graduate_any: 'Graduate (any)', postgraduate_any: 'Postgraduate' },
     badges: {
       '12th-pass': '12th pass',
@@ -117,6 +123,12 @@ const strings = {
     unverifiedShort: 'असत्यापित',
     kinds: { exam: 'परीक्षा', stream: 'स्कूल के बाद', 'job-role': 'नौकरी', sector: 'क्षेत्र' },
     nodesCount: (n: number) => `${n} चरण`,
+    footerTrustSources: 'हर जानकारी अपने स्रोत से जुड़ी',
+    footerTrustPrivacy: 'आपकी जानकारी आपके डिवाइस पर ही रहती है',
+    footerTrustLanguages: 'हिन्दी और अंग्रेज़ी',
+    footerDisclaimer:
+      'दिशा एक स्वतंत्र मार्गदर्शिका है, सरकारी वेबसाइट नहीं। आवेदन से पहले तिथियाँ और पात्रता हमेशा आधिकारिक भर्ती साइट पर जाँच लें।',
+    footerNav: 'देखें',
     qual: { '10th': 'कक्षा 10', '12th': 'कक्षा 12', graduate_any: 'स्नातक (कोई भी)', postgraduate_any: 'स्नातकोत्तर' },
     badges: {
       '12th-pass': '12वीं पास',

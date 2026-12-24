@@ -23,6 +23,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - Share button: opens the phone's share sheet, or copies the link on desktop.
 - Client-side eligibility checker: checks qualification and age by category for each post, and gives the age-out date. Unit tests use a synthetic fixture.
 - Roadmap index page with icon cards.
+- Footer on every page: three trust points (sources, privacy, languages), links to all roadmaps, and a notice that Disha is not a government website.
 - `CLAUDE.md` with project rules, structure and git workflow. `README.md` with run instructions.
 
 ### Changed
