@@ -13,7 +13,6 @@ const strings = {
     flexible: 'Order flexible / depends on post',
     close: 'Close',
     officialLinks: 'Official links',
-    otherLinks: 'More resources',
     unverified: 'Not yet verified against the official notification. Check the source before acting on it.',
     verifiedOn: 'Verified on',
     source: 'Source',
@@ -64,6 +63,18 @@ const strings = {
     comingSoon: 'coming soon',
     faqTitle: 'Frequently asked questions',
     themeToggle: 'Switch light / dark theme',
+    freeResources: 'Free resources',
+    premiumResources: 'Premium resources',
+    noFreeResources: 'No free resources added for this step yet.',
+    premiumNote:
+      'Paid and optional. Everything you need to decide is free on this page and on official sites. Disha does not rank paid resources above free ones.',
+    sponsored: 'Sponsored',
+    paid: 'Paid',
+    resourceType: {
+      official: 'Official', video: 'Video', article: 'Article', blog: 'Blog', course: 'Course',
+      book: 'Book', pdf: 'PDF', tool: 'Tool', app: 'App',
+    },
+    resourceLang: { hi: 'Hindi', en: 'English', hinglish: 'Hinglish', other: 'Other language' },
     qual: { '10th': 'Class 10', '12th': 'Class 12', graduate_any: 'Graduate (any)', postgraduate_any: 'Postgraduate' },
     badges: {
       '12th-pass': '12th pass',
@@ -86,7 +97,6 @@ const strings = {
     flexible: 'क्रम लचीला / पद पर निर्भर',
     close: 'बंद करें',
     officialLinks: 'आधिकारिक लिंक',
-    otherLinks: 'और संसाधन',
     unverified: 'आधिकारिक अधिसूचना से अभी सत्यापित नहीं। आगे बढ़ने से पहले स्रोत देखें।',
     verifiedOn: 'सत्यापन तिथि',
     source: 'स्रोत',
@@ -137,6 +147,18 @@ const strings = {
     comingSoon: 'जल्द आ रहा है',
     faqTitle: 'अक्सर पूछे जाने वाले प्रश्न',
     themeToggle: 'लाइट / डार्क थीम बदलें',
+    freeResources: 'मुफ़्त संसाधन',
+    premiumResources: 'प्रीमियम संसाधन',
+    noFreeResources: 'इस चरण के लिए अभी कोई मुफ़्त संसाधन नहीं जोड़ा गया है।',
+    premiumNote:
+      'सशुल्क और वैकल्पिक। निर्णय के लिए ज़रूरी सारी जानकारी इस पेज और आधिकारिक साइटों पर मुफ़्त है। दिशा सशुल्क संसाधनों को मुफ़्त से ऊपर नहीं रखती।',
+    sponsored: 'प्रायोजित',
+    paid: 'सशुल्क',
+    resourceType: {
+      official: 'आधिकारिक', video: 'वीडियो', article: 'लेख', blog: 'ब्लॉग', course: 'कोर्स',
+      book: 'किताब', pdf: 'पीडीएफ़', tool: 'टूल', app: 'ऐप',
+    },
+    resourceLang: { hi: 'हिन्दी', en: 'अंग्रेज़ी', hinglish: 'हिंग्लिश', other: 'अन्य भाषा' },
     qual: { '10th': 'कक्षा 10', '12th': 'कक्षा 12', graduate_any: 'स्नातक (कोई भी)', postgraduate_any: 'स्नातकोत्तर' },
     badges: {
       '12th-pass': '12वीं पास',

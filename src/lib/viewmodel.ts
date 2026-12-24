@@ -3,7 +3,7 @@
  * Runs at build time only.
  */
 import { nodeFor, type LoadedRoadmap } from './content.ts';
-import type { Locale, GraphNode } from './schema.ts';
+import type { Locale, GraphNode, Resource } from './schema.ts';
 
 export interface ViewFact {
   payLevel: number | null;
@@ -14,7 +14,7 @@ export interface ViewFact {
 export interface ViewNode extends Pick<GraphNode, 'id' | 'slug' | 'type' | 'route' | 'badges' | 'position'> {
   title: string;
   html: string;
-  resources: { title: string; url: string; kind: string }[];
+  resources: Resource[];
   fallback: boolean;
   fact: ViewFact | null;
 }

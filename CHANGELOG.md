@@ -26,13 +26,17 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - Footer on every page: three trust points (sources, privacy, languages), an "All roadmaps" link, social icons (YouTube, Instagram, WhatsApp, Telegram, X, GitHub; dimmed "coming soon" placeholders until the profiles exist), and a notice that Disha is not a government website.
 - Frequently asked questions below each roadmap: an accordion stored as validated `faq/<locale>.yaml` content, with FAQPage structured data for search engines.
 - Light and dark themes with a Sun/Moon toggle in the header. The choice is remembered on the device, defaults to the system setting, and applies before the page paints, so there's no flash.
+- Collapsible **Free resources** and **Premium resources** sections in each node drawer, below the official links. Resources have a type (video, article, blog, course, book, PDF, tool, app), provider, language, and an optional price and sponsored label. The Premium section appears only when a node has premium items and carries a neutrality note.
 - `CLAUDE.md` with project rules, structure and git workflow. `README.md` with run instructions.
 
 ### Changed
 - Redesigned the UI in a minimal, modern style: zinc palette with a saffron accent, icon-first controls with tooltips and aria-labels, and responsive layouts for 375 px and 1280 px wide screens.
 - The eligibility checker now opens from a highlighted icon in the roadmap toolbar, in the same drawer or bottom sheet as node details, instead of always taking space at the bottom of the page.
 - Widened node spacing in the SSC CGL graph for the larger node cards.
+- Resource sections in the node drawer start expanded. If you collapse one, the choice is remembered on your device and applies to every node.
 
 ### Content
+- First free resources: the Staff Selection Commission article on English and Hindi Wikipedia, on the SSC CGL "Graduate" node. Both links were checked.
+- More free resources on SSC CGL nodes: official Income Tax Department and India Post websites, and Wikipedia articles (Hindi where available) on the CGL exam, Central Secretariat Service, Income Tax Department, CBDT, India Post and the 7th Pay Commission. Every link was opened and checked.
 - SSC CGL roadmap, 2025 cycle (EN/HI): 12 nodes and 4 posts (ASO, Income Tax Inspector, Tax Assistant, Postal Assistant). **All facts are unverified.** They come from the secondary sources cited in PLAN.md and must be checked against the official SSC notice. Post-wise age bands, relaxations, tier patterns and promotion ladders are still to be entered.
 - SSC CGL FAQs (EN/HI), 6 questions. They restate only facts already in the roadmap data, so they are unverified too.

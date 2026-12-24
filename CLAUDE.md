@@ -61,6 +61,7 @@ src/
   lib/site.ts                   site settings: social profile links (url: null = placeholder)
   lib/icons.ts                  node-type, badge and roadmap-kind -> lucide icon mapping
   components/RoadmapViewer.tsx  map (desktop) / timeline (mobile), toolbar, progress, share
+  components/Resources.tsx      official / Free / Premium resource groups in the node drawer
   components/Sheet.tsx          shared drawer/bottom-sheet shell (node details, eligibility)
   components/EligibilityChecker.tsx   form + results, rendered inside a Sheet from the toolbar icon
   components/Footer.astro       site footer
@@ -87,6 +88,12 @@ public/                         static assets (favicon.svg)
 - **Age rules:** enter `min`, `max` and `relax` only as stated in the notification. Combined relaxations (PwBD plus category, ex-servicemen) are not modelled yet; don't fake them.
 - Use `NCO-2015` codes on job and post nodes only when you have the verified code.
 - Hindi should use the terms aspirants actually search for. Keep exam names recognisable, for example "एसएससी सीजीएल".
+- **Resources** (node frontmatter `resources:`) take these fields: `title`, `url`, `type` (`official|video|article|blog|course|book|pdf|tool|app`), `access` (`free` by default, or `premium`), and optional `provider`, `language` (`hi|en|hinglish|other`), `sponsored` and `price_inr`.
+  - The drawer shows **official links** first and always visible, then a collapsible **Free resources** section, then a collapsible **Premium resources** section that appears only when a node has premium items.
+  - Premium items **require** a `provider`. A `price_inr` must be the provider's published price, never estimated. Free items cannot have a price, and official links are always free.
+  - Paid or affiliate placements set `sponsored: true`. The UI then shows a "Sponsored" label, and premium or sponsored links get `rel="sponsored nofollow"`. Paid items never rank above free ones (PLAN.md §3.6 neutrality).
+  - **Never add a URL you haven't opened.** Check that each link loads and matches its title. Prefer Hindi resources, then Hinglish, then English.
+  - Order within a group follows the file, so put the best resource first.
 - After any content change, run `npm run validate`.
 
 ## 7. UI and design conventions

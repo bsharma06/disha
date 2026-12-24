@@ -79,12 +79,41 @@ export const RoadmapGraphSchema = z
 export type RoadmapGraph = z.infer<typeof RoadmapGraphSchema>;
 export type GraphNode = z.infer<typeof GraphNodeSchema>;
 
-/** A link shown in a node's side panel. Official links are listed first. */
-export const ResourceSchema = z.object({
-  title: z.string().min(1),
-  url: z.url(),
-  kind: z.enum(['official', 'article', 'video', 'tool']),
-});
+/**
+ * A link shown in a node's drawer. The drawer groups them as:
+ *   official links (always visible) -> Free resources -> Premium resources.
+ * To add a paid course or test series later, set `access: premium` and a
+ * `provider`; no code change is needed.
+ */
+export const RESOURCE_TYPES = ['official', 'video', 'article', 'blog', 'course', 'book', 'pdf', 'tool', 'app'] as const;
+export const ResourceTypeSchema = z.enum(RESOURCE_TYPES);
+export type ResourceType = z.infer<typeof ResourceTypeSchema>;
+
+export const ResourceSchema = z
+  .object({
+    title: z.string().min(1),
+    url: z.url(),
+    type: ResourceTypeSchema,
+    /** free = no payment needed; premium = paid (course, test series, coaching, book). */
+    access: z.enum(['free', 'premium']).default('free'),
+    /** Publisher or channel, e.g. a YouTube channel name. Required for premium. */
+    provider: z.string().min(1).optional(),
+    /** Language of the resource itself, which may differ from the page language. */
+    language: z.enum(['hi', 'en', 'hinglish', 'other']).optional(),
+    /** Paid placement or affiliate link; always disclosed in the UI (PLAN.md §3.6). */
+    sponsored: z.boolean().default(false),
+    /** Price exactly as published by the provider, in rupees. Never estimated. */
+    price_inr: z.number().int().positive().optional(),
+  })
+  .superRefine((r, ctx) => {
+    if (r.access === 'premium' && !r.provider)
+      ctx.addIssue({ code: 'custom', message: `premium resource "${r.title}" needs a provider` });
+    if (r.type === 'official' && r.access !== 'free')
+      ctx.addIssue({ code: 'custom', message: `official resource "${r.title}" must be free` });
+    if (r.access === 'free' && r.price_inr != null)
+      ctx.addIssue({ code: 'custom', message: `free resource "${r.title}" cannot have a price` });
+  });
+export type Resource = z.infer<typeof ResourceSchema>;
 
 /** Frontmatter of `nodes/<locale>/<slug>@<id>.md`. */
 export const NodeFrontmatterSchema = z.object({

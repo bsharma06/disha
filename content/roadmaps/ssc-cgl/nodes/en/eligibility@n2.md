@@ -3,7 +3,7 @@ title: Age and category check
 resources:
   - title: Staff Selection Commission (official site)
     url: https://ssc.gov.in
-    kind: official
+    type: official
 ---
 Age limits in SSC CGL are **set post by post**. In the 2025 cycle the bands were 18–27, 20–30, 18–30 and 18–32 years, counted as on 1 August 2025.
 
