@@ -59,8 +59,11 @@ src/
   lib/eligibility.ts            pure client-side checker (no exam policy hard-coded)
   lib/i18n.ts                   UI strings for hi + en (keys must exist in both)
   lib/icons.ts                  node-type, badge and roadmap-kind -> lucide icon mapping
-  components/RoadmapViewer.tsx  map (desktop) / timeline (mobile), drawer, progress, share
-  components/EligibilityChecker.tsx
+  components/RoadmapViewer.tsx  map (desktop) / timeline (mobile), toolbar, progress, share
+  components/Sheet.tsx          shared drawer/bottom-sheet shell (node details, eligibility)
+  components/EligibilityChecker.tsx   form + results, rendered inside a Sheet from the toolbar icon
+  components/Footer.astro       site footer
+  components/FaqSection.astro   FAQ accordion + FAQPage JSON-LD
   layouts/Base.astro            header, language switch, hreflang
   pages/index.astro             redirects to /hi/
   pages/[lang]/index.astro      roadmap index
