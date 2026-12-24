@@ -7,8 +7,6 @@ import {
   CircleCheckBig,
   CircleX,
   CircleQuestionMark,
-  Lock,
-  UserCheck,
   type LucideIcon,
 } from 'lucide-react';
 import { checkCycle, type PostVerdict } from '../lib/eligibility.ts';
@@ -30,7 +28,16 @@ function Label({ icon: Icon, children }: { icon: LucideIcon; children: React.Rea
   );
 }
 
-export default function EligibilityChecker({ cycle, locale }: { cycle: ExamCycle; locale: Locale }) {
+export default function EligibilityChecker({
+  cycle,
+  locale,
+  postTitles = {},
+}: {
+  cycle: ExamCycle;
+  locale: Locale;
+  /** Localised post titles keyed by node id; falls back to the English name in the cycle file. */
+  postTitles?: Record<string, string>;
+}) {
   const s = t(locale);
   const [dob, setDob] = useState('');
   const [category, setCategory] = useState<Category>('GEN');
@@ -58,28 +65,11 @@ export default function EligibilityChecker({ cycle, locale }: { cycle: ExamCycle
         ? { icon: CircleX, label: s.notEligible, tone: 'text-red-600 bg-red-50' }
         : { icon: CircleQuestionMark, label: s.undecided, tone: 'text-amber-600 bg-amber-50' };
 
+  // Rendered inside <Sheet>, which supplies the title, icon and privacy note.
   return (
-    <section
-      className="rounded-3xl border border-zinc-200 p-5 sm:p-8"
-      aria-labelledby="elig-title"
-    >
-      <div className="flex items-start gap-3">
-        <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-zinc-900 text-white">
-          <UserCheck size={22} />
-        </span>
-        <div>
-          <h2 id="elig-title" className="text-xl font-bold tracking-tight text-zinc-900 sm:text-2xl">
-            {s.eligibilityTitle}
-          </h2>
-          <p className="mt-0.5 inline-flex items-center gap-1.5 text-xs text-zinc-500">
-            <Lock size={12} />
-            {s.eligibilityPrivacy}
-          </p>
-        </div>
-      </div>
-
+    <div>
       <form
-        className="mt-6 grid gap-4 sm:grid-cols-[1fr_1fr_1fr_auto] sm:items-end"
+        className="grid gap-4"
         onSubmit={(e) => {
           e.preventDefault();
           if (dob) setResults(checkCycle(cycle, { dob, category, qualification }));
@@ -89,50 +79,51 @@ export default function EligibilityChecker({ cycle, locale }: { cycle: ExamCycle
           <Label icon={CalendarDays}>{s.dob}</Label>
           <input type="date" required value={dob} onChange={(e) => setDob(e.target.value)} className={field} />
         </label>
-        <label className="block">
-          <Label icon={Users}>{s.category}</Label>
-          <select value={category} onChange={(e) => setCategory(e.target.value as Category)} className={field}>
-            {CATEGORIES.map((c) => (
-              <option key={c}>{c}</option>
-            ))}
-          </select>
-        </label>
-        <label className="block">
-          <Label icon={GraduationCap}>{s.qualification}</Label>
-          <select
-            value={qualification}
-            onChange={(e) => setQualification(e.target.value as Qualification)}
-            className={field}
-          >
-            {QUALS.map((q) => (
-              <option key={q} value={q}>
-                {s.qual[q]}
-              </option>
-            ))}
-          </select>
-        </label>
+        <div className="grid grid-cols-2 gap-3">
+          <label className="block">
+            <Label icon={Users}>{s.category}</Label>
+            <select value={category} onChange={(e) => setCategory(e.target.value as Category)} className={field}>
+              {CATEGORIES.map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          </label>
+          <label className="block">
+            <Label icon={GraduationCap}>{s.qualification}</Label>
+            <select
+              value={qualification}
+              onChange={(e) => setQualification(e.target.value as Qualification)}
+              className={field}
+            >
+              {QUALS.map((q) => (
+                <option key={q} value={q}>
+                  {s.qual[q]}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
         <button
           type="submit"
-          aria-label={s.check}
-          className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-zinc-900 px-5 font-medium text-white transition hover:bg-zinc-700 active:scale-[0.98] sm:w-11 sm:px-0"
+          className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-zinc-900 px-5 font-medium text-white transition hover:bg-zinc-700 active:scale-[0.98]"
         >
-          <span className="sm:hidden">{s.check}</span>
+          {s.check}
           <ArrowRight size={18} />
         </button>
       </form>
       <p className="mt-3 text-xs text-zinc-400">{s.combinedRelaxNote}</p>
 
       {results && (
-        <ul className="mt-6 grid gap-2 sm:grid-cols-2" aria-live="polite">
+        <ul className="mt-5 space-y-2" aria-live="polite">
           {results.map((v) => {
             const { icon: Icon, label, tone } = verdict(v);
             return (
-              <li key={v.node} className="anim-fade flex items-start gap-3 rounded-2xl border border-zinc-100 bg-zinc-50/60 p-3.5">
+              <li key={v.node} className="anim-fade flex items-start gap-3 rounded-2xl border border-zinc-100 bg-zinc-50 p-3.5">
                 <span className={`grid size-9 shrink-0 place-items-center rounded-full ${tone}`} title={label}>
                   <Icon size={18} />
                 </span>
                 <div className="min-w-0">
-                  <div className="font-semibold text-zinc-900">{v.name}</div>
+                  <div className="font-semibold text-zinc-900">{postTitles[v.node] ?? v.name}</div>
                   <div className="text-xs font-medium text-zinc-500">{label}</div>
                   <div className="mt-1 text-xs text-zinc-500">{explain(v)}</div>
                 </div>
@@ -141,6 +132,6 @@ export default function EligibilityChecker({ cycle, locale }: { cycle: ExamCycle
           })}
         </ul>
       )}
-    </section>
+    </div>
   );
 }

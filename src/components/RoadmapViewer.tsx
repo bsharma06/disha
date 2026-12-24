@@ -18,7 +18,7 @@ import {
   Info,
   Share2,
   RotateCcw,
-  X,
+  UserCheck,
   Circle,
   Clock,
   CircleCheckBig,
@@ -35,6 +35,9 @@ import type { ViewNode, ViewRoadmap } from '../lib/viewmodel.ts';
 import type { Locale } from '../lib/schema.ts';
 import { t, type Strings } from '../lib/i18n.ts';
 import { TYPE_ICON, TYPE_TINT, BADGE_ICON } from '../lib/icons.ts';
+import type { ExamCycle } from '../lib/schema.ts';
+import Sheet from './Sheet.tsx';
+import EligibilityChecker from './EligibilityChecker.tsx';
 
 type Status = 'preparing' | 'done' | 'skip';
 type Progress = Record<string, Status>;
@@ -251,124 +254,103 @@ function Drawer({
   onClose: () => void;
   s: Strings;
 }) {
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [onClose]);
-
   const current = STATUS_OPTIONS.find((o) => o.value === (status ?? null))!;
 
-  return (
-    <div className="fixed inset-0 z-40" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
-      <div className="anim-fade absolute inset-0 bg-black/20 dark:bg-black/60 backdrop-blur-[2px]" onClick={onClose} />
-      <aside className="anim-sheet absolute inset-x-0 bottom-0 flex max-h-[88dvh] flex-col rounded-t-3xl bg-white shadow-2xl md:inset-y-0 md:left-auto md:right-0 md:max-h-none md:w-[440px] md:rounded-none md:rounded-l-3xl">
-        <div className="mx-auto mt-2.5 h-1 w-10 rounded-full bg-zinc-200 md:hidden" aria-hidden="true" />
-        <header className="flex items-start gap-3 px-5 pb-3 pt-4 md:px-6 md:pt-6">
-          <TypeTile type={node.type} size="lg" />
-          <div className="min-w-0 flex-1">
-            <h2 id="drawer-title" className="text-xl font-bold leading-tight tracking-tight text-zinc-900">
-              {node.title}
-            </h2>
-            <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-              <PayPill node={node} s={s} />
-              <BadgeChips node={node} s={s} />
-            </div>
-          </div>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label={s.close}
-            className="grid size-9 shrink-0 place-items-center rounded-full text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
-          >
-            <X size={20} />
-          </button>
-        </header>
-
-        <div className="flex-1 overflow-y-auto px-5 pb-6 md:px-6">
-          {node.fallback && (
-            <p className="mb-2 inline-flex items-center gap-1.5 text-xs text-zinc-400">
-              <Languages size={13} /> {s.translationFallback}
-            </p>
-          )}
-          <div className="node-body" dangerouslySetInnerHTML={{ __html: node.html }} />
-
-          {node.fact && (
-            <a
-              href={node.fact.source}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`mt-4 flex items-start gap-2.5 rounded-xl p-3 text-xs ${
-                node.fact.verifiedOn ? 'bg-emerald-50 text-emerald-800' : 'bg-amber-50 text-amber-900'
+  const footer = (
+    <div className="flex items-center justify-between gap-3">
+      <div className="text-sm">
+        <div className="font-medium text-zinc-900">{s[current.key] as string}</div>
+        <div className="text-xs text-zinc-400">{s.progressNote}</div>
+      </div>
+      <div className="flex rounded-xl bg-zinc-100 p-1" role="group" aria-label={s.progress}>
+        {STATUS_OPTIONS.map(({ value, icon: Icon, key }) => {
+          const active = (status ?? null) === value;
+          const tint = value ? STATUS_META[value].color : 'text-zinc-500';
+          return (
+            <button
+              key={key}
+              type="button"
+              onClick={() => onStatus(value)}
+              aria-label={s[key] as string}
+              aria-pressed={active}
+              data-tip={s[key] as string}
+              className={`grid size-10 place-items-center rounded-lg transition ${
+                active ? `bg-white shadow-sm ${tint}` : 'text-zinc-400 hover:text-zinc-700'
               }`}
             >
-              {node.fact.verifiedOn ? (
-                <ShieldCheck size={16} className="shrink-0" />
-              ) : (
-                <ShieldExclamationPoint size={16} className="shrink-0" />
-              )}
-              <span className="flex-1">
-                {node.fact.verifiedOn ? `${s.verifiedOn} ${node.fact.verifiedOn}` : s.unverified}
-              </span>
-              <ExternalLink size={14} className="shrink-0 opacity-60" />
-            </a>
-          )}
-
-          {node.resources.length > 0 && (
-            <ul className="mt-5 space-y-2">
-              {[...node.resources]
-                .sort((a, b) => Number(b.kind === 'official') - Number(a.kind === 'official'))
-                .map((r) => (
-                  <li key={r.url}>
-                    <a
-                      href={r.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-3 rounded-xl border border-zinc-200 p-3 text-sm transition hover:border-zinc-900"
-                    >
-                      <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-zinc-100 text-zinc-700">
-                        {r.kind === 'official' ? <Landmark size={16} /> : <ExternalLink size={16} />}
-                      </span>
-                      <span className="min-w-0 flex-1 font-medium text-zinc-800">{r.title}</span>
-                      <ExternalLink size={14} className="text-zinc-400" />
-                    </a>
-                  </li>
-                ))}
-            </ul>
-          )}
-        </div>
-
-        <footer className="border-t border-zinc-100 px-5 py-4 md:px-6" style={{ paddingBottom: 'max(1rem, env(safe-area-inset-bottom))' }}>
-          <div className="flex items-center justify-between gap-3">
-            <div className="text-sm">
-              <div className="font-medium text-zinc-900">{s[current.key] as string}</div>
-              <div className="text-xs text-zinc-400">{s.progressNote}</div>
-            </div>
-            <div className="flex rounded-xl bg-zinc-100 p-1" role="group" aria-label={s.progress}>
-              {STATUS_OPTIONS.map(({ value, icon: Icon, key }) => {
-                const active = (status ?? null) === value;
-                const tint = value ? STATUS_META[value].color : 'text-zinc-500';
-                return (
-                  <button
-                    key={key}
-                    type="button"
-                    onClick={() => onStatus(value)}
-                    aria-label={s[key] as string}
-                    aria-pressed={active}
-                    data-tip={s[key] as string}
-                    className={`grid size-10 place-items-center rounded-lg transition ${
-                      active ? `bg-white shadow-sm ${tint}` : 'text-zinc-400 hover:text-zinc-700'
-                    }`}
-                  >
-                    <Icon size={20} />
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        </footer>
-      </aside>
+              <Icon size={20} />
+            </button>
+          );
+        })}
+      </div>
     </div>
+  );
+
+  return (
+    <Sheet
+      icon={<TypeTile type={node.type} size="lg" />}
+      title={node.title}
+      subtitle={
+        (node.fact?.payLevel != null || node.badges.length > 0) && (
+          <div className="flex flex-wrap items-center gap-1.5">
+            <PayPill node={node} s={s} />
+            <BadgeChips node={node} s={s} />
+          </div>
+        )
+      }
+      closeLabel={s.close}
+      onClose={onClose}
+      footer={footer}
+    >
+      {node.fallback && (
+        <p className="mb-2 inline-flex items-center gap-1.5 text-xs text-zinc-400">
+          <Languages size={13} /> {s.translationFallback}
+        </p>
+      )}
+      <div className="node-body" dangerouslySetInnerHTML={{ __html: node.html }} />
+
+      {node.fact && (
+        <a
+          href={node.fact.source}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`mt-4 flex items-start gap-2.5 rounded-xl p-3 text-xs ${
+            node.fact.verifiedOn ? 'bg-emerald-50 text-emerald-800' : 'bg-amber-50 text-amber-900'
+          }`}
+        >
+          {node.fact.verifiedOn ? (
+            <ShieldCheck size={16} className="shrink-0" />
+          ) : (
+            <ShieldExclamationPoint size={16} className="shrink-0" />
+          )}
+          <span className="flex-1">{node.fact.verifiedOn ? `${s.verifiedOn} ${node.fact.verifiedOn}` : s.unverified}</span>
+          <ExternalLink size={14} className="shrink-0 opacity-60" />
+        </a>
+      )}
+
+      {node.resources.length > 0 && (
+        <ul className="mt-5 space-y-2">
+          {[...node.resources]
+            .sort((a, b) => Number(b.kind === 'official') - Number(a.kind === 'official'))
+            .map((r) => (
+              <li key={r.url}>
+                <a
+                  href={r.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 rounded-xl border border-zinc-200 p-3 text-sm transition hover:border-zinc-900"
+                >
+                  <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-zinc-100 text-zinc-700">
+                    {r.kind === 'official' ? <Landmark size={16} /> : <ExternalLink size={16} />}
+                  </span>
+                  <span className="min-w-0 flex-1 font-medium text-zinc-800">{r.title}</span>
+                  <ExternalLink size={14} className="text-zinc-400" />
+                </a>
+              </li>
+            ))}
+        </ul>
+      )}
+    </Sheet>
   );
 }
 
@@ -447,7 +429,19 @@ function ProgressRing({ value }: { value: number }) {
   );
 }
 
-export default function RoadmapViewer({ roadmap, locale }: { roadmap: ViewRoadmap; locale: Locale }) {
+export default function RoadmapViewer({
+  roadmap,
+  locale,
+  cycle = null,
+}: {
+  roadmap: ViewRoadmap;
+  locale: Locale;
+  /** Exam-cycle facts; when present, the toolbar offers the eligibility checker. */
+  cycle?: ExamCycle | null;
+}) {
+  const [eligibilityOpen, setEligibilityOpen] = useState(false);
+  const closeEligibility = useCallback(() => setEligibilityOpen(false), []);
+  const closeNode = useCallback(() => setSelected(null), []);
   const s = t(locale);
   const { progress, set: setStatus, reset } = useProgress(roadmap.slug);
   const [selected, setSelected] = useState<string | null>(null);
@@ -531,7 +525,10 @@ export default function RoadmapViewer({ roadmap, locale }: { roadmap: ViewRoadma
       <div className="mb-3 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5" aria-live="polite">
           <ProgressRing value={roadmap.nodes.length ? done / roadmap.nodes.length : 0} />
-          <span className="text-sm text-zinc-600">{s.progressOf(done, roadmap.nodes.length)}</span>
+          <span className="hidden text-sm text-zinc-600 sm:inline">{s.progressOf(done, roadmap.nodes.length)}</span>
+          <span className="text-sm font-medium tabular-nums text-zinc-600 sm:hidden" title={s.progressOf(done, roadmap.nodes.length)}>
+            {done}/{roadmap.nodes.length}
+          </span>
         </div>
         <div className="flex items-center gap-1">
           <div className="flex rounded-xl bg-zinc-100 p-1" role="group">
@@ -552,6 +549,18 @@ export default function RoadmapViewer({ roadmap, locale }: { roadmap: ViewRoadma
               </div>
             )}
           </div>
+          {cycle && (
+            <button
+              type="button"
+              onClick={() => setEligibilityOpen(true)}
+              aria-label={s.eligibilityTitle}
+              aria-haspopup="dialog"
+              data-tip={s.eligibilityTitle}
+              className="grid size-9 place-items-center rounded-lg bg-orange-50 text-orange-600 transition hover:bg-orange-100"
+            >
+              <UserCheck size={18} />
+            </button>
+          )}
           <IconButton label={s.share} onClick={share}>
             <Share2 size={18} />
           </IconButton>
@@ -593,12 +602,32 @@ export default function RoadmapViewer({ roadmap, locale }: { roadmap: ViewRoadma
         <Timeline roadmap={roadmap} progress={progress} onOpen={setSelected} s={s} />
       )}
 
+      {cycle && eligibilityOpen && (
+        <Sheet
+          icon={
+            <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-orange-50 text-orange-600">
+              <UserCheck size={22} />
+            </span>
+          }
+          title={s.eligibilityTitle}
+          subtitle={<p className="text-xs text-zinc-500">{s.eligibilityPrivacy}</p>}
+          closeLabel={s.close}
+          onClose={closeEligibility}
+        >
+          <EligibilityChecker
+            cycle={cycle}
+            locale={locale}
+            postTitles={Object.fromEntries(roadmap.nodes.map((n) => [n.id, n.title]))}
+          />
+        </Sheet>
+      )}
+
       {selectedNode && (
         <Drawer
           node={selectedNode}
           status={progress[selectedNode.id]}
           onStatus={(st) => setStatus(selectedNode.id, st)}
-          onClose={() => setSelected(null)}
+          onClose={closeNode}
           s={s}
         />
       )}

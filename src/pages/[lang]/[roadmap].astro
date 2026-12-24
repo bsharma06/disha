@@ -1,7 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
 import RoadmapViewer from '../../components/RoadmapViewer.tsx';
-import EligibilityChecker from '../../components/EligibilityChecker.tsx';
 import { ArrowLeft, CalendarDays, Users, ShieldExclamationPoint, ShieldCheck } from 'lucide-react';
 import { LOCALES, type Locale } from '../../lib/schema.ts';
 import { listRoadmaps, loadRoadmap, faqFor } from '../../lib/content.ts';
@@ -74,15 +73,8 @@ const chip = 'inline-flex items-center gap-1.5 rounded-full border border-zinc-2
     }
   </section>
 
-  <RoadmapViewer client:load roadmap={view} locale={locale} />
+  <RoadmapViewer client:load roadmap={view} locale={locale} cycle={cycle} />
 
   <FaqSection locale={locale} items={faqFor(loaded, locale)} />
 
-  {
-    cycle && (
-      <div class="mt-10 sm:mt-14">
-        <EligibilityChecker client:visible cycle={cycle} locale={locale} />
-      </div>
-    )
-  }
 </Base>
