@@ -4,7 +4,8 @@ import RoadmapViewer from '../../components/RoadmapViewer.tsx';
 import EligibilityChecker from '../../components/EligibilityChecker.tsx';
 import { ArrowLeft, CalendarDays, Users, ShieldExclamationPoint, ShieldCheck } from 'lucide-react';
 import { LOCALES, type Locale } from '../../lib/schema.ts';
-import { listRoadmaps, loadRoadmap } from '../../lib/content.ts';
+import { listRoadmaps, loadRoadmap, faqFor } from '../../lib/content.ts';
+import FaqSection from '../../components/FaqSection.astro';
 import { toView } from '../../lib/viewmodel.ts';
 import { KIND_ICON } from '../../lib/icons.ts';
 import { t } from '../../lib/i18n.ts';
@@ -74,6 +75,8 @@ const chip = 'inline-flex items-center gap-1.5 rounded-full border border-zinc-2
   </section>
 
   <RoadmapViewer client:load roadmap={view} locale={locale} />
+
+  <FaqSection locale={locale} items={faqFor(loaded, locale)} />
 
   {
     cycle && (
