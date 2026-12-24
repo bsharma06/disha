@@ -51,9 +51,9 @@ const STATUS_META: Record<Status, { icon: LucideIcon; color: string }> = {
 };
 
 const EDGE_STYLE: Record<ViewNode['route'], React.CSSProperties> = {
-  recommended: { stroke: '#27272a', strokeWidth: 1.75 },
-  alternative: { stroke: '#8b5cf6', strokeWidth: 1.75, strokeDasharray: '6 5' },
-  flexible: { stroke: '#a1a1aa', strokeWidth: 1.5, strokeDasharray: '2 5' },
+  recommended: { stroke: 'var(--edge-main)', strokeWidth: 1.75 },
+  alternative: { stroke: 'var(--edge-alt)', strokeWidth: 1.75, strokeDasharray: '6 5' },
+  flexible: { stroke: 'var(--edge-flex)', strokeWidth: 1.5, strokeDasharray: '2 5' },
 };
 
 /* ------------------------------------------------------------------ state */
@@ -261,7 +261,7 @@ function Drawer({
 
   return (
     <div className="fixed inset-0 z-40" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
-      <div className="anim-fade absolute inset-0 bg-zinc-900/20 backdrop-blur-[2px]" onClick={onClose} />
+      <div className="anim-fade absolute inset-0 bg-black/20 dark:bg-black/60 backdrop-blur-[2px]" onClick={onClose} />
       <aside className="anim-sheet absolute inset-x-0 bottom-0 flex max-h-[88dvh] flex-col rounded-t-3xl bg-white shadow-2xl md:inset-y-0 md:left-auto md:right-0 md:max-h-none md:w-[440px] md:rounded-none md:rounded-l-3xl">
         <div className="mx-auto mt-2.5 h-1 w-10 rounded-full bg-zinc-200 md:hidden" aria-hidden="true" />
         <header className="flex items-start gap-3 px-5 pb-3 pt-4 md:px-6 md:pt-6">
@@ -431,18 +431,17 @@ function ProgressRing({ value }: { value: number }) {
   const c = 2 * Math.PI * r;
   return (
     <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" className="-rotate-90">
-      <circle cx="18" cy="18" r={r} fill="none" stroke="#f4f4f5" strokeWidth="4" />
+      <circle cx="18" cy="18" r={r} fill="none" strokeWidth="4" style={{ stroke: 'var(--ring-track)' }} />
       <circle
         cx="18"
         cy="18"
         r={r}
         fill="none"
-        stroke="#10b981"
+        style={{ stroke: 'var(--ring-fill)', transition: 'stroke-dashoffset 300ms ease' }}
         strokeWidth="4"
         strokeLinecap="round"
         strokeDasharray={c}
         strokeDashoffset={c * (1 - value)}
-        style={{ transition: 'stroke-dashoffset 300ms ease' }}
       />
     </svg>
   );

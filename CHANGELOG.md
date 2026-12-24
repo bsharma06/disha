@@ -25,6 +25,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - Roadmap index page with icon cards.
 - Footer on every page: three trust points (sources, privacy, languages), links to all roadmaps, and a notice that Disha is not a government website.
 - Frequently asked questions below each roadmap: an accordion stored as validated `faq/<locale>.yaml` content, with FAQPage structured data for search engines.
+- Light and dark themes with a Sun/Moon toggle in the header. The choice is remembered on the device, defaults to the system setting, and applies before the page paints, so there's no flash.
 - `CLAUDE.md` with project rules, structure and git workflow. `README.md` with run instructions.
 
 ### Changed
