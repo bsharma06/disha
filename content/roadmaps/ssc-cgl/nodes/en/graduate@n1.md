@@ -11,6 +11,11 @@ resources:
     type: article
     provider: Wikipedia
     language: hi
+  - title: Combined Graduate Level Examination (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Combined_Graduate_Level_Examination
+    type: article
+    provider: Wikipedia
+    language: en
 ---
 SSC CGL is open to anyone with a **bachelor's degree in any discipline** from a recognised university. BA, B.Com, B.Sc and B.Tech graduates all qualify.
 

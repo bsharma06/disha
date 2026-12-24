@@ -11,6 +11,11 @@ resources:
     type: article
     provider: Wikipedia
     language: en
+  - title: संयुक्त स्नातक स्तरीय परीक्षा (विकिपीडिया)
+    url: https://en.wikipedia.org/wiki/Combined_Graduate_Level_Examination
+    type: article
+    provider: Wikipedia
+    language: en
 ---
 एसएससी सीजीएल के लिए किसी मान्यता प्राप्त विश्वविद्यालय से **किसी भी विषय में स्नातक डिग्री** चाहिए। बीए, बीकॉम, बीएससी या बीटेक, सभी पात्र हैं।
 
