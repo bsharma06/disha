@@ -34,7 +34,7 @@ If the graph names an `exam_cycle`, review that YAML file too: its facts feed th
 
 ## 2. Check every fact against its source
 
-Open each source URL in the browser pane (`mcp__Claude_Browser__*`). If the pane isn't open yet, `navigate` opens it (`tabs_create` fails until then); otherwise work in a tab of your own and close it when done, since the user may be using the others. Read pages with `javascript_tool` returning `document.body.innerText`: `get_page_text` reads only the main content and misses footers, where official sites often put disclaimers that matter. For PDFs without a PDF tool, follow `.claude/skills/draft-roadmap/references/pdf-in-browser.md`, which reads them in memory without downloading.
+Open each source URL in the browser pane (`mcp__Claude_Browser__*`). If the pane isn't open yet, `navigate` opens it (`tabs_create` fails until then); otherwise work in a tab of your own and close it when done, since the user may be using the others. Read pages with `javascript_tool` returning `document.body.innerText`: `get_page_text` reads only the main content and misses footers, where official sites often put disclaimers that matter. Before calling a fact Not in source, also search `document.body.textContent`: some sites keep their admission links in collapsed menus that `innerText` skips. For PDFs without a PDF tool, follow `.claude/skills/draft-roadmap/references/pdf-in-browser.md`, which reads them in memory without downloading.
 
 Go through each node body sentence by sentence and give every factual claim (a number, date, age, mark, pay level, rule, name of a body or post) one verdict:
 
@@ -46,6 +46,12 @@ Go through each node body sentence by sentence and give every factual claim (a n
 | **Missing condition** | True as far as it goes, but the source attaches a condition or limit the page leaves out ("Master's admission" when the source limits it to some disciplines). |
 | **Stale** | The source has moved on (a newer cycle, a changed rule, a moved page). |
 | **Unreachable** | The page won't load or the PDF can't be read. Say what you tried. |
+
+Some judgement calls, so reviews stay consistent:
+
+- **A Hindi or regional-language source** for English text: a faithful translation is Supported.
+- **A node whose facts come from several sites:** the schema allows one `source` per node, so the other sites appear as inline links. That's acceptable if every inline link supports its own line; check each one and list each in the verifier checklist. Report a finding only when a fact has no link at all.
+- **Unreadable source text** behind an editor to-do (an encoded PDF font, a scan): record it under "Editor to-dos" as still unreadable, not as an Unreachable verdict; Unreachable is for facts the page states.
 
 Watch especially for: a fact from one year presented for another; a condition dropped ("for General category" lost); rounding; a rule from one post applied to all; and facts the drafter merged from two sources but cited one.
 

@@ -8,7 +8,7 @@ It has limits, so treat its output with care:
 - PDFs whose fonts use CID encoding give hex or gibberish instead of words. Scanned PDFs (images) give nothing. In both cases, write an editor to-do naming the document.
 - Big PDFs (50+ pages) can freeze the tab if you inflate everything at once. Always use the batched step below, which stops after about 25 seconds and continues on the next call.
 - Keep the text-matching patterns exactly as written. In particular, the `TJ` pattern excludes `(` and `)` from its second branch: without that, one malformed line can make the regex run for minutes, and no time budget can interrupt a running regex. If a call still hangs, close the tab (navigating away may hang too) and open a new one.
-- A hidden Browser pane runs pages in the background, where timers slow down. Show the pane (`mcp__ccd_view__show_pane` with `preview`) before reading a large PDF.
+- A hidden Browser pane runs pages in the background, where timers slow down. If a large PDF stalls, show the pane (`mcp__ccd_view__show_pane` with `preview`), unless you were told to leave the user's view alone; then just run more batches.
 
 ## Step 1: open the site, then load the PDF
 
