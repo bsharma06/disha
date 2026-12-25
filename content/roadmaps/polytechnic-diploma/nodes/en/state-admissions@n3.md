@@ -23,7 +23,7 @@ provenance:
 ---
 Polytechnic admissions are run by **state bodies**, and the process differs: some states hold an entrance exam, others admit on merit. For example:
 
-- **Uttar Pradesh:** the Joint Entrance Examination Council (Polytechnic) conducts **UPJEE (Polytechnic) 2027** ([JEECUP](https://jeecup.admissions.nic.in/)).
+- **Uttar Pradesh:** the Joint Entrance Examination Council (Polytechnic) conducts **UPJEE (Polytechnic)** ([JEECUP](https://jeecup.admissions.nic.in/)).
 - **Haryana:** HSTES says admissions to diploma courses are made on the basis of **inter-se merit of the qualifying examination** ([HSTES](https://hstes.org.in/)).
 - **Bihar:** BCECEB conducts **DCECE** ([BCECEB](https://bceceboard.bihar.gov.in/)).
 - **Maharashtra:** the Directorate of Technical Education runs **Post SSC Diploma** admissions ([DTE Maharashtra](https://dte.maharashtra.gov.in/)).

@@ -9,6 +9,6 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-The diploma is a **3-year** programme, according to AICTE's Approval Process Handbook.
+For students who join after **Class 10**, the diploma in technology is a **3-year** programme, according to AICTE's Approval Process Handbook. Students who join in the second year (see the direct second-year route) study for fewer years.
 
 After it, you can study further (lateral entry into B.Tech) or look for work.
