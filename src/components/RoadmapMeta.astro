@@ -1,0 +1,54 @@
+---
+/**
+ * Trust strip shown under every roadmap title, in the same order on every page:
+ * verification status, then last updated. Both are derived from content and Git;
+ * nothing is typed in by hand.
+ */
+import { ShieldCheck, ShieldExclamationPoint, ShieldHalf, CalendarClock } from 'lucide-react';
+import type { Locale } from '../lib/schema.ts';
+import type { TrustMeta } from '../lib/content.ts';
+import { t } from '../lib/i18n.ts';
+
+interface Props {
+  locale: Locale;
+  meta: TrustMeta;
+  updated: string | null;
+}
+const { locale, meta, updated } = Astro.props;
+const s = t(locale);
+
+const fmt = (iso: string) =>
+  new Intl.DateTimeFormat(locale === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(
+    new Date(`${iso}T00:00:00Z`),
+  );
+
+const { total, verified } = meta.facts;
+const status = total > 0 && verified === total ? 'verified' : verified > 0 ? 'partly' : 'unverified';
+const StatusIcon = status === 'verified' ? ShieldCheck : status === 'partly' ? ShieldHalf : ShieldExclamationPoint;
+const statusText =
+  status === 'verified'
+    ? `${s.metaVerified}${meta.lastVerified ? ` · ${fmt(meta.lastVerified)}` : ''}`
+    : status === 'partly'
+      ? s.metaPartly(verified, total)
+      : s.metaUnverified;
+const statusTone =
+  status === 'verified' ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-amber-200 bg-amber-50 text-amber-800';
+
+const chip = 'inline-flex items-center gap-1.5 rounded-full border border-zinc-200 px-3 py-1 text-sm text-zinc-600';
+---
+
+<div class="mt-5 flex flex-wrap items-center gap-2">
+  <span class={`${chip} ${statusTone}`} data-tip={s.metaVerifyTip} tabindex="0">
+    <StatusIcon size={15} />
+    {statusText}
+  </span>
+
+  {
+    updated && (
+      <span class={chip} data-tip={s.metaUpdatedTip} tabindex="0">
+        <CalendarClock size={15} className="text-zinc-400" />
+        {s.metaUpdated} <time datetime={updated}>{fmt(updated)}</time>
+      </span>
+    )
+  }
+</div>

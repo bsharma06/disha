@@ -162,3 +162,28 @@ export function catalogIssues(catalog: Catalog, published: string[]): string[] {
   for (const slug of published) if (!seenSlug.has(slug)) issues.push(`catalog: roadmap ${slug} is not in any category`);
   return issues;
 }
+
+/* ---------- Trust metadata shown on every roadmap page ---------- */
+
+export interface TrustMeta {
+  /** Fact groups shown on the page (exam-cycle posts and general facts, node provenance). */
+  facts: { total: number; verified: number };
+  /** Latest verified_on among those fact groups, or null if none is verified. */
+  lastVerified: string | null;
+}
+
+/**
+ * Pure summary of how well a roadmap's facts are checked. Vacancy totals are
+ * not shown on the page, so their provenance is not counted here.
+ */
+export function trustMeta(r: LoadedRoadmap): TrustMeta {
+  const groups = [
+    ...(r.cycle ? [r.cycle.provenance, ...r.cycle.posts.map((p) => p.provenance)] : []),
+    ...Object.values(r.nodes.en).flatMap((n) => (n.provenance ? [n.provenance] : [])),
+  ];
+  const verifiedDates = groups.map((g) => g.verified_on).filter((d): d is string => !!d).sort();
+  return {
+    facts: { total: groups.length, verified: verifiedDates.length },
+    lastVerified: verifiedDates.at(-1) ?? null,
+  };
+}
