@@ -1,0 +1,33 @@
+Copyright (c) 2026 Bhoopesh Sharma. All rights reserved.
+
+This repository and everything in it, including the source code, the roadmap
+content (graphs, node text, FAQs, exam-cycle data and the catalog in the
+content/ folder), the design and the text of the website, is proprietary.
+
+No licence is granted to copy, modify, merge, publish, distribute, sublicense,
+sell or create derivative works from any part of this repository, in whole or
+in part, without prior written permission from the copyright holder.
+
+Viewing the source does not grant any rights to use it.
+
+Third-party components
+----------------------
+The following are not covered by the notice above. They remain under their own
+licences, which apply to them as published by their authors:
+
+- Rethink Sans font (public/fonts/rethink-sans/): SIL Open Font License 1.1,
+  see public/fonts/rethink-sans/OFL.txt
+- npm dependencies installed in node_modules/, including Astro, React,
+  React Flow (@xyflow/react), Tailwind CSS, Zod and marked (MIT), lucide-react
+  and yaml (ISC), and simple-icons (CC0 1.0). See each package's own licence
+  file.
+
+Facts shown on the site come from official public sources, which are linked
+from the content. External links are references only and their content
+belongs to its owners.
+
+THE SOFTWARE AND CONTENT ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THIS REPOSITORY.
+
+For permission requests, contact the copyright holder.

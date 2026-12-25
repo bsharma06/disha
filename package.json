@@ -2,6 +2,7 @@
   "name": "disha",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "type": "module",
   "description": "Disha: free, visual, multilingual career roadmaps for Indian job seekers",
   "scripts": {

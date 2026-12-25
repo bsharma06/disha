@@ -45,3 +45,7 @@ scripts/validate-content.ts   CI gate; STRICT_VERIFIED=1 turns unverified facts 
 ## Status of the sample SSC CGL roadmap
 
 All figures come from PLAN.md's secondary-tracker sources and are **unverified**. Still to do before launch: post-wise age bands, category relaxations, tier patterns, promotion ladders and NCO codes, all from the official SSC notice.
+
+## Licence
+
+Copyright (c) 2026 Bhoopesh Sharma. All rights reserved. Disha's code and content are proprietary; see [LICENSE](LICENSE). Third-party parts (the Rethink Sans font and npm dependencies) keep their own licences, which LICENSE lists.

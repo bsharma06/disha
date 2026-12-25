@@ -47,6 +47,7 @@ STRICT_VERIFIED=1 npm run validate   # release gate: unverified facts become err
 PLAN.md                         product analysis and roadmap (source of intent)
 CLAUDE.md                       this file
 CHANGELOG.md                    Keep a Changelog; update in every branch (§8a)
+LICENSE                         all rights reserved (proprietary); lists third-party licences
 content/                        ALL roadmap content (Git is the CMS)
   catalog.yaml                  home-page categories; roadmaps not built yet are "Coming soon" placeholders
   roadmaps/<slug>/graph.json    nodes (id, slug, type, route, badges, nco?, position) + edges
