@@ -1,0 +1,34 @@
+{
+  "roadmap": "ssc-chsl",
+  "kind": "exam",
+  "title": {
+    "en": "SSC CHSL (Combined Higher Secondary Level)",
+    "hi": "एसएससी सीएचएसएल (संयुक्त उच्चतर माध्यमिक स्तर परीक्षा)"
+  },
+  "summary": {
+    "en": "From Class 12 to a central government Group C post (LDC/JSA or Data Entry Operator): eligibility, the two tiers, the skill or typing test, and pay levels.",
+    "hi": "12वीं से केंद्र सरकार की ग्रुप C नौकरी (LDC/JSA या डेटा एंट्री ऑपरेटर) तक: पात्रता, दोनों टियर, स्किल या टाइपिंग टेस्ट, और वेतन स्तर।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12", "type": "start", "badges": ["12th-pass"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "qualification", "type": "eligibility", "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "age-limit", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "tier-1", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "tier-2", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "skill-typing-test", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n7", "slug": "ldc-jsa", "type": "post", "position": { "x": 125, "y": 660 } },
+    { "id": "n8", "slug": "data-entry-operator", "type": "post", "position": { "x": 625, "y": 660 } },
+    { "id": "n9", "slug": "graduates", "type": "info", "route": "flexible", "position": { "x": 750, "y": 0 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3" },
+    { "from": "n1", "to": "n9", "route": "flexible" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n6", "to": "n8" }
+  ]
+}

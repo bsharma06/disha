@@ -80,7 +80,7 @@ tests/*.test.ts                 unit tests (node:test)
 public/                         static assets (favicon.svg, fonts/rethink-sans/ with its OFL licence)
 .claude/launch.json             dev-server config for the preview pane
 .claude/settings.json           project settings (mobile-app plugin disabled here)
-.claude/skills/draft-roadmap/   project skill: research a topic and draft a full roadmap (SKILL.md, scripts/mkroadmap.py, references/spec-template.py)
+.claude/skills/draft-roadmap/   project skill: research a topic and draft a full roadmap (SKILL.md, scripts/mkroadmap.py, references/spec-template.py and pdf-in-browser.md)
 ```
 
 ## 6. Content rules
@@ -177,10 +177,10 @@ The repository's default branch is **`main`**. `main` must always build and pass
 
 ## 10. Current status and next steps
 
-- Done: scaffold, content model, Zod validation, SSC CGL sample (EN/HI, **all facts unverified**), After High School: Science (EN/HI, **all facts unverified**; NEET subject/age rules, NATA eligibility and NDA details still to add), After High School: Commerce (EN/HI, **all facts unverified**; CA Foundation and CSEET eligibility, IPMAT details still to add), After High School: Arts / Humanities (EN/HI, **all facts unverified**; NCHM JEE and NCET eligibility still to add), JEE Main, JEE Advanced and GATE (EN/HI, **all facts unverified**; exam patterns and dates still to add from the bulletins), map, timeline and drawer UI, progress tracking, eligibility checker, minimal redesign.
+- Done: scaffold, content model, Zod validation, SSC CGL sample (EN/HI, **all facts unverified**), After High School: Science (EN/HI, **all facts unverified**; NEET subject/age rules, NATA eligibility and NDA details still to add), After High School: Commerce (EN/HI, **all facts unverified**; CA Foundation and CSEET eligibility, IPMAT details still to add), After High School: Arts / Humanities (EN/HI, **all facts unverified**; NCHM JEE and NCET eligibility still to add), JEE Main, JEE Advanced and GATE (EN/HI, **all facts unverified**; exam patterns and dates still to add from the bulletins), SSC CHSL (EN/HI, **all facts unverified**; DEO skill speed for para 8.1 departments, DEO Grade 'A' pay and promotion ladders still to add), map, timeline and drawer UI, progress tracking, eligibility checker, minimal redesign.
 - SSC CGL gaps: post-wise age bands, category relaxations, tier patterns and marks, promotion ladders, NCO codes, all to come from the official SSC notice.
 - Next, in the order PLAN.md gives:
-  1. More roadmaps: SSC CHSL, RRB NTPC, IBPS PO/Clerk, UPSC CSE, state police, Agniveer.
+  1. More roadmaps: RRB NTPC, IBPS PO/Clerk, UPSC CSE, state police, Agniveer.
   2. PWA with offline caching.
   3. Shareable roadmap images for WhatsApp.
   4. Pagefind search.
