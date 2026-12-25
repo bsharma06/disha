@@ -1,0 +1,17 @@
+# Answers restate only facts already in this roadmap's node files, each of
+# which cites an official source. All are unverified until an editor checks them.
+- q: "Who conducts JEE Main?"
+  a: |
+    The **National Testing Agency (NTA)**, since 2019. CBSE ran it until 2018.
+- q: "Which subjects do I need for B.Tech at NITs?"
+  a: |
+    **Physics and Mathematics** are compulsory, plus one of Chemistry, Biotechnology, Biology or a technical vocational subject.
+- q: "What Class 12 marks do I need?"
+  a: |
+    At least **75%**, or a place in the **top 20 percentile** of your board. For SC/ST candidates it is **65%**.
+- q: "How are seats allotted after JEE Main?"
+  a: |
+    Through **JoSAA** counselling for NITs, IIEST, IIITs and other government-funded technical institutes. CSAB also runs special rounds for the NIT+ system.
+- q: "Can JEE Main get me into an IIT?"
+  a: |
+    Not directly. The top 2,50,000 candidates in the B.E./B.Tech paper can take **JEE (Advanced)**, which is used for IIT admission.
