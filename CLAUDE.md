@@ -80,7 +80,7 @@ tests/*.test.ts                 unit tests (node:test)
 public/                         static assets (favicon.svg, fonts/rethink-sans/ with its OFL licence)
 .claude/launch.json             dev-server config for the preview pane
 .claude/settings.json           project settings (mobile-app plugin disabled here)
-.claude/skills/draft-roadmap/   project skill: research a topic and draft a full roadmap (SKILL.md, scripts/mkroadmap.py, references/spec-template.py)
+.claude/skills/draft-roadmap/   project skill: research a topic and draft a full roadmap (SKILL.md, scripts/mkroadmap.py, references/spec-template.py and pdf-in-browser.md)
 ```
 
 ## 6. Content rules
