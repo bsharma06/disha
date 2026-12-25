@@ -7,6 +7,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 ## [Unreleased]
 
 ### Added
+- Licence: Disha's code and content are proprietary (all rights reserved). Third-party parts keep their own licences.
 - Home page groups roadmaps into collapsible categories (After High School, Engineering, Medical, Architecture & Design, Law, Commerce & Management, Government jobs, Banking, Civil Services, Defence & Police, Teaching). Categories with a live roadmap start open. Planned roadmaps show as "Coming soon" so visitors can see what is on the way.
 - Project scaffold with Astro 7, React 19 islands, React Flow 13, Tailwind 4, Zod 4 and lucide-react.
 - Content model:
