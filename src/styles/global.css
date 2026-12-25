@@ -1,8 +1,19 @@
 @import 'tailwindcss';
 
+/* Rethink Sans (SIL OFL 1.1, licence in public/fonts/rethink-sans/OFL.txt).
+   One variable file covers weights 400-800. It has no Devanagari, so Hindi
+   text falls through to the system Devanagari fonts in --font-sans. */
+@font-face {
+  font-family: 'Rethink Sans';
+  src: url('/fonts/rethink-sans/RethinkSans-Variable.ttf') format('truetype');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Design tokens: neutral zinc base, one saffron accent. */
 @theme {
-  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif;
+  --font-sans: 'Rethink Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif;
   --color-accent: #f97316;
   --color-accent-soft: #fff7ed;
   --radius-card: 14px;

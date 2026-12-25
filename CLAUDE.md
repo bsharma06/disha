@@ -74,7 +74,7 @@ src/
   styles/global.css             tokens, dark palette, React Flow overrides, .node-body, tooltips, animations
 scripts/validate-content.ts     CI content gate
 tests/*.test.ts                 unit tests (node:test)
-public/                         static assets (favicon.svg)
+public/                         static assets (favicon.svg, fonts/rethink-sans/ with its OFL licence)
 .claude/launch.json             dev-server config for the preview pane
 .claude/settings.json           project settings (mobile-app plugin disabled here)
 ```
@@ -108,7 +108,7 @@ public/                         static assets (favicon.svg)
 - Every UI string goes in `src/lib/i18n.ts` for **both** `hi` and `en`. Never hard-code visible text in components.
 - Islands receive only serialisable props: pass `locale` and call `t(locale)` inside, because functions can't cross the island boundary.
 - Use `className` (not `class`) on React components, including lucide icons, inside `.astro` files.
-- Performance budget: keep JS on content pages small, use no web fonts beyond system fonts and Devanagari, and prefer SVG to images.
+- Performance budget: keep JS on content pages small, and prefer SVG to images. The only web font is **Rethink Sans** (self-hosted variable font, SIL OFL; keep `OFL.txt` next to it). It has no Devanagari, so Hindi falls back to the system Devanagari fonts in `--font-sans`. Don't add more web fonts or load fonts from a CDN; if the font file ever changes, convert it to WOFF2 to save bytes.
 - Respect `prefers-reduced-motion`.
 - **Light and dark themes.** `<html class="dark">` is set before first paint from `localStorage['disha:theme']`, falling back to the OS preference. The header Sun/Moon button toggles it.
   - Dark mode works by **remapping the palette variables** under `.dark` in `global.css`: the zinc scale is inverted and accent tints become translucent washes. Write normal light-mode classes (`bg-white`, `text-zinc-900`, `bg-emerald-50`), and they flip automatically.

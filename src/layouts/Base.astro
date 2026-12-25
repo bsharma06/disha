@@ -38,6 +38,7 @@ const other: Locale = locale === 'hi' ? 'en' : 'hi';
     <meta name="description" content={description} />
     {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(l), Astro.site)} />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/rethink-sans/RethinkSans-Variable.ttf" as="font" type="font/ttf" crossorigin />
   </head>
   <body class="min-h-dvh">
     <header class="sticky top-0 z-30 border-b border-zinc-100 bg-white/80 backdrop-blur-md">
