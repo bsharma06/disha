@@ -27,6 +27,8 @@ for (const slug of listRoadmaps()) {
       if (loc !== 'en' && r.faq[loc].length && r.faq[loc].length !== r.faq.en.length)
         warnings.push(`${slug}: FAQ ${loc} has ${r.faq[loc].length} items, en has ${r.faq.en.length}`);
     }
+    const unverifiedNodes = Object.values(r.nodes.en).filter((n) => n.provenance && !n.provenance.verified_on).length;
+    if (unverifiedNodes) (strict ? errors : warnings).push(`${slug}: ${unverifiedNodes} node(s) with unverified provenance`);
     if (r.cycle) {
       const unverified = [
         r.cycle.provenance,

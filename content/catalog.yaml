@@ -1,7 +1,8 @@
 # Home-page catalog: categories and the roadmaps listed under each.
 #
-# - A `slug` that matches a folder in content/roadmaps/ is live: its title and
-#   summary come from that roadmap's graph.json, so leave `title` out.
+# - A `slug` that matches a folder in content/roadmaps/ is live: its summary and
+#   default title come from graph.json. An optional `title` here overrides the
+#   card label only (e.g. "Science" inside the After High School category).
 # - Any other slug is a "Coming soon" placeholder and needs a title in every
 #   locale. Keep the slug when the roadmap is built later, so links stay stable.
 # - Names only. Do not put facts (dates, vacancies, eligibility) here.
