@@ -22,9 +22,18 @@ import {
   FileText as FileTextIcon,
   Wrench,
   Smartphone,
+  Cpu,
+  Stethoscope,
+  DraftingCompass,
+  Scale,
+  Calculator,
+  Train,
+  Banknote,
+  Shield,
+  Presentation,
   type LucideIcon,
 } from 'lucide-react';
-import type { GraphNode, RoadmapGraph, ResourceType } from './schema.ts';
+import type { GraphNode, RoadmapGraph, ResourceType, CategoryId } from './schema.ts';
 
 export const RESOURCE_ICON: Record<ResourceType, LucideIcon> = {
   official: Landmark,
@@ -71,4 +80,18 @@ export const KIND_ICON: Record<RoadmapGraph['kind'], LucideIcon> = {
   stream: Route,
   'job-role': BriefcaseBusiness,
   sector: Building2,
+};
+
+export const CATEGORY_ICON: Record<CategoryId, LucideIcon> = {
+  'after-12th': School,
+  engineering: Cpu,
+  medical: Stethoscope,
+  'architecture-design': DraftingCompass,
+  law: Scale,
+  'commerce-management': Calculator,
+  'government-jobs': Train,
+  banking: Banknote,
+  'civil-services': Landmark,
+  'defence-police': Shield,
+  teaching: Presentation,
 };

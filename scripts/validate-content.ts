@@ -1,11 +1,12 @@
 /**
  * CI gate for content. Run with `npm run validate`.
  * Fails if any graph, node file or exam-cycle file breaks the schema, if a
- * node file points at an unknown node, or if a graph node has no English text.
+ * node file points at an unknown node, if a graph node has no English text, or
+ * if content/catalog.yaml is invalid or leaves a published roadmap out.
  * Unverified facts are reported as warnings, not errors, so drafts can merge;
  * set STRICT_VERIFIED=1 (e.g. on the release branch) to make them errors.
  */
-import { listRoadmaps, loadRoadmap } from '../src/lib/content.ts';
+import { listRoadmaps, loadRoadmap, loadCatalog, catalogIssues } from '../src/lib/content.ts';
 import { LOCALES } from '../src/lib/schema.ts';
 
 const strict = process.env.STRICT_VERIFIED === '1';
@@ -38,6 +39,15 @@ for (const slug of listRoadmaps()) {
   } catch (e) {
     errors.push(e instanceof Error ? e.message : String(e));
   }
+}
+
+try {
+  const catalog = loadCatalog();
+  errors.push(...catalogIssues(catalog, listRoadmaps()));
+  const n = catalog.categories.reduce((a, c) => a + c.roadmaps.length, 0);
+  console.log(`ok  catalog (${catalog.categories.length} categories, ${n} roadmaps)`);
+} catch (e) {
+  errors.push(e instanceof Error ? e.message : String(e));
 }
 
 for (const w of warnings) console.warn(`warn ${w}`);

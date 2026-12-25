@@ -48,6 +48,7 @@ PLAN.md                         product analysis and roadmap (source of intent)
 CLAUDE.md                       this file
 CHANGELOG.md                    Keep a Changelog; update in every branch (§8a)
 content/                        ALL roadmap content (Git is the CMS)
+  catalog.yaml                  home-page categories; roadmaps not built yet are "Coming soon" placeholders
   roadmaps/<slug>/graph.json    nodes (id, slug, type, route, badges, nco?, position) + edges
   roadmaps/<slug>/nodes/<locale>/<node-slug>@<node-id>.md   node text; frontmatter: title, resources[]
   roadmaps/<slug>/faq/<locale>.yaml   FAQ list [{q, a(markdown)}]; answers restate only sourced facts
@@ -68,7 +69,7 @@ src/
   components/FaqSection.astro   FAQ accordion + FAQPage JSON-LD
   layouts/Base.astro            header, language switch, hreflang
   pages/index.astro             redirects to /hi/
-  pages/[lang]/index.astro      roadmap index
+  pages/[lang]/index.astro      home: collapsible category sections from catalog.yaml
   pages/[lang]/[roadmap].astro  roadmap page
   styles/global.css             tokens, dark palette, React Flow overrides, .node-body, tooltips, animations
 scripts/validate-content.ts     CI content gate
@@ -94,6 +95,7 @@ public/                         static assets (favicon.svg)
   - Paid or affiliate placements set `sponsored: true`. The UI then shows a "Sponsored" label, and premium or sponsored links get `rel="sponsored nofollow"`. Paid items never rank above free ones (PLAN.md §3.6 neutrality).
   - **Never add a URL you haven't opened.** Check that each link loads and matches its title. Prefer Hindi resources, then Hinglish, then English.
   - Order within a group follows the file, so put the best resource first.
+- **Catalog** (`content/catalog.yaml`): every published roadmap must be listed under one category, or validation fails. A slug without a roadmap folder is a "Coming soon" placeholder and needs a title in every locale. When you build a placeholder, create `content/roadmaps/<same-slug>/` and delete its `title` from the catalog. A new category id goes in `CATEGORY_IDS` (`schema.ts`) and `CATEGORY_ICON` (`icons.ts`). Names only in the catalog, never facts.
 - After any content change, run `npm run validate`.
 
 ## 7. UI and design conventions

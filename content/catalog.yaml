@@ -1,0 +1,139 @@
+# Home-page catalog: categories and the roadmaps listed under each.
+#
+# - A `slug` that matches a folder in content/roadmaps/ is live: its title and
+#   summary come from that roadmap's graph.json, so leave `title` out.
+# - Any other slug is a "Coming soon" placeholder and needs a title in every
+#   locale. Keep the slug when the roadmap is built later, so links stay stable.
+# - Names only. Do not put facts (dates, vacancies, eligibility) here.
+# - Order of categories and of roadmaps inside them is the order on the page.
+# - Category ids come from CATEGORY_IDS in src/lib/schema.ts (icons in icons.ts).
+
+categories:
+  - id: after-12th
+    title: { en: After 12th (by stream), hi: 12वीं के बाद (स्ट्रीम के अनुसार) }
+    roadmaps:
+      - slug: after-12th-science
+        title: { en: "After 12th: Science", hi: "12वीं के बाद: साइंस" }
+      - slug: after-12th-commerce
+        title: { en: "After 12th: Commerce", hi: "12वीं के बाद: कॉमर्स" }
+      - slug: after-12th-arts
+        title: { en: "After 12th: Arts / Humanities", hi: "12वीं के बाद: आर्ट्स / ह्यूमैनिटीज़" }
+
+  - id: engineering
+    title: { en: Engineering & Technology, hi: इंजीनियरिंग और टेक्नोलॉजी }
+    roadmaps:
+      - slug: jee-main
+        title: { en: JEE Main, hi: जेईई मेन }
+      - slug: jee-advanced
+        title: { en: JEE Advanced, hi: जेईई एडवांस्ड }
+      - slug: polytechnic-diploma
+        title: { en: Polytechnic (Diploma), hi: पॉलिटेक्निक (डिप्लोमा) }
+      - slug: gate
+        title: { en: GATE, hi: गेट (GATE) }
+
+  - id: medical
+    title: { en: Medical & Health, hi: मेडिकल और हेल्थ }
+    roadmaps:
+      - slug: neet-ug
+        title: { en: NEET UG, hi: नीट यूजी }
+      - slug: neet-pg
+        title: { en: NEET PG, hi: नीट पीजी }
+      - slug: bsc-nursing
+        title: { en: B.Sc Nursing, hi: बीएससी नर्सिंग }
+      - slug: b-pharm
+        title: { en: B.Pharm (Pharmacy), hi: बी.फार्मा (फार्मेसी) }
+      - slug: paramedical
+        title: { en: Paramedical courses, hi: पैरामेडिकल कोर्स }
+
+  - id: architecture-design
+    title: { en: Architecture & Design, hi: आर्किटेक्चर और डिज़ाइन }
+    roadmaps:
+      - slug: nata
+        title: { en: B.Arch via NATA, hi: नाटा से बी.आर्क }
+      - slug: nift
+        title: { en: NIFT (Fashion), hi: निफ्ट (फ़ैशन) }
+      - slug: nid-dat
+        title: { en: NID DAT (Design), hi: एनआईडी डैट (डिज़ाइन) }
+      - slug: uceed
+        title: { en: UCEED (B.Des), hi: यूसीड (बी.डेस) }
+
+  - id: law
+    title: { en: Law, hi: कानून (लॉ) }
+    roadmaps:
+      - slug: clat
+        title: { en: CLAT, hi: क्लैट (CLAT) }
+      - slug: ailet
+        title: { en: AILET, hi: एआईएलईटी (AILET) }
+
+  - id: commerce-management
+    title: { en: Commerce & Management, hi: कॉमर्स और मैनेजमेंट }
+    roadmaps:
+      - slug: ca
+        title: { en: CA (Chartered Accountant), hi: सीए (चार्टर्ड अकाउंटेंट) }
+      - slug: cs
+        title: { en: CS (Company Secretary), hi: सीएस (कंपनी सेक्रेटरी) }
+      - slug: cma
+        title: { en: CMA (Cost Accountant), hi: सीएमए (कॉस्ट अकाउंटेंट) }
+      - slug: cat-mba
+        title: { en: CAT (MBA), hi: कैट (एमबीए) }
+
+  - id: government-jobs
+    title: { en: "Government jobs: SSC & Railways", hi: "सरकारी नौकरी: एसएससी और रेलवे" }
+    roadmaps:
+      - slug: ssc-cgl
+      - slug: ssc-chsl
+        title: { en: SSC CHSL, hi: एसएससी सीएचएसएल }
+      - slug: ssc-mts
+        title: { en: SSC MTS, hi: एसएससी एमटीएस }
+      - slug: ssc-gd
+        title: { en: SSC GD Constable, hi: एसएससी जीडी कांस्टेबल }
+      - slug: rrb-ntpc
+        title: { en: RRB NTPC, hi: आरआरबी एनटीपीसी }
+      - slug: rrb-group-d
+        title: { en: RRB Group D, hi: आरआरबी ग्रुप डी }
+
+  - id: banking
+    title: { en: Banking, hi: बैंकिंग }
+    roadmaps:
+      - slug: ibps-po
+        title: { en: IBPS PO, hi: आईबीपीएस पीओ }
+      - slug: ibps-clerk
+        title: { en: IBPS Clerk, hi: आईबीपीएस क्लर्क }
+      - slug: sbi-po
+        title: { en: SBI PO, hi: एसबीआई पीओ }
+      - slug: sbi-clerk
+        title: { en: SBI Clerk, hi: एसबीआई क्लर्क }
+      - slug: rbi-grade-b
+        title: { en: RBI Grade B, hi: आरबीआई ग्रेड बी }
+
+  - id: civil-services
+    title: { en: Civil Services, hi: सिविल सेवा }
+    roadmaps:
+      - slug: upsc-cse
+        title: { en: UPSC Civil Services (IAS/IPS), hi: यूपीएससी सिविल सेवा (आईएएस/आईपीएस) }
+      - slug: state-pcs
+        title: { en: State PCS, hi: राज्य पीसीएस }
+
+  - id: defence-police
+    title: { en: Defence & Police, hi: रक्षा और पुलिस }
+    roadmaps:
+      - slug: nda
+        title: { en: NDA, hi: एनडीए }
+      - slug: cds
+        title: { en: CDS, hi: सीडीएस }
+      - slug: afcat
+        title: { en: AFCAT, hi: एफकैट (AFCAT) }
+      - slug: agniveer
+        title: { en: Agniveer (Agnipath), hi: अग्निवीर (अग्निपथ) }
+      - slug: state-police-constable
+        title: { en: State Police Constable, hi: राज्य पुलिस कांस्टेबल }
+
+  - id: teaching
+    title: { en: Teaching, hi: शिक्षण (टीचिंग) }
+    roadmaps:
+      - slug: ctet
+        title: { en: CTET, hi: सीटीईटी }
+      - slug: state-tet
+        title: { en: State TET, hi: राज्य टीईटी }
+      - slug: ugc-net
+        title: { en: UGC NET, hi: यूजीसी नेट }

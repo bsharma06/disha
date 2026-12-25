@@ -179,3 +179,44 @@ export const ExamCycleSchema = z.object({
   notes: z.array(z.string()).default([]),
 });
 export type ExamCycle = z.infer<typeof ExamCycleSchema>;
+
+/* ---------- Home-page catalog (content/catalog.yaml) ---------- */
+
+/** Fixed list so every category has an icon (icons.ts) and stays stable in URLs/anchors. */
+export const CATEGORY_IDS = [
+  'after-12th',
+  'engineering',
+  'medical',
+  'architecture-design',
+  'law',
+  'commerce-management',
+  'government-jobs',
+  'banking',
+  'civil-services',
+  'defence-police',
+  'teaching',
+] as const;
+export type CategoryId = (typeof CATEGORY_IDS)[number];
+
+/**
+ * A catalog entry. If `slug` matches a folder in content/roadmaps it is live and
+ * its title comes from graph.json. Otherwise it is a "coming soon" placeholder
+ * and needs its own title in every locale. Names only: no facts here.
+ */
+export const CatalogItemSchema = z.object({
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+  title: z.record(LocaleSchema, z.string().min(1)).optional(),
+});
+
+export const CatalogSchema = z.object({
+  categories: z
+    .array(
+      z.object({
+        id: z.enum(CATEGORY_IDS),
+        title: z.record(LocaleSchema, z.string().min(1)),
+        roadmaps: z.array(CatalogItemSchema).min(1),
+      }),
+    )
+    .min(1),
+});
+export type Catalog = z.infer<typeof CatalogSchema>;
