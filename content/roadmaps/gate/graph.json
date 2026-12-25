@@ -1,0 +1,25 @@
+{
+  "roadmap": "gate",
+  "kind": "exam",
+  "title": {
+    "en": "GATE (Graduate Aptitude Test in Engineering)",
+    "hi": "गेट (ग्रेजुएट एप्टीट्यूड टेस्ट इन इंजीनियरिंग)"
+  },
+  "summary": {
+    "en": "From the 3rd year of a degree to M.Tech, PhD or a PSU job: who can take GATE, the exam, and where a GATE score is used.",
+    "hi": "डिग्री के तीसरे साल से एम.टेक, पीएचडी या PSU नौकरी तक: गेट कौन दे सकता है, परीक्षा, और गेट स्कोर कहाँ काम आता है।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "undergraduate", "type": "start", "badges": ["graduate-only"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "eligibility", "type": "eligibility", "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "gate-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "pg-admissions", "type": "info", "position": { "x": 125, "y": 400 } },
+    { "id": "n5", "slug": "psu-recruitment", "type": "info", "position": { "x": 625, "y": 400 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n3", "to": "n5" }
+  ]
+}
