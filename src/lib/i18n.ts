@@ -48,8 +48,10 @@ const strings = {
     linkCopied: 'Link copied',
     progressOf: (done: number, total: number) => `${done} of ${total} done`,
     resetProgress: 'Reset progress',
-    heroTitle: 'Find your path to a job',
-    heroSub: 'Visual maps from your qualification to a real post: eligibility, exam stages, pay and promotions. Free, in your language.',
+    /** [before, highlighted word, after]: the middle part is shown in the accent colour. */
+    heroTitle: ['Every dream has a ', 'direction', '.'] as [string, string, string],
+    heroSub:
+      'Wherever you stand today, see every step ahead: eligibility, exams, pay and growth, all on one clear map. Free, and in your language.',
     unverifiedShort: 'Unverified',
     kinds: { exam: 'Exam', stream: 'After school', 'job-role': 'Job role', sector: 'Sector' },
     nodesCount: (n: number) => `${n} steps`,
@@ -135,8 +137,8 @@ const strings = {
     linkCopied: 'लिंक कॉपी हो गया',
     progressOf: (done: number, total: number) => `${total} में से ${done} पूरे`,
     resetProgress: 'प्रगति रीसेट करें',
-    heroTitle: 'नौकरी तक का अपना रास्ता खोजें',
-    heroSub: 'आपकी योग्यता से असली पद तक के चित्र वाले नक्शे: पात्रता, परीक्षा के चरण, वेतन और पदोन्नति। मुफ़्त, आपकी भाषा में।',
+    heroTitle: ['हर सपने की एक ', 'दिशा', ' होती है।'] as [string, string, string],
+    heroSub: 'आज आप जहाँ भी हैं, आगे का हर कदम साफ़ देखें: पात्रता, परीक्षा, वेतन और तरक्की, सब एक नक्शे पर। मुफ़्त, और आपकी भाषा में।',
     unverifiedShort: 'असत्यापित',
     kinds: { exam: 'परीक्षा', stream: 'स्कूल के बाद', 'job-role': 'नौकरी', sector: 'क्षेत्र' },
     nodesCount: (n: number) => `${n} चरण`,

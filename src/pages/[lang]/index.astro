@@ -32,7 +32,9 @@ const categories = loadCatalog().categories.map((c) => {
 
 <Base locale={locale} title={s.roadmaps} description={s.tagline} path="">
   <section class="mx-auto max-w-3xl py-8 text-center sm:py-16">
-    <h1 class="text-4xl font-extrabold tracking-tight text-zinc-900 sm:text-6xl">{s.heroTitle}</h1>
+    <h1 class="text-4xl font-extrabold tracking-tight text-zinc-900 sm:text-6xl">
+      {s.heroTitle[0]}<span class="text-orange-600">{s.heroTitle[1]}</span>{s.heroTitle[2]}
+    </h1>
     <p class="mx-auto mt-4 max-w-2xl text-base text-zinc-500 sm:text-lg">{s.heroSub}</p>
   </section>
 
