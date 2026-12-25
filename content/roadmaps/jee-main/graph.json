@@ -1,0 +1,33 @@
+{
+  "roadmap": "jee-main",
+  "kind": "exam",
+  "title": {
+    "en": "JEE Main",
+    "hi": "जेईई मेन"
+  },
+  "summary": {
+    "en": "From Class 12 with Physics and Maths to B.E./B.Tech, B.Arch or B.Planning at NITs, IIITs and other centrally funded institutes: eligibility, the exam, counselling and what comes next.",
+    "hi": "12वीं (फ़िज़िक्स और मैथ्स) से NIT, IIIT और अन्य केंद्रीय संस्थानों में बी.ई./बी.टेक, बी.आर्क या बी.प्लानिंग तक: पात्रता, परीक्षा, काउंसलिंग और आगे का रास्ता।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12", "type": "start", "badges": ["12th-pass"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "subject-rules", "type": "eligibility", "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "jee-main-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "class-12-marks", "type": "eligibility", "position": { "x": 0, "y": 400 } },
+    { "id": "n5", "slug": "jee-advanced", "type": "info", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "state-colleges", "type": "info", "route": "alternative", "position": { "x": 750, "y": 400 } },
+    { "id": "n7", "slug": "josaa", "type": "stage", "position": { "x": 0, "y": 530 } },
+    { "id": "n8", "slug": "csab-special-rounds", "type": "stage", "position": { "x": 0, "y": 660 } },
+    { "id": "n9", "slug": "nits-iiits-cftis", "type": "info", "position": { "x": 250, "y": 660 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n3", "to": "n5" },
+    { "from": "n3", "to": "n6", "route": "alternative" },
+    { "from": "n4", "to": "n7" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n7", "to": "n9" }
+  ]
+}
