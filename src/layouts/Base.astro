@@ -41,7 +41,7 @@ const other: Locale = locale === 'hi' ? 'en' : 'hi';
   </head>
   <body class="min-h-dvh">
     <header class="sticky top-0 z-30 border-b border-zinc-100 bg-white/80 backdrop-blur-md">
-      <div class="mx-auto flex h-14 max-w-6xl items-center justify-between px-4 sm:px-6">
+      <div class="mx-auto flex h-14 max-w-5xl items-center justify-between px-4 sm:px-6">
         <a href={`/${locale}/`} class="flex items-center gap-2 font-bold tracking-tight">
           <span class="grid size-8 place-items-center rounded-lg bg-zinc-900 text-white">
             <Compass size={18} strokeWidth={2.25} />
@@ -81,7 +81,7 @@ const other: Locale = locale === 'hi' ? 'en' : 'hi';
         </nav>
       </div>
     </header>
-    <main class="mx-auto max-w-6xl px-4 pt-6 sm:px-6 sm:pt-10">
+    <main class="mx-auto max-w-5xl px-4 pt-6 sm:px-6 sm:pt-10">
       <slot />
     </main>
     <Footer locale={locale} />
