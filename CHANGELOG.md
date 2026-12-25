@@ -32,6 +32,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - `CLAUDE.md` with project rules, structure and git workflow. `README.md` with run instructions.
 
 ### Changed
+- English is now the default language: the site opens at /en/. Hindi is still complete and one tap away through the language switch.
 - Redesigned the UI in a minimal, modern style: zinc palette with a saffron accent, icon-first controls with tooltips and aria-labels, and responsive layouts for 375 px and 1280 px wide screens.
 - The eligibility checker now opens from a highlighted icon in the roadmap toolbar, in the same drawer or bottom sheet as node details, instead of always taking space at the bottom of the page.
 - Widened node spacing in the SSC CGL graph for the larger node cards.

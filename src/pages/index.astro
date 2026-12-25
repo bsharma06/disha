@@ -1,4 +1,5 @@
 ---
-// Hindi-first: the root sends visitors to the Hindi index.
-return Astro.redirect('/hi/');
+// English is the default: the root sends visitors to the English index.
+// Hindi stays one tap away through the header language switch.
+return Astro.redirect('/en/');
 ---

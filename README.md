@@ -8,7 +8,7 @@ This is a clean-room build. It contains no roadmap.sh code, content or design as
 
 ```
 npm install
-npm run dev        # http://localhost:4321 (redirects to /hi/)
+npm run dev        # http://localhost:4321 (redirects to /en/)
 npm run validate   # content schema check (also runs before build)
 npm test           # eligibility checker unit tests
 npm run build      # static site in dist/
@@ -25,7 +25,7 @@ src/lib/schema.ts        Zod schemas: the contract for all content
 src/lib/content.ts       loads and cross-checks content at build time
 src/lib/eligibility.ts   client-side checker (no data leaves the device)
 src/components/          React islands: RoadmapViewer (map + list + side panel), EligibilityChecker
-src/pages/[lang]/        Hindi-first routes: /hi/, /en/, /hi/<roadmap>
+src/pages/[lang]/        routes: /en/ (default), /hi/, /en/<roadmap>
 scripts/validate-content.ts   CI gate; STRICT_VERIFIED=1 turns unverified facts into errors
 ```
 

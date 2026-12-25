@@ -37,6 +37,7 @@ const other: Locale = locale === 'hi' ? 'en' : 'hi';
     <title>{title} · {s.siteName}</title>
     <meta name="description" content={description} />
     {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(l), Astro.site)} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(href('en'), Astro.site)} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="/fonts/rethink-sans/RethinkSans-Variable.ttf" as="font" type="font/ttf" crossorigin />
   </head>
