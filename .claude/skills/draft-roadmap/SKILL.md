@@ -94,4 +94,4 @@ End the message with the attribution line the session's instructions give. Don't
 
 ## 7. Report
 
-Tell the user, briefly: the URL path, the steps on the map, which official sites the facts came from, the editor to-dos (and why each couldn't be sourced), anything you decided on their behalf (slug, category, a branch base), and that nothing is merged or pushed. Then offer to merge.
+Tell the user, briefly: the URL path, the steps on the map, which official sites the facts came from, the editor to-dos (and why each couldn't be sourced), anything you decided on their behalf (slug, category, a branch base), and that nothing is merged or pushed. Then offer an independent review with the `review-roadmap` skill (it runs in a fresh subagent, so it doesn't share your assumptions) before merging.
