@@ -1,9 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
 import RoadmapViewer from '../../components/RoadmapViewer.tsx';
-import { ArrowLeft, CalendarDays, Users, ShieldExclamationPoint, ShieldCheck } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { LOCALES, type Locale } from '../../lib/schema.ts';
-import { listRoadmaps, loadRoadmap, faqFor } from '../../lib/content.ts';
+import { listRoadmaps, loadRoadmap, faqFor, trustMeta } from '../../lib/content.ts';
+import { lastUpdated } from '../../lib/updated.ts';
+import RoadmapMeta from '../../components/RoadmapMeta.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { toView } from '../../lib/viewmodel.ts';
 import { KIND_ICON } from '../../lib/icons.ts';
@@ -19,9 +21,11 @@ const loaded = loadRoadmap(slug);
 const view = toView(loaded, locale);
 const cycle = loaded.cycle;
 const KindIcon = KIND_ICON[loaded.graph.kind];
-const nf = new Intl.NumberFormat(locale === 'hi' ? 'hi-IN' : 'en-IN');
-const verified = cycle?.vacancies.provenance.verified_on;
-const chip = 'inline-flex items-center gap-1.5 rounded-full border border-zinc-200 px-3 py-1 text-sm text-zinc-600';
+const meta = trustMeta(loaded);
+const updated = lastUpdated([
+  `content/roadmaps/${slug}`,
+  ...(loaded.graph.exam_cycle ? [`content/exams/${loaded.graph.exam_cycle}.yaml`] : []),
+]);
 ---
 
 <Base locale={locale} title={view.title} description={view.summary} path={slug}>
@@ -38,39 +42,7 @@ const chip = 'inline-flex items-center gap-1.5 rounded-full border border-zinc-2
     <h1 class="text-3xl font-extrabold tracking-tight text-zinc-900 sm:text-5xl">{view.title}</h1>
     <p class="mt-3 max-w-2xl text-zinc-500 sm:text-lg">{view.summary}</p>
 
-    {
-      cycle && (
-        <div class="mt-5 flex flex-wrap gap-2">
-          <span class={chip} title={s.cycle}>
-            <CalendarDays size={15} className="text-zinc-400" />
-            {cycle.cycle}
-          </span>
-          {cycle.vacancies.total != null && (
-            <span class={chip} title={s.vacancies}>
-              <Users size={15} className="text-zinc-400" />
-              <strong class="font-semibold text-zinc-900">{nf.format(cycle.vacancies.total)}</strong> {s.vacancies}
-            </span>
-          )}
-          {verified ? (
-            <span class={`${chip} border-emerald-200 text-emerald-700`}>
-              <ShieldCheck size={15} />
-              {s.verifiedOn} {verified}
-            </span>
-          ) : (
-            <a
-              href={cycle.vacancies.provenance.source}
-              target="_blank"
-              rel="noopener noreferrer"
-              title={s.unverified}
-              class={`${chip} border-amber-200 bg-amber-50 text-amber-800 hover:border-amber-300`}
-            >
-              <ShieldExclamationPoint size={15} />
-              {s.unverifiedShort}
-            </a>
-          )}
-        </div>
-      )
-    }
+    <RoadmapMeta locale={locale} meta={meta} updated={updated} steps={view.nodes.length} />
   </section>
 
   <RoadmapViewer client:load roadmap={view} locale={locale} cycle={cycle} />

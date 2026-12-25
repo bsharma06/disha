@@ -1,0 +1,114 @@
+---
+/**
+ * Trust strip shown under every roadmap title, in the same order on every page:
+ * verification status, last updated, sources (expandable list), steps, languages.
+ * Every value is derived from content or Git; nothing is typed in by hand.
+ */
+import { ShieldCheck, ShieldExclamationPoint, ShieldHalf, CalendarClock, BookCheck, ListOrdered, Languages, ChevronDown, ExternalLink } from 'lucide-react';
+import type { Locale } from '../lib/schema.ts';
+import type { TrustMeta } from '../lib/content.ts';
+import { t } from '../lib/i18n.ts';
+
+interface Props {
+  locale: Locale;
+  meta: TrustMeta;
+  updated: string | null;
+  steps: number;
+}
+const { locale, meta, updated, steps } = Astro.props;
+const s = t(locale);
+
+const fmt = (iso: string) =>
+  new Intl.DateTimeFormat(locale === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(
+    new Date(`${iso}T00:00:00Z`),
+  );
+
+const { total, verified } = meta.facts;
+const status = total > 0 && verified === total ? 'verified' : verified > 0 ? 'partly' : 'unverified';
+const StatusIcon = status === 'verified' ? ShieldCheck : status === 'partly' ? ShieldHalf : ShieldExclamationPoint;
+const statusText =
+  status === 'verified'
+    ? `${s.metaVerified}${meta.lastVerified ? ` · ${fmt(meta.lastVerified)}` : ''}`
+    : status === 'partly'
+      ? s.metaPartly(verified, total)
+      : s.metaUnverified;
+const statusTone =
+  status === 'verified' ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-amber-200 bg-amber-50 text-amber-800';
+
+const chip = 'inline-flex items-center gap-1.5 rounded-full border border-zinc-200 px-3 py-1 text-sm text-zinc-600';
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+const langLabel: Record<Locale, string> = { en: 'English', hi: 'हिन्दी' };
+// One row per website; several pages from the same site count once.
+const sites = [...Map.groupBy(meta.sources, host)].map(([name, urls]) => ({ name, urls }));
+---
+
+<!-- relative on the row (not the chip) so the sources list opens from the row start and never runs off a phone screen -->
+<div class="relative mt-5 flex flex-wrap items-start gap-2">
+  <span class={`${chip} ${statusTone}`} data-tip={s.metaVerifyTip} tabindex="0">
+    <StatusIcon size={15} />
+    {statusText}
+  </span>
+
+  {
+    updated && (
+      <span class={chip} data-tip={s.metaUpdatedTip} tabindex="0">
+        <CalendarClock size={15} className="text-zinc-400" />
+        {s.metaUpdated} <time datetime={updated}>{fmt(updated)}</time>
+      </span>
+    )
+  }
+
+  {
+    sites.length > 0 && (
+      <details class="faq group sm:relative" data-sources>
+        <summary class={`${chip} cursor-pointer list-none hover:border-zinc-300`} data-tip={s.metaSourcesTip}>
+          <BookCheck size={15} className="text-zinc-400" />
+          {s.metaSources(sites.length)}
+          <ChevronDown size={14} className="faq-chevron text-zinc-400 transition-transform" />
+        </summary>
+        <ul class="absolute left-0 z-20 mt-2 w-80 max-w-full sm:max-w-none space-y-0.5 rounded-2xl border border-zinc-200 bg-white p-1.5 shadow-xl">
+          {sites.map(({ name, urls }) => (
+            <li>
+              <a
+                href={urls[0]}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-sm text-zinc-700 hover:bg-zinc-50"
+                title={urls.join('\n')}
+              >
+                <span class="min-w-0 flex-1 truncate">{name}</span>
+                {urls.length > 1 && <span class="text-xs tabular-nums text-zinc-400">{s.metaPages(urls.length)}</span>}
+                <ExternalLink size={13} className="shrink-0 text-zinc-400" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </details>
+    )
+  }
+
+  <span class={chip}>
+    <ListOrdered size={15} className="text-zinc-400" />
+    {s.nodesCount(steps)}
+  </span>
+
+  {
+    meta.languages.length > 0 && (
+      <span class={chip} data-tip={s.metaLanguagesTip} tabindex="0">
+        <Languages size={15} className="text-zinc-400" />
+        {(['en', 'hi'] as Locale[]).filter((l) => meta.languages.includes(l)).map((l) => langLabel[l]).join(' · ')}
+      </span>
+    )
+  }
+</div>
+
+<script>
+  // Close the sources list on an outside click or Escape, like the other popovers.
+  const lists = document.querySelectorAll<HTMLDetailsElement>('details[data-sources]');
+  document.addEventListener('click', (e) => {
+    lists.forEach((d) => d.open && !d.contains(e.target as Node) && (d.open = false));
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') lists.forEach((d) => (d.open = false));
+  });
+</script>

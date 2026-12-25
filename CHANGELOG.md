@@ -7,6 +7,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 ## [Unreleased]
 
 ### Added
+- Every roadmap page now has the same trust strip under its title: verification status (verified, partly verified or not yet verified), when the roadmap was last updated, the websites it cites (tap to see them), number of steps and languages. All of it is computed from the content, never typed in.
 - Roadmap steps can now carry their own source link and verification status, so roadmaps without an exam-cycle file (like the stream roadmaps) still show where each fact comes from.
 - Licence: Disha's code and content are proprietary (all rights reserved). Third-party parts keep their own licences.
 - Home page groups roadmaps into collapsible categories (After High School, Engineering, Medical, Architecture & Design, Law, Commerce & Management, Government jobs, Banking, Civil Services, Defence & Police, Teaching). Categories with a live roadmap start open. Planned roadmaps show as "Coming soon" so visitors can see what is on the way.
@@ -42,6 +43,9 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - The site now uses Rethink Sans for English text and numbers. It's served from the site itself (no third-party font service), and Hindi text keeps the device's Devanagari font.
 - Narrower page on PC (1024 px instead of 1152 px) for easier reading. The header, content and footer stay aligned, and roadmap maps still show nodes at full size.
 - Wider node drawer on PC (up to 600 px) so details and links have room. Resources now sit in one compact card with slimmer rows, and the Free or Premium group only appears when it has items, so nodes without resources no longer show an empty box.
+
+### Removed
+- Exam year and vacancy count are no longer shown in the roadmap header, and the SSC CGL vacancies FAQ was removed.
 
 ### Content
 - New roadmap: **After High School: Science** (EN/HI), 14 steps covering JEE Main, JEE Advanced, JoSAA, NEET (UG), medical counselling, CUET (UG), NATA and B.Arch, plus NDA and other routes. Facts come from official NTA, JEE (Advanced), JoSAA, MCC and Council of Architecture pages. **All facts are unverified** until an editor checks them. NEET subject and age rules, NATA eligibility and NDA details are still to be added from the official bulletins.

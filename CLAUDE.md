@@ -62,12 +62,14 @@ src/
   lib/i18n.ts                   UI strings for hi + en (keys must exist in both)
   lib/site.ts                   site settings: social profile links (url: null = placeholder)
   lib/icons.ts                  node-type, badge and roadmap-kind -> lucide icon mapping
+  lib/updated.ts                build-time "last updated" date from Git (null outside a checkout)
   components/RoadmapViewer.tsx  map (desktop) / timeline (mobile), toolbar, progress, share
   components/Resources.tsx      official / Free / Premium resource groups in the node drawer
   components/Sheet.tsx          shared drawer/bottom-sheet shell (node details, eligibility)
   components/EligibilityChecker.tsx   form + results, rendered inside a Sheet from the toolbar icon
   components/Footer.astro       site footer
   components/FaqSection.astro   FAQ accordion + FAQPage JSON-LD
+  components/RoadmapMeta.astro  trust strip under every roadmap title (verification, updated, sources, steps, languages)
   layouts/Base.astro            header, language switch, hreflang
   pages/index.astro             redirects to /en/
   pages/[lang]/index.astro      home: collapsible category sections from catalog.yaml
@@ -111,6 +113,7 @@ public/                         static assets (favicon.svg, fonts/rethink-sans/ 
 - Islands receive only serialisable props: pass `locale` and call `t(locale)` inside, because functions can't cross the island boundary.
 - Use `className` (not `class`) on React components, including lucide icons, inside `.astro` files.
 - Performance budget: keep JS on content pages small, and prefer SVG to images. The only web font is **Rethink Sans** (self-hosted variable font, SIL OFL; keep `OFL.txt` next to it). It has no Devanagari, so Hindi falls back to the system Devanagari fonts in `--font-sans`. Don't add more web fonts or load fonts from a CDN; if the font file ever changes, convert it to WOFF2 to save bytes.
+- **Roadmap trust strip** (`RoadmapMeta.astro`) is the same on every roadmap page, in this order: verification status, last updated, sources, steps, languages. Every value is computed (`trustMeta()` in `content.ts`, Git date in `updated.ts`); never type a status or date by hand, and never show "Verified" unless every fact group has `verified_on`. Don't show exam year or vacancy totals in the page header.
 - Respect `prefers-reduced-motion`.
 - **Light and dark themes.** `<html class="dark">` is set before first paint from `localStorage['disha:theme']`, falling back to the OS preference. The header Sun/Moon button toggles it.
   - Dark mode works by **remapping the palette variables** under `.dark` in `global.css`: the zinc scale is inverted and accent tints become translucent washes. Write normal light-mode classes (`bg-white`, `text-zinc-900`, `bg-emerald-50`), and they flip automatically.

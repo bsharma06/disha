@@ -162,3 +162,37 @@ export function catalogIssues(catalog: Catalog, published: string[]): string[] {
   for (const slug of published) if (!seenSlug.has(slug)) issues.push(`catalog: roadmap ${slug} is not in any category`);
   return issues;
 }
+
+/* ---------- Trust metadata shown on every roadmap page ---------- */
+
+export interface TrustMeta {
+  /** Fact groups shown on the page (exam-cycle posts and general facts, node provenance). */
+  facts: { total: number; verified: number };
+  /** Latest verified_on among those fact groups, or null if none is verified. */
+  lastVerified: string | null;
+  /** Unique source URLs cited: fact provenance first, then official resource links. */
+  sources: string[];
+  /** Locales in which every node has its own text (no English fallback). */
+  languages: Locale[];
+}
+
+/**
+ * Pure summary of how well a roadmap is sourced and checked. Vacancy totals are
+ * not shown on the page, so their provenance is not counted here.
+ */
+export function trustMeta(r: LoadedRoadmap): TrustMeta {
+  const groups = [
+    ...(r.cycle ? [r.cycle.provenance, ...r.cycle.posts.map((p) => p.provenance)] : []),
+    ...Object.values(r.nodes.en).flatMap((n) => (n.provenance ? [n.provenance] : [])),
+  ];
+  const verifiedDates = groups.map((g) => g.verified_on).filter((d): d is string => !!d).sort();
+  const sources = new Set<string>(groups.map((g) => g.source));
+  for (const n of Object.values(r.nodes.en)) for (const res of n.resources) if (res.type === 'official') sources.add(res.url);
+  const ids = r.graph.nodes.map((n) => n.id);
+  return {
+    facts: { total: groups.length, verified: verifiedDates.length },
+    lastVerified: verifiedDates.at(-1) ?? null,
+    sources: [...sources],
+    languages: LOCALES.filter((loc) => ids.every((id) => r.nodes[loc][id])),
+  };
+}
