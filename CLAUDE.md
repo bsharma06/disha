@@ -80,10 +80,12 @@ tests/*.test.ts                 unit tests (node:test)
 public/                         static assets (favicon.svg, fonts/rethink-sans/ with its OFL licence)
 .claude/launch.json             dev-server config for the preview pane
 .claude/settings.json           project settings (mobile-app plugin disabled here)
+.claude/skills/draft-roadmap/   project skill: research a topic and draft a full roadmap (SKILL.md, scripts/mkroadmap.py, references/spec-template.py)
 ```
 
 ## 6. Content rules
 
+- **New roadmaps:** use the `draft-roadmap` skill (`.claude/skills/draft-roadmap/`). It researches official sources and writes every file below; keep the skill in step when these rules change.
 - **Node IDs** (`n1`, `n2`, …) are permanent once published. Never renumber them. Add new IDs instead.
 - Each node needs an English file (required) and a Hindi file (expected; a missing one is a warning). The file name must be `<slug>@<id>.md`, and the slug must match `graph.json`.
 - `route`: `recommended` | `alternative` | `flexible`. `type`: `start` | `eligibility` | `stage` | `post` | `promotion` | `info`.
