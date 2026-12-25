@@ -10,14 +10,14 @@
 
 categories:
   - id: after-12th
-    title: { en: After 12th (by stream), hi: 12वीं के बाद (स्ट्रीम के अनुसार) }
+    title: { en: After High School (by stream), hi: हाई स्कूल के बाद (स्ट्रीम के अनुसार) }
     roadmaps:
       - slug: after-12th-science
-        title: { en: "After 12th: Science", hi: "12वीं के बाद: साइंस" }
+        title: { en: Science, hi: साइंस }
       - slug: after-12th-commerce
-        title: { en: "After 12th: Commerce", hi: "12वीं के बाद: कॉमर्स" }
+        title: { en: Commerce, hi: कॉमर्स }
       - slug: after-12th-arts
-        title: { en: "After 12th: Arts / Humanities", hi: "12वीं के बाद: आर्ट्स / ह्यूमैनिटीज़" }
+        title: { en: Arts / Humanities, hi: आर्ट्स / ह्यूमैनिटीज़ }
 
   - id: engineering
     title: { en: Engineering & Technology, hi: इंजीनियरिंग और टेक्नोलॉजी }
