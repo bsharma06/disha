@@ -61,6 +61,10 @@ const strings = {
     footerNav: 'Explore',
     followUs: 'Follow us',
     comingSoon: 'coming soon',
+    browseByCategory: 'Browse by category',
+    comingSoonBadge: 'Coming soon',
+    categoryCounts: (live: number, soon: number) =>
+      [live && `${live} available`, soon && `${soon} coming soon`].filter(Boolean).join(' · '),
     faqTitle: 'Frequently asked questions',
     themeToggle: 'Switch light / dark theme',
     freeResources: 'Free resources',
@@ -144,6 +148,10 @@ const strings = {
     footerNav: 'देखें',
     followUs: 'हमसे जुड़ें',
     comingSoon: 'जल्द आ रहा है',
+    browseByCategory: 'श्रेणी के अनुसार देखें',
+    comingSoonBadge: 'जल्द आ रहा है',
+    categoryCounts: (live: number, soon: number) =>
+      [live && `${live} उपलब्ध`, soon && `${soon} जल्द आ रहे हैं`].filter(Boolean).join(' · '),
     faqTitle: 'अक्सर पूछे जाने वाले प्रश्न',
     themeToggle: 'लाइट / डार्क थीम बदलें',
     freeResources: 'मुफ़्त संसाधन',

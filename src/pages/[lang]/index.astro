@@ -1,10 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, ChevronDown, Clock } from 'lucide-react';
 import { LOCALES, type Locale } from '../../lib/schema.ts';
-import { listRoadmaps, loadRoadmap } from '../../lib/content.ts';
+import { listRoadmaps, loadRoadmap, loadCatalog } from '../../lib/content.ts';
 import { toView } from '../../lib/viewmodel.ts';
-import { KIND_ICON } from '../../lib/icons.ts';
+import { KIND_ICON, CATEGORY_ICON } from '../../lib/icons.ts';
 import { t } from '../../lib/i18n.ts';
 
 export function getStaticPaths() {
@@ -12,9 +12,21 @@ export function getStaticPaths() {
 }
 const locale = Astro.params.lang as Locale;
 const s = t(locale);
-const roadmaps = listRoadmaps().map((slug) => {
-  const loaded = loadRoadmap(slug);
-  return { view: toView(loaded, locale), kind: loaded.graph.kind };
+const published = new Map(
+  listRoadmaps().map((slug) => {
+    const loaded = loadRoadmap(slug);
+    return [slug, { view: toView(loaded, locale), kind: loaded.graph.kind }] as const;
+  }),
+);
+// Live roadmaps render as full cards; anything else in the catalog is a "coming soon" placeholder.
+// Categories with a live roadmap start open, the rest start collapsed to keep the page short.
+const categories = loadCatalog().categories.map((c) => {
+  const items = c.roadmaps.map((item) => {
+    const live = published.get(item.slug);
+    return live ? { live, slug: item.slug } : { live: null, slug: item.slug, title: item.title?.[locale] ?? item.slug };
+  });
+  const liveCount = items.filter((i) => i.live).length;
+  return { id: c.id, title: c.title[locale], items, liveCount, soonCount: items.length - liveCount };
 });
 ---
 
@@ -24,33 +36,80 @@ const roadmaps = listRoadmaps().map((slug) => {
     <p class="mx-auto mt-4 max-w-2xl text-base text-zinc-500 sm:text-lg">{s.heroSub}</p>
   </section>
 
-  <h2 class="mb-4 text-sm font-semibold uppercase tracking-wider text-zinc-400">{s.roadmaps}</h2>
-  <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+  <h2 class="mb-4 text-sm font-semibold uppercase tracking-wider text-zinc-400">{s.browseByCategory}</h2>
+  <div class="space-y-3">
     {
-      roadmaps.map(({ view, kind }) => {
-        const Icon = KIND_ICON[kind];
+      categories.map((c) => {
+        const CatIcon = CATEGORY_ICON[c.id];
         return (
-          <li>
-            <a
-              href={`/${locale}/${view.slug}`}
-              class="group flex h-full flex-col rounded-[var(--radius-card)] border border-zinc-200 p-5 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-lg hover:shadow-zinc-200/60"
-            >
-              <div class="flex items-start justify-between">
-                <span class="grid size-10 place-items-center rounded-xl bg-orange-50 text-orange-600">
-                  <Icon size={20} />
-                </span>
-                <ArrowUpRight size={18} className="text-zinc-300 transition group-hover:text-zinc-900" />
-              </div>
-              <div class="mt-4 font-semibold leading-snug text-zinc-900">{view.title}</div>
-              <p class="mt-1 line-clamp-2 text-sm text-zinc-500">{view.summary}</p>
-              <div class="mt-auto flex gap-2 pt-4 text-xs text-zinc-500">
-                <span class="rounded-full bg-zinc-100 px-2 py-0.5">{s.kinds[kind]}</span>
-                <span class="rounded-full bg-zinc-100 px-2 py-0.5">{s.nodesCount(view.nodes.length)}</span>
-              </div>
-            </a>
-          </li>
+          <details id={c.id} class="faq group scroll-mt-20 rounded-[var(--radius-card)] border border-zinc-200" open={c.liveCount > 0}>
+            <summary class="flex cursor-pointer list-none items-center gap-3 p-4 sm:px-5">
+              <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-orange-50 text-orange-600">
+                <CatIcon size={20} />
+              </span>
+              <span class="min-w-0 flex-1">
+                <span class="block font-semibold leading-snug text-zinc-900">{c.title}</span>
+                <span class="block text-xs text-zinc-500">{s.categoryCounts(c.liveCount, c.soonCount)}</span>
+              </span>
+              <ChevronDown size={20} className="faq-chevron shrink-0 text-zinc-400 transition-transform" />
+            </summary>
+            <div class="space-y-2.5 px-4 pb-4 sm:px-5 sm:pb-5">
+              {c.liveCount > 0 && (
+                <ul class="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                  {c.items.map((item) => {
+                    if (!item.live) return null;
+                    const { view, kind } = item.live;
+                    const Icon = KIND_ICON[kind];
+                    return (
+                      <li>
+                        <a
+                          href={`/${locale}/${view.slug}`}
+                          class="group/card flex h-full flex-col rounded-2xl border border-zinc-200 p-4 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-lg hover:shadow-zinc-200/60"
+                        >
+                          <div class="flex items-start justify-between">
+                            <span class="grid size-9 place-items-center rounded-xl bg-orange-50 text-orange-600">
+                              <Icon size={18} />
+                            </span>
+                            <ArrowUpRight size={18} className="text-zinc-300 transition group-hover/card:text-zinc-900" />
+                          </div>
+                          <div class="mt-3 font-semibold leading-snug text-zinc-900">{view.title}</div>
+                          <p class="mt-1 line-clamp-2 text-sm text-zinc-500">{view.summary}</p>
+                          <div class="mt-auto flex gap-2 pt-3 text-xs text-zinc-500">
+                            <span class="rounded-full bg-zinc-100 px-2 py-0.5">{s.kinds[kind]}</span>
+                            <span class="rounded-full bg-zinc-100 px-2 py-0.5">{s.nodesCount(view.nodes.length)}</span>
+                          </div>
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+              {c.soonCount > 0 && (
+                <ul class="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                  {c.items.map((item) => {
+                    if (item.live) return null;
+                    return (
+                      <li
+                        class="flex items-center gap-3 rounded-2xl border border-dashed border-zinc-200 p-3"
+                        aria-disabled="true"
+                      >
+                      <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-zinc-100 text-zinc-400">
+                        <CatIcon size={17} />
+                      </span>
+                      <span class="min-w-0 flex-1 text-sm font-medium leading-snug text-zinc-500">{item.title}</span>
+                      <span class="inline-flex shrink-0 items-center gap-1 rounded-full bg-zinc-100 px-2 py-0.5 text-[11px] font-medium text-zinc-500">
+                        <Clock size={11} />
+                        {s.comingSoonBadge}
+                      </span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </div>
+          </details>
         );
       })
     }
-  </ul>
+  </div>
 </Base>

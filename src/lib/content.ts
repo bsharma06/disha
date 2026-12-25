@@ -11,6 +11,8 @@ import {
   NodeFrontmatterSchema,
   ExamCycleSchema,
   FaqFileSchema,
+  CatalogSchema,
+  type Catalog,
   LOCALES,
   type Locale,
   type RoadmapGraph,
@@ -126,4 +128,37 @@ export function nodeFor(r: LoadedRoadmap, locale: Locale, id: string): (NodeCont
   if (own) return { ...own, fallback: false };
   const en = r.nodes.en[id];
   return en ? { ...en, fallback: true } : null;
+}
+
+/* ---------- Home-page catalog ---------- */
+
+export function loadCatalog(): Catalog {
+  const file = join(CONTENT_DIR, 'catalog.yaml');
+  const parsed = CatalogSchema.safeParse(parseYaml(readFileSync(file, 'utf8')));
+  if (!parsed.success) throw new Error(`catalog.yaml: ${parsed.error.message}`);
+  return parsed.data;
+}
+
+/**
+ * Cross-checks the catalog against published roadmaps. Pure, so it is unit-tested.
+ * - each category id and each roadmap slug appears once
+ * - a placeholder (no published roadmap) must carry its own title
+ * - every published roadmap is listed in some category, or the home page would hide it
+ */
+export function catalogIssues(catalog: Catalog, published: string[]): string[] {
+  const issues: string[] = [];
+  const live = new Set(published);
+  const seenCat = new Set<string>();
+  const seenSlug = new Set<string>();
+  for (const c of catalog.categories) {
+    if (seenCat.has(c.id)) issues.push(`catalog: category ${c.id} listed twice`);
+    seenCat.add(c.id);
+    for (const item of c.roadmaps) {
+      if (seenSlug.has(item.slug)) issues.push(`catalog: roadmap ${item.slug} listed twice`);
+      seenSlug.add(item.slug);
+      if (!live.has(item.slug) && !item.title) issues.push(`catalog: placeholder ${item.slug} needs a title`);
+    }
+  }
+  for (const slug of published) if (!seenSlug.has(slug)) issues.push(`catalog: roadmap ${slug} is not in any category`);
+  return issues;
 }
