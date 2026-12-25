@@ -1,0 +1,29 @@
+{
+  "roadmap": "polytechnic-diploma",
+  "kind": "stream",
+  "title": {
+    "en": "Polytechnic (Diploma)",
+    "hi": "पॉलिटेक्निक (डिप्लोमा)"
+  },
+  "summary": {
+    "en": "From Class 10 to a polytechnic diploma: who can join, how states run admissions, direct second-year entry, and lateral entry into B.Tech.",
+    "hi": "10वीं से पॉलिटेक्निक डिप्लोमा तक: कौन दाख़िला ले सकता है, राज्य दाख़िले कैसे करते हैं, सीधे दूसरे साल में प्रवेश, और बी.टेक में लेटरल एंट्री।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-10", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "eligibility", "type": "eligibility", "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "state-admissions", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "diploma-course", "type": "info", "position": { "x": 375, "y": 400 } },
+    { "id": "n5", "slug": "direct-second-year", "type": "info", "route": "alternative", "position": { "x": 750, "y": 270 } },
+    { "id": "n6", "slug": "lateral-entry-btech", "type": "stage", "position": { "x": 125, "y": 530 } },
+    { "id": "n7", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 625, "y": 530 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n5", "to": "n4", "route": "alternative" },
+    { "from": "n4", "to": "n6" },
+    { "from": "n4", "to": "n7", "route": "flexible" }
+  ]
+}

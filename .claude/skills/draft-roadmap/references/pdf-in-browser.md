@@ -7,6 +7,8 @@ It has limits, so treat its output with care:
 - Text comes out line by line, but tables lose their columns and some words split or run together. Read numbers in their context; if a value is ambiguous or garbled, it becomes an editor to-do, never a guess.
 - PDFs whose fonts use CID encoding give hex or gibberish instead of words. Scanned PDFs (images) give nothing. In both cases, write an editor to-do naming the document.
 - Big PDFs (50+ pages) can freeze the tab if you inflate everything at once. Always use the batched step below, which stops after about 25 seconds and continues on the next call.
+- Keep the text-matching patterns exactly as written. In particular, the `TJ` pattern excludes `(` and `)` from its second branch: without that, one malformed line can make the regex run for minutes, and no time budget can interrupt a running regex. If a call still hangs, close the tab (navigating away may hang too) and open a new one.
+- A hidden Browser pane runs pages in the background, where timers slow down. Show the pane (`mcp__ccd_view__show_pane` with `preview`) before reading a large PDF.
 
 ## Step 1: open the site, then load the PDF
 
@@ -51,7 +53,7 @@ const unesc = s => s.replace(/\\([nrtbf()\\]|[0-7]{1,3})/g, (_, c) =>
   /^[0-7]/.test(c) ? String.fromCharCode(parseInt(c, 8)) : ({ n: '\n', r: '', t: ' ', b: '', f: '' }[c] ?? c));
 function extract(cs) {
   let out = '', y = null;
-  const tok = /\[((?:\((?:\\.|[^\\)])*\)|[^\]])*)\]\s*TJ|\(((?:\\.|[^\\)])*)\)\s*(?:Tj|'|")|[-\d.]+\s+([-\d.]+)\s+T[dD]|(?:[-\d.]+\s+){5}([-\d.]+)\s+Tm|T\*/g;
+  const tok = /\[((?:\((?:\\.|[^\\)])*\)|[^\]()])*)\]\s*TJ|\(((?:\\.|[^\\)])*)\)\s*(?:Tj|'|")|[-\d.]+\s+([-\d.]+)\s+T[dD]|(?:[-\d.]+\s+){5}([-\d.]+)\s+Tm|T\*/g;
   let t;
   while ((t = tok.exec(cs))) {
     if (t[1] !== undefined) out += t[1].replace(/\((?:\\.|[^\\)])*\)|-?\d+(?:\.\d+)?/g,
