@@ -1,0 +1,43 @@
+{
+  "roadmap": "after-12th-science",
+  "kind": "stream",
+  "title": {
+    "en": "After High School: Science",
+    "hi": "हाई स्कूल के बाद: साइंस"
+  },
+  "summary": {
+    "en": "From Class 12 Science to engineering, medicine, architecture or a science degree: the entrance exams, counselling and where each one leads.",
+    "hi": "12वीं साइंस से इंजीनियरिंग, मेडिकल, आर्किटेक्चर या साइंस डिग्री तक: प्रवेश परीक्षाएँ, काउंसलिंग और हर रास्ता कहाँ ले जाता है।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12-science", "type": "start", "badges": ["12th-pass"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "pcm-or-pcb", "type": "eligibility", "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "jee-main", "type": "stage", "position": { "x": 0, "y": 270 } },
+    { "id": "n4", "slug": "neet-ug", "type": "stage", "position": { "x": 250, "y": 270 } },
+    { "id": "n5", "slug": "cuet-ug", "type": "stage", "position": { "x": 500, "y": 270 } },
+    { "id": "n6", "slug": "nata", "type": "stage", "position": { "x": 750, "y": 270 } },
+    { "id": "n7", "slug": "jee-advanced", "type": "stage", "badges": ["age-capped", "category-relaxation"], "position": { "x": 0, "y": 400 } },
+    { "id": "n8", "slug": "medical-counselling", "type": "stage", "position": { "x": 250, "y": 400 } },
+    { "id": "n9", "slug": "university-degrees", "type": "info", "position": { "x": 500, "y": 400 } },
+    { "id": "n10", "slug": "b-arch", "type": "info", "position": { "x": 750, "y": 400 } },
+    { "id": "n11", "slug": "josaa", "type": "stage", "position": { "x": 0, "y": 530 } },
+    { "id": "n12", "slug": "medical-degrees", "type": "info", "position": { "x": 250, "y": 530 } },
+    { "id": "n13", "slug": "nda", "type": "info", "route": "alternative", "position": { "x": 750, "y": 130 } },
+    { "id": "n14", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 750, "y": 0 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n14", "route": "flexible" },
+    { "from": "n2", "to": "n13", "route": "alternative" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n2", "to": "n5" },
+    { "from": "n2", "to": "n6" },
+    { "from": "n3", "to": "n7" },
+    { "from": "n7", "to": "n11" },
+    { "from": "n4", "to": "n8" },
+    { "from": "n8", "to": "n12" },
+    { "from": "n5", "to": "n9" },
+    { "from": "n6", "to": "n10" }
+  ]
+}
