@@ -35,6 +35,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - The eligibility checker now opens from a highlighted icon in the roadmap toolbar, in the same drawer or bottom sheet as node details, instead of always taking space at the bottom of the page.
 - Widened node spacing in the SSC CGL graph for the larger node cards.
 - Resource sections in the node drawer start expanded. If you collapse one, the choice is remembered on your device and applies to every node.
+- Narrower page on PC (1024 px instead of 1152 px) for easier reading. The header, content and footer stay aligned, and roadmap maps still show nodes at full size.
 - Wider node drawer on PC (up to 600 px) so details and links have room. Resources now sit in one compact card with slimmer rows, and the Free or Premium group only appears when it has items, so nodes without resources no longer show an empty box.
 
 ### Content
