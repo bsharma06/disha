@@ -10,7 +10,7 @@
     "hi": "डिग्री के तीसरे साल से एम.टेक, पीएचडी या PSU नौकरी तक: गेट कौन दे सकता है, परीक्षा, और गेट स्कोर कहाँ काम आता है।"
   },
   "nodes": [
-    { "id": "n1", "slug": "undergraduate", "type": "start", "badges": ["graduate-only"], "position": { "x": 375, "y": 0 } },
+    { "id": "n1", "slug": "undergraduate", "type": "start", "position": { "x": 375, "y": 0 } },
     { "id": "n2", "slug": "eligibility", "type": "eligibility", "position": { "x": 375, "y": 130 } },
     { "id": "n3", "slug": "gate-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
     { "id": "n4", "slug": "pg-admissions", "type": "info", "position": { "x": 125, "y": 400 } },
