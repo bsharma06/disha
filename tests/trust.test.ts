@@ -3,13 +3,11 @@ import assert from 'node:assert/strict';
 import { loadRoadmap, trustMeta } from '../src/lib/content.ts';
 import { lastUpdated } from '../src/lib/updated.ts';
 
-test('trust meta counts node provenance and lists unique sources', () => {
+test('trust meta counts node provenance', () => {
   const m = trustMeta(loadRoadmap('after-12th-science'));
   assert.ok(m.facts.total > 0);
   assert.equal(m.facts.verified, 0, 'no fact is verified yet, so none may be shown as verified');
   assert.equal(m.lastVerified, null);
-  assert.equal(new Set(m.sources).size, m.sources.length, 'sources are unique');
-  assert.deepEqual(m.languages, ['hi', 'en']);
 });
 
 test('vacancy provenance is not counted (vacancies are not shown on the page)', () => {

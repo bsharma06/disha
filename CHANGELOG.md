@@ -7,7 +7,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 ## [Unreleased]
 
 ### Added
-- Every roadmap page now has the same trust strip under its title: verification status (verified, partly verified or not yet verified), when the roadmap was last updated, the websites it cites (tap to see them), number of steps and languages. All of it is computed from the content, never typed in.
+- Every roadmap page now shows the same two badges under its title: verification status (verified, partly verified or not yet verified) and when the roadmap was last updated. Both are computed from the content, never typed in.
 - Roadmap steps can now carry their own source link and verification status, so roadmaps without an exam-cycle file (like the stream roadmaps) still show where each fact comes from.
 - Licence: Disha's code and content are proprietary (all rights reserved). Third-party parts keep their own licences.
 - Home page groups roadmaps into collapsible categories (After High School, Engineering, Medical, Architecture & Design, Law, Commerce & Management, Government jobs, Banking, Civil Services, Defence & Police, Teaching). Categories with a live roadmap start open. Planned roadmaps show as "Coming soon" so visitors can see what is on the way.

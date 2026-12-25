@@ -42,7 +42,7 @@ const updated = lastUpdated([
     <h1 class="text-3xl font-extrabold tracking-tight text-zinc-900 sm:text-5xl">{view.title}</h1>
     <p class="mt-3 max-w-2xl text-zinc-500 sm:text-lg">{view.summary}</p>
 
-    <RoadmapMeta locale={locale} meta={meta} updated={updated} steps={view.nodes.length} />
+    <RoadmapMeta locale={locale} meta={meta} updated={updated} />
   </section>
 
   <RoadmapViewer client:load roadmap={view} locale={locale} cycle={cycle} />
