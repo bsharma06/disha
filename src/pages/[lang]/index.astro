@@ -23,7 +23,10 @@ const published = new Map(
 const categories = loadCatalog().categories.map((c) => {
   const items = c.roadmaps.map((item) => {
     const live = published.get(item.slug);
-    return live ? { live, slug: item.slug } : { live: null, slug: item.slug, title: item.title?.[locale] ?? item.slug };
+    // A catalog title on a live roadmap is a short card label (e.g. "Science"); the page keeps the full title.
+    return live
+      ? { live, slug: item.slug, label: item.title?.[locale] ?? live.view.title }
+      : { live: null, slug: item.slug, title: item.title?.[locale] ?? item.slug };
   });
   const liveCount = items.filter((i) => i.live).length;
   return { id: c.id, title: c.title[locale], items, liveCount, soonCount: items.length - liveCount };
@@ -61,6 +64,7 @@ const categories = loadCatalog().categories.map((c) => {
                   {c.items.map((item) => {
                     if (!item.live) return null;
                     const { view, kind } = item.live;
+                    const label = item.label;
                     const Icon = KIND_ICON[kind];
                     return (
                       <li>
@@ -74,7 +78,7 @@ const categories = loadCatalog().categories.map((c) => {
                             </span>
                             <ArrowUpRight size={18} className="text-zinc-300 transition group-hover/card:text-zinc-900" />
                           </div>
-                          <div class="mt-3 font-semibold leading-snug text-zinc-900">{view.title}</div>
+                          <div class="mt-3 font-semibold leading-snug text-zinc-900">{label}</div>
                           <p class="mt-1 line-clamp-2 text-sm text-zinc-500">{view.summary}</p>
                           <div class="mt-auto flex gap-2 pt-3 text-xs text-zinc-500">
                             <span class="rounded-full bg-zinc-100 px-2 py-0.5">{s.kinds[kind]}</span>

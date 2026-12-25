@@ -34,7 +34,7 @@ scripts/validate-content.ts   CI gate; STRICT_VERIFIED=1 turns unverified facts 
 1. Create `content/roadmaps/<slug>/graph.json` (node ids `n1`, `n2`, …; ids never change once published).
 2. Add one Markdown file per node under `nodes/en/` (required) and `nodes/hi/`.
 3. For exam roadmaps, add `content/exams/<exam>/<cycle>.yaml` and point `exam_cycle` at it.
-4. List it in `content/catalog.yaml` under its category. If it was a "Coming soon" placeholder, keep the same slug and remove its `title`.
+4. List it in `content/catalog.yaml` under its category. If it was a "Coming soon" placeholder, keep the same slug; its `title` can stay as a short card label.
 5. Run `npm run validate`.
 
 ## Content rules

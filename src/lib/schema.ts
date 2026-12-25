@@ -116,9 +116,21 @@ export const ResourceSchema = z
 export type Resource = z.infer<typeof ResourceSchema>;
 
 /** Frontmatter of `nodes/<locale>/<slug>@<id>.md`. */
+export const ProvenanceSchema = z.object({
+  source: z.url(),
+  verified_on: z.iso.date().nullable(),
+  verified_by: z.string().nullable(),
+});
+
 export const NodeFrontmatterSchema = z.object({
   title: z.string().min(1),
   resources: z.array(ResourceSchema).default([]),
+  /**
+   * Where the facts in this node's text come from. Required in spirit for any
+   * node that states a fact and has no exam-cycle post behind it (e.g. stream
+   * roadmaps). verified_on stays null until a human checks the source.
+   */
+  provenance: ProvenanceSchema.optional(),
 });
 export type NodeFrontmatter = z.infer<typeof NodeFrontmatterSchema>;
 
@@ -138,12 +150,6 @@ export const FaqFileSchema = z.array(FaqItemSchema).min(1).max(12);
  * checked it against the official notification PDF; the UI shows an
  * "unverified" banner for any null.
  */
-export const ProvenanceSchema = z.object({
-  source: z.url(),
-  verified_on: z.iso.date().nullable(),
-  verified_by: z.string().nullable(),
-});
-
 export const CYCLE_STATUSES = ['upcoming', 'notified', 'application-open', 'exam', 'result', 'archived'] as const;
 
 export const CategorySchema = z.enum(['GEN', 'EWS', 'OBC', 'SC', 'ST', 'PwBD']);

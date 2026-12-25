@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ResourceSchema } from '../src/lib/schema.ts';
+import { ResourceSchema, NodeFrontmatterSchema } from '../src/lib/schema.ts';
 
 // Placeholder URLs: these tests check schema rules only, not real links.
 const base = { title: 'Example', url: 'https://example.org/x' };
@@ -29,4 +29,12 @@ test('official links must be free, and free links cannot carry a price', () => {
 
 test('unknown resource types are rejected', () => {
   assert.equal(ResourceSchema.safeParse({ ...base, type: 'podcast' }).success, false);
+});
+
+test('node provenance is optional but must have a valid source when present', () => {
+  assert.equal(NodeFrontmatterSchema.safeParse({ title: 'Step' }).success, true);
+  const prov = { source: 'https://example.org/notice', verified_on: null, verified_by: null };
+  assert.equal(NodeFrontmatterSchema.safeParse({ title: 'Step', provenance: prov }).success, true);
+  assert.equal(NodeFrontmatterSchema.safeParse({ title: 'Step', provenance: { ...prov, source: 'not a url' } }).success, false);
+  assert.equal(NodeFrontmatterSchema.safeParse({ title: 'Step', provenance: { ...prov, verified_on: '25-12-2026' } }).success, false);
 });

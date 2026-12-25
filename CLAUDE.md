@@ -51,7 +51,7 @@ LICENSE                         all rights reserved (proprietary); lists third-p
 content/                        ALL roadmap content (Git is the CMS)
   catalog.yaml                  home-page categories; roadmaps not built yet are "Coming soon" placeholders
   roadmaps/<slug>/graph.json    nodes (id, slug, type, route, badges, nco?, position) + edges
-  roadmaps/<slug>/nodes/<locale>/<node-slug>@<node-id>.md   node text; frontmatter: title, resources[]
+  roadmaps/<slug>/nodes/<locale>/<node-slug>@<node-id>.md   node text; frontmatter: title, resources[], provenance? (en file is the source of truth)
   roadmaps/<slug>/faq/<locale>.yaml   FAQ list [{q, a(markdown)}]; answers restate only sourced facts
   exams/<exam>/<cycle>.yaml     exam-cycle facts (status, age_ref_date, qualification, vacancies, posts[])
 src/
@@ -88,6 +88,7 @@ public/                         static assets (favicon.svg, fonts/rethink-sans/ 
 - Badges come only from the enum in `schema.ts`. If you need a new badge, add it to the schema, `i18n.ts` (both languages) and `icons.ts`.
 - **Exam cycles:** create a new YAML file per cycle (for example `2026.yaml`) so history is kept. Never overwrite an old cycle's facts.
 - **Age rules:** enter `min`, `max` and `relax` only as stated in the notification. Combined relaxations (PwBD plus category, ex-servicemen) are not modelled yet; don't fake them.
+- **Node provenance:** a node that states facts and has no exam-cycle post behind it (stream roadmaps, info nodes) must carry `provenance:` (`source`, `verified_on: null`, `verified_by: null`) in its **English** file; Hindi inherits it. The drawer then shows the unverified notice with the source link.
 - Use `NCO-2015` codes on job and post nodes only when you have the verified code.
 - Hindi should use the terms aspirants actually search for. Keep exam names recognisable, for example "एसएससी सीजीएल".
 - **Resources** (node frontmatter `resources:`) take these fields: `title`, `url`, `type` (`official|video|article|blog|course|book|pdf|tool|app`), `access` (`free` by default, or `premium`), and optional `provider`, `language` (`hi|en|hinglish|other`), `sponsored` and `price_inr`.
@@ -96,7 +97,7 @@ public/                         static assets (favicon.svg, fonts/rethink-sans/ 
   - Paid or affiliate placements set `sponsored: true`. The UI then shows a "Sponsored" label, and premium or sponsored links get `rel="sponsored nofollow"`. Paid items never rank above free ones (PLAN.md §3.6 neutrality).
   - **Never add a URL you haven't opened.** Check that each link loads and matches its title. Prefer Hindi resources, then Hinglish, then English.
   - Order within a group follows the file, so put the best resource first.
-- **Catalog** (`content/catalog.yaml`): every published roadmap must be listed under one category, or validation fails. A slug without a roadmap folder is a "Coming soon" placeholder and needs a title in every locale. When you build a placeholder, create `content/roadmaps/<same-slug>/` and delete its `title` from the catalog. A new category id goes in `CATEGORY_IDS` (`schema.ts`) and `CATEGORY_ICON` (`icons.ts`). Names only in the catalog, never facts.
+- **Catalog** (`content/catalog.yaml`): every published roadmap must be listed under one category, or validation fails. A slug without a roadmap folder is a "Coming soon" placeholder and needs a title in every locale. When you build a placeholder, create `content/roadmaps/<same-slug>/`; its catalog `title` may stay as a short card label (the roadmap page uses the full title from `graph.json`). A new category id goes in `CATEGORY_IDS` (`schema.ts`) and `CATEGORY_ICON` (`icons.ts`). Names only in the catalog, never facts.
 - After any content change, run `npm run validate`.
 
 ## 7. UI and design conventions
@@ -171,10 +172,10 @@ The repository's default branch is **`main`**. `main` must always build and pass
 
 ## 10. Current status and next steps
 
-- Done: scaffold, content model, Zod validation, SSC CGL sample (EN/HI, **all facts unverified**), map, timeline and drawer UI, progress tracking, eligibility checker, minimal redesign.
+- Done: scaffold, content model, Zod validation, SSC CGL sample (EN/HI, **all facts unverified**), After High School: Science (EN/HI, **all facts unverified**; NEET subject/age rules, NATA eligibility and NDA details still to add), map, timeline and drawer UI, progress tracking, eligibility checker, minimal redesign.
 - SSC CGL gaps: post-wise age bands, category relaxations, tier patterns and marks, promotion ladders, NCO codes, all to come from the official SSC notice.
 - Next, in the order PLAN.md gives:
-  1. More roadmaps: After 12th (by stream), SSC CHSL, RRB NTPC, IBPS PO/Clerk, UPSC CSE, state police, Agniveer.
+  1. More roadmaps: After High School: Commerce and Arts, SSC CHSL, RRB NTPC, IBPS PO/Clerk, UPSC CSE, state police, Agniveer.
   2. PWA with offline caching.
   3. Shareable roadmap images for WhatsApp.
   4. Pagefind search.

@@ -7,6 +7,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 ## [Unreleased]
 
 ### Added
+- Roadmap steps can now carry their own source link and verification status, so roadmaps without an exam-cycle file (like the stream roadmaps) still show where each fact comes from.
 - Licence: Disha's code and content are proprietary (all rights reserved). Third-party parts keep their own licences.
 - Home page groups roadmaps into collapsible categories (After High School, Engineering, Medical, Architecture & Design, Law, Commerce & Management, Government jobs, Banking, Civil Services, Defence & Police, Teaching). Categories with a live roadmap start open. Planned roadmaps show as "Coming soon" so visitors can see what is on the way.
 - Project scaffold with Astro 7, React 19 islands, React Flow 13, Tailwind 4, Zod 4 and lucide-react.
@@ -43,6 +44,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - Wider node drawer on PC (up to 600 px) so details and links have room. Resources now sit in one compact card with slimmer rows, and the Free or Premium group only appears when it has items, so nodes without resources no longer show an empty box.
 
 ### Content
+- New roadmap: **After High School: Science** (EN/HI), 14 steps covering JEE Main, JEE Advanced, JoSAA, NEET (UG), medical counselling, CUET (UG), NATA and B.Arch, plus NDA and other routes. Facts come from official NTA, JEE (Advanced), JoSAA, MCC and Council of Architecture pages. **All facts are unverified** until an editor checks them. NEET subject and age rules, NATA eligibility and NDA details are still to be added from the official bulletins.
 - First free resources: the Staff Selection Commission article on English and Hindi Wikipedia, on the SSC CGL "Graduate" node. Both links were checked.
 - More free resources on SSC CGL nodes: official Income Tax Department and India Post websites, and Wikipedia articles (Hindi where available) on the CGL exam, Central Secretariat Service, Income Tax Department, CBDT, India Post and the 7th Pay Commission. Every link was opened and checked.
 - SSC CGL roadmap, 2025 cycle (EN/HI): 12 nodes and 4 posts (ASO, Income Tax Inspector, Tax Assistant, Postal Assistant). **All facts are unverified.** They come from the secondary sources cited in PLAN.md and must be checked against the official SSC notice. Post-wise age bands, relaxations, tier patterns and promotion ladders are still to be entered.

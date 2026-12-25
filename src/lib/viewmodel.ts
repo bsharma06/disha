@@ -37,6 +37,8 @@ export function toView(r: LoadedRoadmap, locale: Locale): ViewRoadmap {
     nodes: r.graph.nodes.map((n) => {
       const c = nodeFor(r, locale, n.id);
       const post = posts.get(n.id);
+      // Provenance is language-independent: the English file is the source of truth.
+      const prov = c?.provenance ?? r.nodes.en[n.id]?.provenance;
       return {
         id: n.id,
         slug: n.slug,
@@ -48,9 +50,12 @@ export function toView(r: LoadedRoadmap, locale: Locale): ViewRoadmap {
         html: c?.html ?? '',
         resources: c?.resources ?? [],
         fallback: c?.fallback ?? true,
+        // Exam-cycle post facts win; otherwise fall back to the node's own provenance.
         fact: post
           ? { payLevel: post.pay_level, source: post.provenance.source, verifiedOn: post.provenance.verified_on }
-          : null,
+          : prov
+            ? { payLevel: null, source: prov.source, verifiedOn: prov.verified_on }
+            : null,
       };
     }),
   };
