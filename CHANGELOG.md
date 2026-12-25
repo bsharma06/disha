@@ -10,7 +10,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - Every roadmap page now shows the same two badges under its title: verification status (verified, partly verified or not yet verified) and when the roadmap was last updated. Both are computed from the content, never typed in.
 - Roadmap steps can now carry their own source link and verification status, so roadmaps without an exam-cycle file (like the stream roadmaps) still show where each fact comes from.
 - Licence: Disha's code and content are proprietary (all rights reserved). Third-party parts keep their own licences.
-- Home page groups roadmaps into collapsible categories (After High School, Engineering, Medical, Architecture & Design, Law, Commerce & Management, Government jobs, Banking, Civil Services, Defence & Police, Teaching). Categories with a live roadmap start open. Planned roadmaps show as "Coming soon" so visitors can see what is on the way.
+- Home page groups roadmaps into collapsible categories (After High School, Engineering, Medical, Architecture & Design, Law, Commerce & Management, Government jobs, Banking, Civil Services, Defence & Police, Teaching). Every category starts collapsed; any you expand stays open on your device until you collapse it again. Planned roadmaps show as "Coming soon" so visitors can see what is on the way.
 - Project scaffold with Astro 7, React 19 islands, React Flow 13, Tailwind 4, Zod 4 and lucide-react.
 - Content model:
   - `graph.json` per roadmap
