@@ -7,7 +7,7 @@ Claude loads this file at the start of every session. Follow it without being as
 **Disha** is a free, visual, multilingual "roadmap.sh for Indian careers". It shows Indian job seekers, after Class 12 or after graduation, which jobs exist, how to get there (eligibility, then selection stages, then post, pay level and promotions), and where each path leads.
 
 - The core unit is an **exam or job pathway**, not a skill tree.
-- The site is **Hindi-first, mobile-first, low-data**, and tied to official sources.
+- The site is **mobile-first, low-data, bilingual** (English by default, full Hindi alongside), and tied to official sources.
 - Full analysis and phased plan: [PLAN.md](PLAN.md). Read the relevant part before designing a new feature.
 - MVP target (PLAN.md §3.2): about 25 roadmaps (EN/HI), an eligibility checker, PWA/offline, shareable images, and progress stored on the device.
 
@@ -21,7 +21,7 @@ Claude loads this file at the start of every session. Follow it without being as
 
 ## 3. Tech stack
 
-- **Astro 7**: static output, `i18n` with `prefixDefaultLocale` and default `hi`.
+- **Astro 7**: static output, `i18n` with `prefixDefaultLocale` and default `en` (Hindi at `/hi/`).
 - **React 19 islands**, mainly `RoadmapViewer` and `EligibilityChecker`.
 - **@xyflow/react 13** (React Flow). v13 themes itself through CSS `light-dark()` and has no `colorMode` prop. `global.css` sets its `color-scheme` from the site theme (`.dark .react-flow`).
 - **Tailwind 4** through `@tailwindcss/vite`. Design tokens live in `src/styles/global.css` under `@theme`.
@@ -33,7 +33,7 @@ Claude loads this file at the start of every session. Follow it without being as
 ## 4. Commands
 
 ```
-npm run dev        # dev server at http://localhost:4321 (redirects to /hi/)
+npm run dev        # dev server at http://localhost:4321 (redirects to /en/)
 npm run validate   # content schema and cross-reference check (CI gate)
 npm test           # node:test unit tests in tests/
 npm run check      # astro check (TypeScript + .astro)
@@ -69,7 +69,7 @@ src/
   components/Footer.astro       site footer
   components/FaqSection.astro   FAQ accordion + FAQPage JSON-LD
   layouts/Base.astro            header, language switch, hreflang
-  pages/index.astro             redirects to /hi/
+  pages/index.astro             redirects to /en/
   pages/[lang]/index.astro      home: collapsible category sections from catalog.yaml
   pages/[lang]/[roadmap].astro  roadmap page
   styles/global.css             tokens, dark palette, React Flow overrides, .node-body, tooltips, animations

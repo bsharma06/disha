@@ -7,8 +7,8 @@ export default defineConfig({
   site: 'https://disha.example.in', // TODO: replace with real domain before launch
   integrations: [react()],
   i18n: {
-    locales: ['hi', 'en'],
-    defaultLocale: 'hi',
+    locales: ['en', 'hi'],
+    defaultLocale: 'en',
     routing: { prefixDefaultLocale: true },
   },
   vite: { plugins: [tailwindcss()] },
