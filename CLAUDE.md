@@ -175,10 +175,10 @@ The repository's default branch is **`main`**. `main` must always build and pass
 
 ## 10. Current status and next steps
 
-- Done: scaffold, content model, Zod validation, SSC CGL sample (EN/HI, **all facts unverified**), After High School: Science (EN/HI, **all facts unverified**; NEET subject/age rules, NATA eligibility and NDA details still to add), map, timeline and drawer UI, progress tracking, eligibility checker, minimal redesign.
+- Done: scaffold, content model, Zod validation, SSC CGL sample (EN/HI, **all facts unverified**), After High School: Science (EN/HI, **all facts unverified**; NEET subject/age rules, NATA eligibility and NDA details still to add), After High School: Commerce (EN/HI, **all facts unverified**; CA Foundation and CSEET eligibility, IPMAT details still to add), map, timeline and drawer UI, progress tracking, eligibility checker, minimal redesign.
 - SSC CGL gaps: post-wise age bands, category relaxations, tier patterns and marks, promotion ladders, NCO codes, all to come from the official SSC notice.
 - Next, in the order PLAN.md gives:
-  1. More roadmaps: After High School: Commerce and Arts, SSC CHSL, RRB NTPC, IBPS PO/Clerk, UPSC CSE, state police, Agniveer.
+  1. More roadmaps: After High School: Arts, SSC CHSL, RRB NTPC, IBPS PO/Clerk, UPSC CSE, state police, Agniveer.
   2. PWA with offline caching.
   3. Shareable roadmap images for WhatsApp.
   4. Pagefind search.
