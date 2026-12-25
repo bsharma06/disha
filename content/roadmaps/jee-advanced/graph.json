@@ -1,0 +1,28 @@
+{
+  "roadmap": "jee-advanced",
+  "kind": "exam",
+  "title": {
+    "en": "JEE Advanced",
+    "hi": "जेईई एडवांस्ड"
+  },
+  "summary": {
+    "en": "From JEE Main to the IITs and IISc: who can take JEE Advanced, the age and attempt rules, and how seats are allotted.",
+    "hi": "जेईई मेन से IIT और IISc तक: जेईई एडवांस्ड कौन दे सकता है, आयु और प्रयास के नियम, और सीट कैसे मिलती है।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "jee-main-top", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "age-and-attempts", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "class-12-rules", "type": "eligibility", "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "jee-advanced-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "josaa", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "iits-iisc", "type": "info", "position": { "x": 375, "y": 530 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n5", "to": "n6" }
+  ]
+}
