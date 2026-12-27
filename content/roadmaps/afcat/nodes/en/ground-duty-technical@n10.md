@@ -15,4 +15,11 @@ Technical officers join as **Aeronautical Engineer (Electronics)** or **Aeronaut
 - **Short Service Commission:** an initial **10 years**, which may be extended by **4 years**. SSC officers get no pension.
 - **Pay:** **Flying Officer**, Level 10, **Rs 56,100-1,77,500**, plus Military Service Pay of **Rs 15,500**. Allowances such as Technical Allowance depend on branch, duty and posting.
 
-*Editor to-do: add the branch-wise vacancies from the table in para 3 of the 01/2027 notification (tentative figures).*
+**Vacancies in 01/2027** (tentative; the IAF says they may change without notice), AE(L) = Electronics, AE(M) = Mechanical:
+
+- **AFCAT, Permanent Commission:** men AE(L) 5, AE(M) 8; women AE(L) 2, AE(M) 2.
+- **AFCAT, Short Service Commission:** men AE(L) 54, AE(M) 18; women AE(L) 27, AE(M) 8.
+- **GATE Score Entry, Permanent Commission:** men AE(L) 1, AE(M) 1; women AE(L) 1, AE(M) 1.
+- **GATE Score Entry, Short Service Commission:** men AE(L) 6, AE(M) 2; women AE(L) 3, AE(M) 1.
+
+That is 124 through AFCAT and 16 through GATE Score Entry.

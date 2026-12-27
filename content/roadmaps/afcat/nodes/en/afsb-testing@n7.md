@@ -14,4 +14,4 @@ Candidates who clear the AFCAT, along with NCC Special Entry and shortlisted GAT
 - **Stage I (day 1):** Officer Intelligence Rating Test and a Picture Perception and Discussion Test. It is a screening test; those who qualify have their documents checked.
 - **Stage II:** a psychological test on the evening of day 1, then group tests, an interview and, for the Flying Branch, the **Computerised Pilot Selection System (CPSS)** over the next five days.
 
-CPSS is a **once-in-a-lifetime test**: anyone who failed CPSS before cannot apply for the Flying Branch. First-time candidates get to-and-fro travel fare (AC-III or AC Chair Car, or bus fare) by the shortest route.
+CPSS is a **once-in-a-lifetime test**: anyone who failed CPSS (or PABT) before, or a flight cadet suspended from flying training at the Air Force Academy, cannot apply for the Flying Branch. First-time candidates get to-and-fro travel fare (AC-III or AC Chair Car, or bus fare) by the shortest route.

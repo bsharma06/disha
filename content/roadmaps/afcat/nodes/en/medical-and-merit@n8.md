@@ -13,6 +13,6 @@ Candidates recommended by the AFSB must be found **medically fit**. The medical 
 
 - **Minimum height, Ground Duty:** 157 cm (men), 152 cm (women). It is 2 cm lower for Lakshadweep, and 5 cm lower (152 cm / 147 cm) for Gorkhas and candidates from the North-East and the hilly regions of Uttarakhand.
 - **Minimum height, pilots:** 162 cm (men and women).
-- Flying Branch cadets must reach a nude body weight of at least **48 kg** before stage I flying training.
+- Flying Branch cadets must reach a nude body weight of at least **48 kg** before stage I flying training on fixed-wing aircraft.
 
 **Merit list:** candidates need the minimum qualifying marks **separately** in the written exam and the AFSB. They are ranked on their **total marks in both**. Branches are allotted by vacancies, merit, medical fitness and the candidate's choices. **10%** of Ground Duty vacancies are reserved for NCC Air Wing Senior Division 'C' certificate holders.

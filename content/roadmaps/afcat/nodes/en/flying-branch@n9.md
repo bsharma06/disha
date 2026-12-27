@@ -20,4 +20,4 @@ For 01/2027, the AFCAT flying course is a **Short Service Commission** for men a
 
 The AFCAT website's training page says pilot trainees are split into fighter, transport and helicopter streams after stage I flying training.
 
-*Editor to-do: add the branch-wise vacancies from the table in para 3 of the 01/2027 notification (tentative figures).*
+**Vacancies in 01/2027** (tentative; the IAF says they may change without notice): **28 men and 8 women** (Short Service Commission), 36 in all. There are no Permanent Commission flying seats through AFCAT; NCC Special Entry gets 10% of CDSE seats for Permanent Commission (men) and 10% of AFCAT seats for Short Service Commission (men and women).

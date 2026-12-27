@@ -16,4 +16,4 @@ For **AFCAT 01/2027** (age counted on **1 January 2028**):
 
 Candidates must be **unmarried** when the course starts, and marriage is not allowed during training. The IAF accepts only the date of birth in the Class 10 (Matriculation) certificate or an equivalent certificate.
 
-*Editor to-do: the notification lists no category-wise age relaxation; confirm this against the full 01/2027 notification.*
+The 01/2027 notification gives no age relaxation by category; the only relaxation is for CPL holders (Flying Branch, up to 26 years).
