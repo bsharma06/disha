@@ -17,6 +17,6 @@ After the service academy you get a **Permanent Commission**:
 
 **Pay (as in the 2027 notice):** cadets get a fixed stipend of **Rs. 56,100 a month** during training at the service academy (for example IMA). A Lieutenant is at **Level 10 (Rs. 56,100 - 1,77,500)**, plus **Military Service Pay of Rs. 15,500 a month** (Lieutenant to Brigadier), plus allowances.
 
-**Army promotions** (minimum commissioned service): Captain after 2 years, Major after 6 years, Lieutenant Colonel after 13 years, Colonel (time scale) after 26 years; higher ranks are by selection. Navy and Air Force ranks run in parallel (Lieutenant, Lieutenant Commander, Commander; Flight Lieutenant, Squadron Leader, Wing Commander).
+**Army promotions** (minimum commissioned service): Captain after 2 years, Major after 6 years, Lieutenant Colonel after 13 years; Colonel by selection, or Colonel (time scale) after 26 years; Brigadier and above by selection.
 
-*Editor to-do: check the Navy and Air Force columns of the promotion table in para 12 of Appendix IV (the columns don't extract cleanly).*
+Navy: Lieutenant after 2 years, Lieutenant Commander after 6, Commander after 13, Captain (time scale) after 26. Air Force: Flight Lieutenant after 2 years, Squadron Leader after 6, Wing Commander after 13, Group Captain (time scale) after 26. In both, Captain and Group Captain are also given by selection, and higher ranks are by selection.

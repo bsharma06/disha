@@ -11,7 +11,7 @@ provenance:
 ---
 Rules from the **NDA & NA Exam (I), 2027** notice:
 
-- **Army wing of NDA:** Class 12 pass (10+2 pattern) or equivalent, from a State Education Board or a University. Any stream.
+- **Army wing of NDA:** Class 12 pass (10+2 pattern) or equivalent, from a State Education Board or a University. The notice specifies no subjects.
 - **Air Force and Naval wings of NDA, and the 10+2 Cadet Entry Scheme at the Indian Naval Academy:** Class 12 pass with **Physics, Chemistry and Mathematics**.
 
 Students **appearing in Class 12** can apply. They must submit proof of passing by **24 December 2027**, and no extension is given. Students in **Class 11** are **not eligible**.
