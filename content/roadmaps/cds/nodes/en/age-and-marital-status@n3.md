@@ -16,7 +16,7 @@ Rules for **CDS (I) 2027**, by course:
 - **OTA, SSC (men)**: 19 to 25 years. Unmarried men born not earlier than **1 January 2003** and not later than **1 January 2009**.
 - **OTA, SSC Women (Non-Technical)**: 19 to 25 years, same birth dates as OTA men. Unmarried women, and issueless widows or issueless divorcees who have not remarried, are eligible.
 
-**All courses:** you must not marry until training is complete. If you marry after applying, you will not be selected; if you marry during training, you are discharged and must repay the cost of training.
+**All courses:** you must not marry until training is complete. If you marry after applying, you will not be selected; if you marry during training, you are discharged and must refund all expenditure the Government has incurred on you.
 
 **Women are considered only for Short Service Commission at OTA.** Male divorcees and widowers are not treated as unmarried and are not eligible for any of these courses.
 
