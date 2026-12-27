@@ -9,6 +9,6 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-This map is for graduates who want a clerical-cadre job at **State Bank of India (SBI)**. SBI calls the post **Junior Associate (Customer Support & Sales)** and recruits for it through its own advertisement, separate from the IBPS Clerk exam.
+This map is for graduates who want a clerical-cadre job at **State Bank of India (SBI)**. SBI calls the post **Junior Associate (Customer Support & Sales)** and recruits for it through its own advertisement.
 
 Final-year or final-semester students may also apply provisionally (2026 advertisement).

@@ -16,5 +16,5 @@ For the **2026 recruitment** (advertisement CRPD/CR/2026-27/17), you need **grad
 
 - Final-year or final-semester students may apply provisionally. If provisionally selected, they must show proof of passing graduation **on or before 31 December 2026**.
 - Integrated dual degree (IDD) holders must have passed on or before 31 December 2026.
-- Matriculate ex-servicemen with the Indian Army Special Certificate of Education (or the Navy or Air Force equivalent), after at least 15 years of service, are also eligible.
+- Matriculate ex-servicemen with the Indian Army Special Certificate of Education (or the Navy or Air Force equivalent), after at least 15 years of service, are also eligible (certificate dated on or before 31 December 2026).
 - People already working in SBI's clerical cadre, or who resigned from it, cannot apply.

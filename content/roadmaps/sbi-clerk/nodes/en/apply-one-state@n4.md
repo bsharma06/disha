@@ -18,6 +18,6 @@ You apply online on SBI's careers site, for the vacancies of **one State/UT only
 - **Fee:** Rs. 750 for General/OBC/EWS; nil for SC/ST/PwBD/XS/DXS.
 - You choose **one local language** of that state. You must be able to read, write, speak and understand it.
 - The merit list is drawn **state-wise and category-wise**, and you are posted in the state you applied for.
-- There is no inter-state or inter-circle transfer before **5 years of service**.
+- There is no inter-state or inter-circle transfer before **5 years of service**. After that, the Bank may consider a transfer only in exceptional cases (such as extreme compassionate or spouse grounds), at its discretion.
 - The 2026 advertisement listed **7,680 regular vacancies** in total (provisional; they may change).
-- SBI arranges free online pre-exam training for SC/ST/OBC/ex-servicemen/PwBD candidates who opt for it in the application.
+- SBI arranges online pre-exam training for SC/ST/OBC/ex-servicemen/PwBD candidates who opt for it in the application.
