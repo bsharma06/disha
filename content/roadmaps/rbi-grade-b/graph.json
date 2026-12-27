@@ -1,0 +1,39 @@
+{
+  "roadmap": "rbi-grade-b",
+  "kind": "exam",
+  "title": {
+    "en": "RBI Grade B (Officers in Grade 'B' DR)",
+    "hi": "आरबीआई ग्रेड बी (ऑफ़िसर ग्रेड 'B' डायरेक्ट भर्ती)"
+  },
+  "summary": {
+    "en": "From graduation to an officer post at the Reserve Bank of India: eligibility, Phase-I, Phase-II, the interview, and the specialist DEPR and DSIM streams.",
+    "hi": "ग्रेजुएशन से भारतीय रिज़र्व बैंक में ऑफ़िसर पद तक: पात्रता, फेज़-1, फेज़-2, इंटरव्यू, और विशेषज्ञ DEPR व DSIM स्ट्रीम।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "graduates", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "age-attempts-fee", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "general-qualification", "type": "eligibility", "badges": ["graduate-only", "category-relaxation"], "position": { "x": 125, "y": 270 } },
+    { "id": "n4", "slug": "depr-qualification", "type": "eligibility", "badges": ["category-relaxation"], "route": "alternative", "position": { "x": 500, "y": 270 } },
+    { "id": "n5", "slug": "dsim-qualification", "type": "eligibility", "badges": ["category-relaxation"], "route": "alternative", "position": { "x": 750, "y": 270 } },
+    { "id": "n6", "slug": "phase-1", "type": "stage", "position": { "x": 125, "y": 400 } },
+    { "id": "n7", "slug": "depr-dsim-exams", "type": "stage", "route": "alternative", "position": { "x": 625, "y": 400 } },
+    { "id": "n8", "slug": "phase-2", "type": "stage", "position": { "x": 125, "y": 530 } },
+    { "id": "n9", "slug": "interview", "type": "stage", "position": { "x": 375, "y": 660 } },
+    { "id": "n10", "slug": "officer-general", "type": "post", "position": { "x": 125, "y": 790 } },
+    { "id": "n11", "slug": "officer-depr-dsim", "type": "post", "route": "alternative", "position": { "x": 625, "y": 790 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n2", "to": "n4", "route": "alternative" },
+    { "from": "n2", "to": "n5", "route": "alternative" },
+    { "from": "n3", "to": "n6" },
+    { "from": "n4", "to": "n7", "route": "alternative" },
+    { "from": "n5", "to": "n7", "route": "alternative" },
+    { "from": "n6", "to": "n8" },
+    { "from": "n8", "to": "n9" },
+    { "from": "n7", "to": "n9", "route": "alternative" },
+    { "from": "n9", "to": "n10" },
+    { "from": "n9", "to": "n11", "route": "alternative" }
+  ]
+}
