@@ -1,0 +1,37 @@
+{
+  "roadmap": "b-pharm",
+  "kind": "stream",
+  "title": {
+    "en": "B.Pharm (Pharmacy)",
+    "hi": "बी.फार्मा (फार्मेसी)"
+  },
+  "summary": {
+    "en": "From Class 12 science to a registered pharmacist: B.Pharm eligibility, admission, the D.Pharm and lateral-entry route, registration with the State Pharmacy Council, and Pharm.D and M.Pharm.",
+    "hi": "12वीं साइंस से रजिस्टर्ड फार्मासिस्ट तक: बी.फार्मा की पात्रता, दाख़िला, डी.फार्मा और लेटरल एंट्री का रास्ता, राज्य फार्मेसी काउंसिल में रजिस्ट्रेशन, और फार्म.डी व एम.फार्मा।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12-science", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "eligibility", "type": "eligibility", "badges": ["12th-pass"], "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "d-pharm", "type": "info", "badges": ["12th-pass"], "route": "alternative", "position": { "x": 750, "y": 130 } },
+    { "id": "n4", "slug": "admission", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "lateral-entry", "type": "stage", "route": "alternative", "position": { "x": 750, "y": 270 } },
+    { "id": "n6", "slug": "pharm-d", "type": "info", "route": "alternative", "position": { "x": 0, "y": 400 } },
+    { "id": "n7", "slug": "b-pharm-course", "type": "info", "position": { "x": 375, "y": 400 } },
+    { "id": "n8", "slug": "pharmacist-registration", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n9", "slug": "m-pharm", "type": "info", "position": { "x": 125, "y": 660 } },
+    { "id": "n10", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 625, "y": 660 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3", "route": "alternative" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n5", "route": "alternative" },
+    { "from": "n4", "to": "n7" },
+    { "from": "n4", "to": "n6", "route": "alternative" },
+    { "from": "n5", "to": "n7", "route": "alternative" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n6", "to": "n8", "route": "alternative" },
+    { "from": "n8", "to": "n9" },
+    { "from": "n8", "to": "n10", "route": "flexible" }
+  ]
+}
