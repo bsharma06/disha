@@ -27,4 +27,4 @@ The **Indian Nursing Council (INC)** sets the minimum rules in its B.Sc (Nursing
 
 Your state, university or institute may add its own rules, so always read the admission notice.
 
-*Editor to-do: confirm whether INC has notified any later change to the B.Sc (N) admission criteria after the 2022 corrigendum and Notification 11 of 2023.*
+INC's 2026 notifications kept these criteria; for 2026-27 entrance tests were to be held by state common entrance cells or universities before 15 June ([Notification 6 of 2026](https://indiannursingcouncil.org/uploads/pdf/179559912714196218956b06ab1761710.pdf)). Foreign nationals must now get Class 12 equivalency from **UGC**, not AIU ([Notification 7 of 2026](https://www.indiannursingcouncil.org/uploads/pdf/17731386709594.pdf)). [Notification 4 of 2026](https://indiannursingcouncil.org/uploads/pdf/179559912711465322986b06ab1761e3f.pdf) set only the 2026-27 admission schedule for the other nursing programmes.

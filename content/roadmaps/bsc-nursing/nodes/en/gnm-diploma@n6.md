@@ -16,6 +16,6 @@ provenance:
 
 The guidelines set a **minimum age of 17 years on 31 December** of the admission year; INC Notification 11 of 2023 removed the upper age limit for GNM too. SC/ST candidates get a **5% relaxation in marks**.
 
-A GNM graduate can register with a State Nursing Council as a Registered Nurse and Registered Midwife, like a B.Sc Nursing graduate.
+A GNM graduate can register with a State Nursing Council as a [Registered Nurse and Registered Midwife](https://www.indiannursingcouncil.org/uploads/pdf/15996349648642785725f587e14722dd.pdf), like a B.Sc Nursing graduate.
 
 *Editor to-do: add the GNM course length and the Post Basic B.Sc Nursing route for GNM holders from INC's regulations.*

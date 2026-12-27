@@ -17,3 +17,5 @@ provenance:
 - **Selection:** a computer-based Stage I (NORCET Preliminary) and Stage II (NORCET Mains).
 
 Other government and private hospitals recruit nurses through their own notices, so check each one.
+
+*Editor to-do: replace the NORCET-11 link with an aiimsexams.ac.in URL when one can be found.*

@@ -17,7 +17,7 @@ The **Armed Forces Medical Services (AFMS)** run a four-year B.Sc (Nursing) cour
 - Open to **female candidates** who have **qualified NEET (UG) 2026**, conducted by NTA, and who are unmarried, divorced, legally separated or widowed without encumbrances. Citizens of India only.
 - **Date of birth:** between **1 October 2001 and 30 September 2009** (both days inclusive).
 - **Class 12** passed **in the first attempt** with Physics, Chemistry, Biology (Botany and Zoology) and English, with **at least 50% aggregate**.
-- **Minimum height 152 cm** (147 cm for candidates from hill and North Eastern states), plus a medical board.
+- **Minimum height 152 cm** (147 cm for candidates from hill and North Eastern states; a 2 cm growth allowance applies to candidates under 18), plus a medical board.
 - **Selection:** shortlisting on NEET (UG) 2026 scores, then a computer-based **Test of General Intelligence and General English (ToGIGE)**, a psychological assessment and interview, and a medical examination. Final merit combines the NEET (UG) score, the ToGIGE score and the assessment and interview.
 - Students sign a bond to serve in the **Military Nursing Service (MNS)**, and on completing the course get a **Permanent or Short Service Commission** in the MNS.
 
