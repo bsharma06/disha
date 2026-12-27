@@ -1,0 +1,35 @@
+{
+  "roadmap": "nid-dat",
+  "kind": "exam",
+  "title": {
+    "en": "NID DAT (Design Aptitude Test)",
+    "hi": "एनआईडी डैट (डिज़ाइन एप्टीट्यूड टेस्ट)"
+  },
+  "summary": {
+    "en": "From Class 12 in any stream to a design degree at a National Institute of Design: eligibility, the two-stage DAT, seat allotment and the M.Des route for graduates.",
+    "hi": "किसी भी स्ट्रीम में 12वीं से नेशनल इंस्टीट्यूट ऑफ़ डिज़ाइन (NID) में डिज़ाइन डिग्री तक: पात्रता, दो चरणों वाला डैट, सीट आवंटन और ग्रेजुएट्स के लिए एम.डेस का रास्ता।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12", "type": "start", "badges": ["12th-pass"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "eligibility", "type": "eligibility", "badges": ["12th-pass", "age-capped", "category-relaxation"], "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "application", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "dat-prelims", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n5", "slug": "dat-mains", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n6", "slug": "seat-allotment", "type": "stage", "position": { "x": 375, "y": 660 } },
+    { "id": "n7", "slug": "nid-ahmedabad-integrated-mdes", "type": "info", "position": { "x": 125, "y": 790 } },
+    { "id": "n8", "slug": "other-nids", "type": "info", "position": { "x": 625, "y": 790 } },
+    { "id": "n9", "slug": "cept-bdes", "type": "info", "route": "alternative", "position": { "x": 750, "y": 660 } },
+    { "id": "n10", "slug": "mdes-for-graduates", "type": "info", "badges": ["age-capped", "category-relaxation"], "route": "alternative", "position": { "x": 750, "y": 130 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n6", "to": "n8" },
+    { "from": "n5", "to": "n9", "route": "alternative" },
+    { "from": "n1", "to": "n10", "route": "alternative" }
+  ]
+}
