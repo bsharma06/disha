@@ -1,0 +1,37 @@
+{
+  "roadmap": "cs",
+  "kind": "exam",
+  "title": {
+    "en": "CS (Company Secretary)",
+    "hi": "सीएस (कंपनी सेक्रेटरी)"
+  },
+  "summary": {
+    "en": "From Class 12 or graduation to ICSI membership: CSEET or direct entry, the Executive and Professional programmes, practical training, and where a CS career leads.",
+    "hi": "12वीं या ग्रेजुएशन से ICSI सदस्यता तक: सीएसईईटी या डायरेक्ट एंट्री, एग्जीक्यूटिव और प्रोफेशनल प्रोग्राम, प्रैक्टिकल ट्रेनिंग, और सीएस करियर कहाँ ले जाता है।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12-or-graduate", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "cseet-eligibility", "type": "eligibility", "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "direct-entry", "type": "eligibility", "route": "alternative", "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "cseet", "type": "stage", "position": { "x": 125, "y": 270 } },
+    { "id": "n5", "slug": "executive-programme", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "paper-wise-exemptions", "type": "info", "route": "flexible", "position": { "x": 750, "y": 400 } },
+    { "id": "n7", "slug": "professional-programme", "type": "stage", "position": { "x": 125, "y": 530 } },
+    { "id": "n8", "slug": "practical-training", "type": "stage", "position": { "x": 625, "y": 530 } },
+    { "id": "n9", "slug": "acs-membership", "type": "post", "position": { "x": 375, "y": 660 } },
+    { "id": "n10", "slug": "career", "type": "info", "position": { "x": 375, "y": 790 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3", "route": "alternative" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n3", "to": "n5", "route": "alternative" },
+    { "from": "n5", "to": "n6", "route": "flexible" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n5", "to": "n8" },
+    { "from": "n7", "to": "n9" },
+    { "from": "n8", "to": "n9" },
+    { "from": "n9", "to": "n10" }
+  ]
+}
