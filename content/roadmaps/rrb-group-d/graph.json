@@ -1,0 +1,35 @@
+{
+  "roadmap": "rrb-group-d",
+  "kind": "exam",
+  "title": {
+    "en": "RRB Group D (Level 1 posts in Indian Railways)",
+    "hi": "आरआरबी ग्रुप डी (भारतीय रेलवे में लेवल 1 पद)"
+  },
+  "summary": {
+    "en": "From Class 10 or ITI to a Level 1 post in Indian Railways (Pointsman, Track Maintainer, Assistant posts): eligibility, the computer based test, the physical efficiency test, medical standards and the posts.",
+    "hi": "10वीं या ITI से भारतीय रेलवे के लेवल 1 पद (पॉइंट्समैन, ट्रैक मेंटेनर, असिस्टेंट पद) तक: पात्रता, कंप्यूटर आधारित परीक्षा, शारीरिक दक्षता परीक्षा, मेडिकल मानक और पद।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-10-or-iti", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "qualification", "type": "eligibility", "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "age-limit", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "cbt", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "physical-efficiency-test", "type": "stage", "badges": ["physical-standards"], "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "act-apprentices", "type": "info", "route": "alternative", "position": { "x": 0, "y": 400 } },
+    { "id": "n7", "slug": "document-verification-medical", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n8", "slug": "level-1-posts", "type": "post", "position": { "x": 375, "y": 660 } },
+    { "id": "n9", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 750, "y": 0 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3" },
+    { "from": "n1", "to": "n9", "route": "flexible" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n4", "to": "n6", "route": "alternative" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n6", "to": "n7", "route": "alternative" },
+    { "from": "n7", "to": "n8" }
+  ]
+}
