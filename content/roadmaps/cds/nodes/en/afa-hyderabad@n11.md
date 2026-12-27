@@ -13,4 +13,4 @@ For CDS (I) 2027: the **223 F(P) (Pre-Flying) course**, starting **January 2028*
 
 - **Training:** about **74 weeks** for the Flying Branch (pilots), on a stipend of **Rs. 56,100 a month**.
 - You pass out as a **Flying Officer**. Time-scale promotion to Flight Lieutenant, Squadron Leader, Wing Commander and Group Captain comes after 2, 6, 13 and 26 years of service.
-- If you are suspended from flying training, you may be absorbed in the Navigation or Ground Duty (Non-Tech) branches, subject to vacancies.
+- If you are suspended from flying training, you may be absorbed in the Navigation or Ground Duty (Non-Tech) branches, subject to vacancies and meeting the laid-down qualitative requirements.

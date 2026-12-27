@@ -4,7 +4,7 @@ resources:
   - title: "UPSC CDS (I) 2027 notice (PDF)"
     url: https://upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf
     type: official
-  - title: "Indian Navy: officer entries eligibility table (PDF)"
+  - title: "Indian Navy: officer entries table (PDF; for CDS, the UPSC notice's rule applies)"
     url: https://www.joinindiannavy.gov.in/files/files/EligibilityCriteriaRevised.pdf
     type: official
 provenance:

@@ -28,4 +28,4 @@ Apply online at **upsconline.nic.in** only. The fee is **Rs. 200**; women, SC an
 
 **Choosing courses:** list the services in order of preference in the application. **AFA must be the first choice** if you want it. Men applying to OTA as well as IMA, INA or AFA must put OTA last. **Women choose OTA only.** Preferences can't be changed after submission.
 
-*Editor to-do: the notice gives the last date to apply as 22 December 2026 (6 PM), but the UPSC exam page shows 24 December 2026. Confirm which is correct before showing a deadline.*
+The [UPSC exam page](https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/) shows the last date as **24 December 2026 (6 PM)**; the notice had given 22 December.
