@@ -1,0 +1,33 @@
+{
+  "roadmap": "nata",
+  "kind": "exam",
+  "title": {
+    "en": "B.Arch via NATA",
+    "hi": "नाटा से बी.आर्क"
+  },
+  "summary": {
+    "en": "From Class 12 or a 10+3 diploma to a 5-year B.Arch and registration as an architect: the admission rule, NATA, counselling, and JEE Main Paper 2A as the other route.",
+    "hi": "12वीं या 10+3 डिप्लोमा से 5 साल के बी.आर्क और आर्किटेक्ट के रूप में रजिस्ट्रेशन तक: दाख़िले का नियम, नाटा, काउंसलिंग, और दूसरा रास्ता जेईई मेन पेपर 2A।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12-or-diploma", "type": "start", "badges": ["12th-pass"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "barch-admission-rule", "type": "eligibility", "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "nata-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "nata-phase-2", "type": "stage", "route": "alternative", "position": { "x": 0, "y": 400 } },
+    { "id": "n5", "slug": "admission-counselling", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "jee-main-paper-2a", "type": "stage", "route": "alternative", "position": { "x": 750, "y": 400 } },
+    { "id": "n7", "slug": "barch-degree", "type": "info", "position": { "x": 375, "y": 530 } },
+    { "id": "n8", "slug": "register-as-architect", "type": "post", "position": { "x": 375, "y": 660 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n2", "to": "n4", "route": "alternative" },
+    { "from": "n2", "to": "n6", "route": "alternative" },
+    { "from": "n3", "to": "n5" },
+    { "from": "n4", "to": "n7", "route": "alternative" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n6", "to": "n7", "route": "alternative" },
+    { "from": "n7", "to": "n8" }
+  ]
+}
