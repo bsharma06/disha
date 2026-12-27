@@ -1,0 +1,38 @@
+{
+  "roadmap": "neet-ug",
+  "kind": "exam",
+  "title": {
+    "en": "NEET UG",
+    "hi": "नीट यूजी"
+  },
+  "summary": {
+    "en": "From Class 12 with Physics, Chemistry and Biology to MBBS, BDS and AYUSH degrees: eligibility, the NEET (UG) exam, the qualifying percentile, counselling and where each route leads.",
+    "hi": "12वीं (फ़िज़िक्स, केमिस्ट्री, बायोलॉजी) से MBBS, BDS और आयुष डिग्री तक: पात्रता, नीट (यूजी) परीक्षा, क्वालिफ़ाइंग पर्सेंटाइल, काउंसलिंग और हर रास्ता कहाँ ले जाता है।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12", "type": "start", "badges": ["12th-pass"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "subjects-and-age", "type": "eligibility", "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "neet-ug-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "qualifying-percentile", "type": "eligibility", "badges": ["category-relaxation"], "position": { "x": 375, "y": 400 } },
+    { "id": "n5", "slug": "mcc-counselling", "type": "stage", "position": { "x": 0, "y": 530 } },
+    { "id": "n6", "slug": "state-counselling", "type": "stage", "position": { "x": 250, "y": 530 } },
+    { "id": "n7", "slug": "aaccc-ayush-counselling", "type": "stage", "position": { "x": 500, "y": 530 } },
+    { "id": "n8", "slug": "other-uses-of-neet", "type": "info", "route": "alternative", "position": { "x": 750, "y": 530 } },
+    { "id": "n9", "slug": "afmc-pune", "type": "stage", "route": "alternative", "position": { "x": 0, "y": 660 } },
+    { "id": "n10", "slug": "mbbs-bds", "type": "info", "position": { "x": 250, "y": 660 } },
+    { "id": "n11", "slug": "ayush-degrees", "type": "info", "position": { "x": 500, "y": 660 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n4", "to": "n6" },
+    { "from": "n4", "to": "n7" },
+    { "from": "n4", "to": "n8", "route": "alternative" },
+    { "from": "n5", "to": "n9", "route": "alternative" },
+    { "from": "n5", "to": "n10" },
+    { "from": "n6", "to": "n10" },
+    { "from": "n7", "to": "n11" }
+  ]
+}
