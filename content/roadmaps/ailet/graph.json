@@ -1,0 +1,38 @@
+{
+  "roadmap": "ailet",
+  "kind": "exam",
+  "title": {
+    "en": "AILET (All India Law Entrance Test)",
+    "hi": "एआईएलईटी (ऑल इंडिया लॉ एंट्रेंस टेस्ट)"
+  },
+  "summary": {
+    "en": "From Class 12 to the five-year B.A.LL.B. (Hons.) at National Law University Delhi, or from an LL.B. to its LL.M.: eligibility, the AILET paper, counselling and where it leads.",
+    "hi": "12वीं से नेशनल लॉ यूनिवर्सिटी दिल्ली (NLU दिल्ली) में पाँच साल के बी.ए. एलएल.बी. (ऑनर्स) तक, या एलएल.बी. से वहाँ के एलएल.एम. तक: पात्रता, एआईएलईटी पेपर, काउंसलिंग और आगे का रास्ता।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "start", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "ug-eligibility", "type": "eligibility", "badges": ["12th-pass", "category-relaxation"], "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "llm-eligibility", "type": "eligibility", "badges": ["category-relaxation"], "route": "alternative", "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "ug-paper", "type": "stage", "position": { "x": 125, "y": 270 } },
+    { "id": "n5", "slug": "llm-paper", "type": "stage", "route": "alternative", "position": { "x": 625, "y": 270 } },
+    { "id": "n6", "slug": "application-and-exam-day", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n7", "slug": "result-and-counselling", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n8", "slug": "ballb-at-nlu-delhi", "type": "info", "position": { "x": 125, "y": 660 } },
+    { "id": "n9", "slug": "llm-at-nlu-delhi", "type": "info", "route": "alternative", "position": { "x": 625, "y": 660 } },
+    { "id": "n10", "slug": "practise-as-advocate", "type": "info", "position": { "x": 125, "y": 790 } },
+    { "id": "n11", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 375, "y": 790 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3", "route": "alternative" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n5", "route": "alternative" },
+    { "from": "n4", "to": "n6" },
+    { "from": "n5", "to": "n6", "route": "alternative" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n7", "to": "n9", "route": "alternative" },
+    { "from": "n8", "to": "n10" },
+    { "from": "n7", "to": "n11", "route": "flexible" }
+  ]
+}
