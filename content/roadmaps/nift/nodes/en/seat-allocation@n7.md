@@ -15,7 +15,7 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-Admission is through **e-counselling run by NIC**, after the NIFTEE result. You register, then choose **campuses and programmes** in order of preference, based on your **Common Merit Rank (CMR)**.
+Admission is through **[e-counselling run by NIC](https://nift.ac.in/admissions)**, after the NIFTEE result. You register, then choose **campuses and programmes** in order of preference, based on your **Common Merit Rank (CMR)**.
 
 - There are **multiple rounds**; the number of rounds is not fixed. If you are allotted a seat and don't pay the admission fee in time, the seat is cancelled.
 - **Reservation (2027):** SC **15%**, ST **7.5%**, OBC (non-creamy layer) **27%**, GEN-EWS **10%**, and a **5%** horizontal reservation for persons with disability (40% or more).
