@@ -1,0 +1,39 @@
+{
+  "roadmap": "nda",
+  "kind": "exam",
+  "title": {
+    "en": "NDA (National Defence Academy & Naval Academy)",
+    "hi": "एनडीए (राष्ट्रीय रक्षा अकादमी और नौसेना अकादमी)"
+  },
+  "summary": {
+    "en": "From Class 12 to a commission as an Army, Navy or Air Force officer: eligibility, the UPSC written exam, the SSB interview, medicals, training at NDA or the Naval Academy, and pay.",
+    "hi": "12वीं से थल सेना, नौसेना या वायु सेना में अफ़सर बनने तक: पात्रता, यूपीएससी लिखित परीक्षा, एसएसबी इंटरव्यू, मेडिकल, एनडीए या नौसेना अकादमी में ट्रेनिंग, और वेतन।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12", "type": "start", "badges": ["12th-pass"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "age-and-marital-status", "type": "eligibility", "badges": ["age-capped"], "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "qualification-by-wing", "type": "eligibility", "badges": ["12th-pass"], "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "written-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "ssb-interview", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "medical-and-merit-list", "type": "stage", "badges": ["physical-standards"], "position": { "x": 375, "y": 530 } },
+    { "id": "n7", "slug": "nda-training", "type": "stage", "position": { "x": 125, "y": 660 } },
+    { "id": "n8", "slug": "naval-academy-cadet-entry", "type": "stage", "position": { "x": 625, "y": 660 } },
+    { "id": "n9", "slug": "commissioned-officer", "type": "post", "position": { "x": 375, "y": 790 } },
+    { "id": "n10", "slug": "army-tes-entry", "type": "info", "route": "alternative", "position": { "x": 0, "y": 0 } },
+    { "id": "n11", "slug": "navy-btech-entry", "type": "info", "route": "alternative", "position": { "x": 750, "y": 0 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3" },
+    { "from": "n1", "to": "n10", "route": "alternative" },
+    { "from": "n1", "to": "n11", "route": "alternative" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n6", "to": "n8" },
+    { "from": "n7", "to": "n9" },
+    { "from": "n8", "to": "n9" }
+  ]
+}
