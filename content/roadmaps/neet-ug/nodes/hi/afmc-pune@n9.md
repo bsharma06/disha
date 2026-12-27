@@ -4,6 +4,9 @@ resources:
   - title: "Information Bulletin NEET (UG) 2026, NTA (PDF)"
     url: https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf
     type: official
+  - title: "Armed Forces Medical Services, Ministry of Defence"
+    url: https://www.afmcdg1d.gov.in/
+    type: official
 ---
 2026 इन्फ़ॉर्मेशन बुलेटिन के अनुसार **आर्म्ड फ़ोर्सेज़ मेडिकल कॉलेज (AFMC), पुणे** के लिए MCC **सिर्फ़ रजिस्ट्रेशन** करती है और रजिस्टर्ड उम्मीदवारों की सूची AFMC को भेजती है।
 

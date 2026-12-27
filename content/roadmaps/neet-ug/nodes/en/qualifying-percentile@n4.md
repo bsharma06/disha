@@ -17,4 +17,4 @@ To be eligible for admission, the 2026 Information Bulletin requires a minimum s
 
 The same percentiles apply to BAMS, BSMS, BUMS and BHMS. The Central Government may lower the minimum marks for a year if not enough candidates reach them.
 
-Ties are broken by higher marks in Biology, then Chemistry, then Physics, then fewer wrong answers in proportion to right ones.
+Ties are broken by higher marks in Biology, then Chemistry, then Physics, then fewer wrong answers in proportion to right ones, in all subjects, then subject by subject; any remaining tie is resolved by a random process overseen by an independent expert committee.
