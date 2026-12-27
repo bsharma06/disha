@@ -14,7 +14,7 @@ provenance:
 ---
 Under NCTE's notification of 11.02.2011, you **pass with 60% or more**. School managements may give concessions to SC/ST, OBC, differently-abled and other candidates under their own reservation policy.
 
-- The CTET certificate is valid **for life** for all categories (NCTE letter of 09.06.2021, CBSE notice of 21.06.2021).
+- The CTET certificate is valid **for life** for all categories, unless the appropriate Government notifies otherwise (NCTE letter of 09.06.2021, CBSE notice of 21.06.2021).
 - There is **no limit on attempts**, and you may sit again to improve your score.
 - Mark sheets and certificates are issued in digital form in your **DigiLocker** account.
 - There is **no re-checking or re-evaluation**. You can challenge the provisional answer key for a fee of Rs 1,000 per question.
