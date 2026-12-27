@@ -9,12 +9,11 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-After passing Final, you can apply for **Associate Membership** of ICMAI if you have **at least 3 years of practical experience** covering different branches of costing or industrial accounting, in a responsible position in industrial, commercial or government units. The experience can be gained before, after, or partly before and partly after the Final exam.
+After passing Final, you can apply for **Associate Membership** of ICMAI if you have **at least 3 years of practical experience** covering different branches of costing or industrial accounting, in a responsible position in industrial, commercial or government units. The experience can be gained before, after, or partly before and partly after the Final exam. The **15-month practical training period counts** towards these 3 years.
 
 - Some experience types need 5 years instead, such as **part-time** work.
 - **CA/CS articleship is not recognised**, but experience in CA/CS firms for 3 years is accepted from **1 April 2024**.
 - Apply on **Form M-2** (online also possible) with experience certificates.
-- To work in **independent practice**, a member needs a **Practice Certificate** from the Institute.
-- An Associate can later apply for **Fellow Membership** after at least **5 continuous years** as an Associate, together with either 5 years of continuous practice in India as a Cost Accountant or 5 years as a Chief Cost Accountant (or an equivalent post) in an organisation approved by the Council.
-
-*Editor to-do: confirm whether the 15-month practical training counts towards the 3 years of experience, and add the membership fees.*
+- **Fees** (2025 prospectus, plus GST as applicable): entrance fee ₹1,000 and annual subscription ₹1,000 for an Associate (₹1,000 and ₹1,500 for a Fellow).
+- To work in **independent practice**, a member needs a **Certificate of Practice** from the Institute (fee ₹2,000 plus GST, renewed every year from 1 April).
+- An Associate can later apply for **Fellow Membership (FCMA)** with **5 continuous years** of relevant experience immediately before applying, for example in practice as a Cost Accountant, as a Chief Cost Accountant or Costing/Accounts Officer, in Government service (not a PSU), in teaching, or as a management consultant. These periods can be combined. Experience in CA, CS or law firms does not count (ICMAI's 2025 Fellowship Guidelines).
