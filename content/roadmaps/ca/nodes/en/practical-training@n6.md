@@ -20,4 +20,4 @@ According to ICAI's prospectus (February 2026 edition):
 
 You register for the **Final Course** after passing both groups of Intermediate.
 
-*Editor to-do: add the stipend rates for two-year articleship once ICAI amends Regulation 48; the prospectus table still shows the three-year rates and ICAI's FAQ calls the two-year rates "recommended".*
+*Editor to-do: add the stipend rates for two-year articleship once ICAI amends Regulation 48; the prospectus table still shows the three-year rates and ICAI's FAQ calls the two-year rates "recommended". A draft amendment was published in the Gazette on 25 June 2026 for comments until 5 August 2026 ([ICAI announcement, 6 July 2026](https://icai.org/post/boso-announcement-06072026)); add the rates once the final notification is out.*
