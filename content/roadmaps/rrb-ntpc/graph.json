@@ -1,0 +1,35 @@
+{
+  "roadmap": "rrb-ntpc",
+  "kind": "exam",
+  "title": {
+    "en": "RRB NTPC (Non-Technical Popular Categories)",
+    "hi": "आरआरबी एनटीपीसी (नॉन-टेक्निकल पॉपुलर कैटेगरी)"
+  },
+  "summary": {
+    "en": "From Class 12 or a degree to an Indian Railways clerk, ticketing, accounts or train-operations post: eligibility, the two computer based tests, document verification and medical, and pay levels.",
+    "hi": "12वीं या ग्रेजुएशन से भारतीय रेलवे में क्लर्क, टिकट, अकाउंट्स या ट्रेन संचालन की नौकरी तक: पात्रता, दोनों कंप्यूटर आधारित टेस्ट, दस्तावेज़ सत्यापन और मेडिकल, और वेतन स्तर।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12", "type": "start", "badges": ["12th-pass"], "position": { "x": 125, "y": 0 } },
+    { "id": "n2", "slug": "graduate", "type": "start", "badges": ["graduate-only"], "position": { "x": 625, "y": 0 } },
+    { "id": "n3", "slug": "undergraduate-eligibility", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 125, "y": 130 } },
+    { "id": "n4", "slug": "graduate-eligibility", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 625, "y": 130 } },
+    { "id": "n5", "slug": "cbt-1", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n6", "slug": "cbt-2", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n7", "slug": "document-verification-medical", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n8", "slug": "undergraduate-posts", "type": "post", "position": { "x": 125, "y": 660 } },
+    { "id": "n9", "slug": "graduate-posts", "type": "post", "position": { "x": 625, "y": 660 } },
+    { "id": "n10", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 750, "y": 270 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n3" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n5" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n4", "to": "n10", "route": "flexible" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n7", "to": "n9" }
+  ]
+}
