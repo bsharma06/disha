@@ -1,7 +1,7 @@
 ---
 title: Aspiring school teacher
 provenance:
-  source: https://d3swgpghzvje7l.cloudfront.net/website/PDF/AnnualReport/2010-11.pdf
+  source: https://web.ncte.gov.in/page/tet-guidelines
   verified_on: null
   verified_by: null
 ---

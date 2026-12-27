@@ -1,14 +1,29 @@
 ---
 title: NCTE's TET rule
 resources:
+  - title: "NCTE: TET guidelines and amendments"
+    url: https://web.ncte.gov.in/page/tet-guidelines
+    type: official
+  - title: "NCTE TET guidelines of 11.02.2011 (PDF)"
+    url: https://d3swgpghzvje7l.cloudfront.net/website/PDF/TET/TETGuidelines11.02.2011.pdf
+    type: official
   - title: "NCTE Annual Report 2010-11, with the 23 August 2010 notification and the February 2011 TET guidelines (PDF)"
     url: https://d3swgpghzvje7l.cloudfront.net/website/PDF/AnnualReport/2010-11.pdf
     type: official
   - title: "NCTE notification of 29 July 2011 (minimum qualifications) (PDF)"
     url: https://d3swgpghzvje7l.cloudfront.net/website/PDF/Minimum-Qualification-2011.pdf
     type: official
+  - title: "NCTE letter of 09.04.2013: TET duration raised to 2.30 hours (PDF)"
+    url: https://d3swgpghzvje7l.cloudfront.net/website/PDF/TET/TET(Amendment)09.04.2013.pdf
+    type: official
+  - title: "NCTE letter of 22.05.2014: extended TET duration continued (PDF)"
+    url: https://d3swgpghzvje7l.cloudfront.net/website/PDF/TET/TET(Amendment)22.05.2014.pdf
+    type: official
+  - title: "NCTE letter of 09.06.2021: TET certificate valid for life (PDF)"
+    url: https://d3swgpghzvje7l.cloudfront.net/website/PDF/TET/TET(Amendment)09.06.2021.pdf
+    type: official
 provenance:
-  source: https://d3swgpghzvje7l.cloudfront.net/website/PDF/AnnualReport/2010-11.pdf
+  source: https://web.ncte.gov.in/page/tet-guidelines
   verified_on: null
   verified_by: null
 ---
@@ -21,4 +36,6 @@ NCTE sent its **guidelines for conducting the TET** to all states and UTs in **F
 - **Unaided private schools** may choose either the Central Government's TET or the state's TET.
 - The appropriate Government should hold a TET **at least once every year**.
 
-*Editor to-do: add NCTE's own page for the TET guidelines, if it has one, and check later amendments to the guidelines.*
+NCTE's [TET guidelines page](https://web.ncte.gov.in/page/tet-guidelines) lists the guidelines of **11.02.2011** and three amendments: **09.04.2013** and **22.05.2014** (exam duration) and **09.06.2021** (certificate validity).
+
+*Editor to-do: NCTE's notification of 28 June 2018, which UPTET Advertisement 10/2026 names among the minimum-qualification notifications, is still to be opened and summarised.*
