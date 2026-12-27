@@ -1,0 +1,31 @@
+{
+  "roadmap": "state-pcs",
+  "kind": "job-role",
+  "title": {
+    "en": "State PCS (State Civil Services)",
+    "hi": "राज्य पीसीएस (राज्य सिविल सेवा)"
+  },
+  "summary": {
+    "en": "From graduation to officer posts in your state government, such as SDM or DSP: your state's public service commission, who can apply, Prelims, Mains, the interview and allocation to services.",
+    "hi": "ग्रेजुएशन से अपनी राज्य सरकार में एसडीएम या डीएसपी जैसे अधिकारी पदों तक: आपके राज्य का लोक सेवा आयोग, कौन आवेदन कर सकता है, प्रीलिम्स, मेन्स, इंटरव्यू और सेवा आवंटन।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "graduate", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "state-public-service-commission", "type": "info", "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "eligibility", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "prelims", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n5", "slug": "mains", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n6", "slug": "interview", "type": "stage", "position": { "x": 375, "y": 660 } },
+    { "id": "n7", "slug": "service-allocation", "type": "post", "position": { "x": 375, "y": 790 } },
+    { "id": "n8", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 750, "y": 400 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n3", "to": "n8", "route": "flexible" }
+  ]
+}
