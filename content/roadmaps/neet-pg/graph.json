@@ -1,0 +1,37 @@
+{
+  "roadmap": "neet-pg",
+  "kind": "exam",
+  "title": {
+    "en": "NEET PG",
+    "hi": "नीट पीजी"
+  },
+  "summary": {
+    "en": "From MBBS to MD, MS, PG Diploma and DNB seats: who can take NEET-PG, the exam, the qualifying percentile and how seats are allotted.",
+    "hi": "एमबीबीएस से MD, MS, पीजी डिप्लोमा और DNB सीट तक: नीट पीजी कौन दे सकता है, परीक्षा, क्वालिफ़ाइंग पर्सेंटाइल और सीट कैसे मिलती है।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "mbbs", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "indian-mbbs-graduates", "type": "eligibility", "badges": ["graduate-only"], "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "foreign-medical-graduates", "type": "eligibility", "route": "alternative", "position": { "x": 375, "y": 130 } },
+    { "id": "n4", "slug": "not-through-neet-pg", "type": "info", "route": "flexible", "position": { "x": 625, "y": 130 } },
+    { "id": "n5", "slug": "neet-pg-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n6", "slug": "result-and-qualifying-percentile", "type": "stage", "badges": ["category-relaxation"], "position": { "x": 375, "y": 400 } },
+    { "id": "n7", "slug": "mcc-counselling", "type": "stage", "position": { "x": 125, "y": 530 } },
+    { "id": "n8", "slug": "state-quota-counselling", "type": "stage", "position": { "x": 625, "y": 530 } },
+    { "id": "n9", "slug": "md-ms-diploma-dnb", "type": "info", "position": { "x": 375, "y": 660 } },
+    { "id": "n10", "slug": "super-speciality-neet-ss", "type": "info", "route": "alternative", "position": { "x": 375, "y": 790 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3", "route": "alternative" },
+    { "from": "n1", "to": "n4", "route": "flexible" },
+    { "from": "n2", "to": "n5" },
+    { "from": "n3", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n6", "to": "n8" },
+    { "from": "n7", "to": "n9" },
+    { "from": "n8", "to": "n9" },
+    { "from": "n9", "to": "n10", "route": "alternative" }
+  ]
+}
