@@ -14,7 +14,7 @@ provenance:
 ---
 Both are **five-year** degrees, including a one-year internship, according to NCAHP's admission criteria (9 January 2026).
 
-**Eligibility:** Class 12 (10+2) or equivalent with **Physics, Chemistry and Biology (or Botany and Zoology)**, **50% aggregate** and a pass in **English**. For SC, ST and OBC (non-creamy layer) candidates the minimum is **40%** in Physics, Chemistry and Biology taken together; for PwBD candidates it is also **40%**. English pass is required for all categories.
+**Eligibility:** Class 12 (10+2) or equivalent with **Physics, Chemistry and Biology (or Botany and Zoology)**, **50% aggregate** and a pass in **English**. For SC, ST and OBC (non-creamy layer) candidates the minimum is **40%** in Physics, Chemistry and Biology taken together; for PwBD candidates it is also **40%**. English pass is required for all categories. For B.PT, NCAHP also applies disability and physical fitness criteria as set out in the physiotherapy curriculum.
 
 **NEET:** NCAHP's rules say you must have **appeared in NEET (UG)**, conducted by NTA, and admission is on the basis of NEET merit, with **no minimum qualifying marks or cut-off percentile** to apply. For **2026-27** NCAHP deferred the NEET requirement "till next academic year **2027-28**" and allowed merit lists based on PCB marks in Class 12 for that year.
 

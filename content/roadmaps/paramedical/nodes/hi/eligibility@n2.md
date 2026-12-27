@@ -10,6 +10,9 @@ resources:
   - title: "NCAHP letter of 9 November 2026 on the 2027-28 session (PDF)"
     url: https://ncahp.abdm.gov.in/Resources/ImpLetters/Letterdated09Nov2026.pdf
     type: official
+  - title: "NCAHP public notice of 21 September 2026 extending the 2026-27 admission deadline (PDF)"
+    url: https://ncahp.abdm.gov.in/Resources/ImpLetters/PublicNotice21Sep2026.pdf
+    type: official
   - title: "NCAHP: important letters and notices"
     url: https://ncahp.abdm.gov.in/ImpLetters
     type: official
@@ -24,7 +27,7 @@ resources:
 
 NCAHP सिर्फ़ **फ़ुल-टाइम, रेगुलर** कोर्स को मान्यता देता है; डिस्टेंस (ODL) या ऑनलाइन मोड से किया गया कोर्स एक्ट के तहत मान्य नहीं है।
 
-**2027-28** के लिए NCAHP ने कहा है कि सत्र **1 अगस्त** से शुरू होगा और दाख़िले **30 सितंबर** तक पूरे होने चाहिए।
+**2027-28** के लिए NCAHP ने कहा है कि सत्र **1 अगस्त** से शुरू होगा और दाख़िले **30 सितंबर** तक पूरे होने चाहिए। 2026-27 के लिए NCAHP ने दाख़िले की आख़िरी तारीख़ 30 सितंबर से बढ़ाकर **31 अक्टूबर 2026** की थी (21 सितंबर 2026 की सार्वजनिक सूचना) और बाद में फिर बढ़ाई, इसलिए 2027-28 की तारीख़ें भी बदल सकती हैं।
 
 विषय और अंक हर कोर्स में अलग हैं; नीचे हर कोर्स देखें।
 

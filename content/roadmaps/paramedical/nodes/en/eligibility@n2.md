@@ -10,6 +10,9 @@ resources:
   - title: "NCAHP letter of 9 November 2026 on the 2027-28 session (PDF)"
     url: https://ncahp.abdm.gov.in/Resources/ImpLetters/Letterdated09Nov2026.pdf
     type: official
+  - title: "NCAHP public notice of 21 September 2026 extending the 2026-27 admission deadline (PDF)"
+    url: https://ncahp.abdm.gov.in/Resources/ImpLetters/PublicNotice21Sep2026.pdf
+    type: official
   - title: "NCAHP: important letters and notices"
     url: https://ncahp.abdm.gov.in/ImpLetters
     type: official
@@ -28,7 +31,7 @@ NCAHP's admission criteria, in force **from the academic year 2026-27**, set the
 
 NCAHP recognises only **full-time, regular** courses; a course taken in distance (ODL) or online mode doesn't count under the Act.
 
-For **2027-28**, NCAHP has said the session starts on **1 August** and admissions must finish by **30 September**.
+For **2027-28**, NCAHP has said the session starts on **1 August** and admissions must finish by **30 September**. For 2026-27, NCAHP extended the admission deadline from 30 September to **31 October 2026** (public notice of 21 September 2026) and later extended it again, so the 2027-28 dates may also change.
 
 Subjects and marks differ by course; see each course below.
 
