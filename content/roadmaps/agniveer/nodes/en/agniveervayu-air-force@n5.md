@@ -14,7 +14,7 @@ provenance:
 ---
 The IAF calls its Agniveers **Agniveervayu** and takes **unmarried men and women**. Under the Intake 02/2027 advertisement:
 
-- **Science subjects:** Class 12 with **Maths, Physics and English**, **50%** aggregate and **50% in English**; or a three-year engineering diploma, or a two-year vocational course with Physics and Maths, each with 50% aggregate and 50% in English.
+- **Science subjects:** Class 12 with **Maths, Physics and English**, **50%** aggregate and **50% in English**; or a three-year engineering diploma in Mechanical, Electrical, Electronics, Automobile, Computer Science, Instrumentation Technology or IT, or a two-year vocational course with Physics and Maths, each with 50% aggregate and 50% in English (in the diploma or vocational course, or in Class 12/10 if it has no English).
 - **Other than science subjects:** Class 12 in **any stream** with **50%** aggregate and **50% in English**, or a two-year vocational course with the same marks.
 - Science-eligible candidates may take both papers in one sitting.
 - Percentages are not rounded up: 49.99% counts as 49%.

@@ -17,8 +17,8 @@ Shortlisted candidates attend a **recruitment rally** run by their Army Recruiti
 - **Pull-ups:** 10 = 40 marks, 9 = 33, 8 = 27, 7 = 21, 6 = 16.
 - **9 ft ditch** and **zig-zag balance:** qualify only.
 
-**Women Military Police:** 1.6 km in up to 7 min 30 s = 60 marks, 7:31-8:00 = 48; plus a 7 ft ditch and zig-zag balance (qualify).
+**Women Military Police:** 1.6 km in up to 7 min 30 s = 60 marks, 7:31-8:00 = 48; pull-ups: 5 = 40 marks, 4 = 33, 3 = 27, 2 = 21, 1 = 16; plus a 7 ft ditch and zig-zag balance (qualify).
 
 A final merit list is drawn up and selected candidates go to their **regimental training centres**.
 
-*Editor to-do: add the Adaptability Test details (e-Book Part XI; its page has no extractable text), and confirm the Women Military Police PFT table, which may also score pull-ups and include a long jump (the e-Book table is garbled in text form).*
+*Editor to-do: add the Adaptability Test details (e-Book Part XI; its pages have no extractable text).*

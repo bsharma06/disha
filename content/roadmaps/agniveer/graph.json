@@ -14,7 +14,7 @@
     { "id": "n2", "slug": "who-can-apply", "type": "eligibility", "badges": ["age-capped"], "position": { "x": 375, "y": 130 } },
     { "id": "n3", "slug": "army-agniveer-entries", "type": "eligibility", "badges": ["physical-standards"], "position": { "x": 125, "y": 270 } },
     { "id": "n4", "slug": "navy-agniveer-ssr-mr", "type": "eligibility", "position": { "x": 375, "y": 270 } },
-    { "id": "n5", "slug": "agniveervayu-air-force", "type": "eligibility", "badges": ["12th-pass"], "position": { "x": 625, "y": 270 } },
+    { "id": "n5", "slug": "agniveervayu-air-force", "type": "eligibility", "position": { "x": 625, "y": 270 } },
     { "id": "n6", "slug": "army-online-cee", "type": "stage", "position": { "x": 125, "y": 400 } },
     { "id": "n7", "slug": "army-recruitment-rally", "type": "stage", "badges": ["physical-standards"], "position": { "x": 125, "y": 530 } },
     { "id": "n8", "slug": "navy-inet-stage-1", "type": "stage", "position": { "x": 375, "y": 400 } },

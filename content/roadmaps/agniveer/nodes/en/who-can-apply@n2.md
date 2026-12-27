@@ -18,11 +18,11 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-Rules common to all three services, from the current official documents:
+Rules from the current official documents (common to all three services unless a service is named):
 
 - **Unmarried only.** Candidates must stay unmarried for the four years; an Agniveer who marries during that period is released or dismissed (Army e-Book 2026, Navy and IAF advertisements for 2027 batches).
 - **Age:** about **17½ to 22 years**, but each service states it differently. The Army lists **17½-22 years** for every Agniveer entry. The Navy's Agniveer (SSR) and (MR) pages say **17½-22 years on the day of enrolment**. The IAF's Intake 02/2027 takes candidates **born between 1 July 2005 and 1 January 2010**, with an upper limit of **22 years on the date of enrolment**.
-- Each Agniveer must formally accept the scheme's terms. For candidates **below 18**, the enrolment form is signed by parents or guardians.
+- In the Army, each Agniveer formally accepts the scheme's terms, and for candidates **below 18** the enrolment form is signed by parents or guardians (Army e-Book 2026).
 - Enrolment is under each service's own Act, for **four years**, as a distinct rank (PIB, 14 June 2022).
 
 *Editor to-do: add the Army's date-of-birth block and age reference date from the current Army Agniveer notification (the e-Book gives only the 17½-22 range).*
