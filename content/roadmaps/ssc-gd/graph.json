@@ -1,0 +1,32 @@
+{
+  "roadmap": "ssc-gd",
+  "kind": "exam",
+  "title": {
+    "en": "SSC GD Constable (CAPFs, SSF and Assam Rifles)",
+    "hi": "एसएससी जीडी कांस्टेबल (सीएपीएफ, एसएसएफ और असम राइफल्स)"
+  },
+  "summary": {
+    "en": "From Class 10 to Constable (General Duty) in the central armed police forces, SSF or Rifleman (GD) in Assam Rifles: eligibility, the computer based exam, physical tests, medical and pay level.",
+    "hi": "10वीं से केंद्रीय सशस्त्र पुलिस बलों या एसएसएफ में कांस्टेबल (जीडी), या असम राइफल्स में राइफलमैन (जीडी) तक: पात्रता, कंप्यूटर आधारित परीक्षा, शारीरिक परीक्षण, मेडिकल और वेतन स्तर।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-10", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "qualification", "type": "eligibility", "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "age-limit", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "computer-based-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "pet-pst", "type": "stage", "badges": ["physical-standards"], "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "medical-document-verification", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n7", "slug": "constable-gd", "type": "post", "position": { "x": 375, "y": 660 } },
+    { "id": "n8", "slug": "class-12-pass", "type": "info", "route": "flexible", "position": { "x": 750, "y": 0 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3" },
+    { "from": "n1", "to": "n8", "route": "flexible" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n7" }
+  ]
+}
