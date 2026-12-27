@@ -18,4 +18,5 @@ States run lateral entry as a separate admission. For example, Uttar Pradesh's *
 
 - asks for a **Diploma in Pharmacy** with **at least 45% marks (40% for SC/ST)** from an institution recognised by the Board of Technical Education, UP, or equivalent
 - limits these seats to **at most 10% of the previous year's sanctioned first-year intake**
+- uses CUET UG 2026 for main counselling; special counselling uses CUET UG 2026, then the Diploma in Pharmacy
 - says candidates who passed the qualifying exam outside Uttar Pradesh and whose parents are not domiciled in UP are **not eligible** for this direct second-year admission

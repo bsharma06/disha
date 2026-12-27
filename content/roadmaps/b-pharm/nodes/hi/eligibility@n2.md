@@ -4,8 +4,11 @@ resources:
   - title: "PCI: B.Pharm Course Regulations, 2014 (PDF)"
     url: https://pci.nic.in/pdf/B.Pharm%20Regulations.pdf
     type: official
-  - title: "Pharmacy Council of India"
-    url: https://pci.nic.in/
+  - title: "PCI: circular on prescribed admission qualifications, 27 September 2021 (PDF)"
+    url: https://pci.nic.in/pdf/14-2_circular_28092021.pdf
+    type: official
+  - title: "PCI: course-wise regulations"
+    url: https://pci.gov.in/en/course-wise-regulations/
     type: official
 ---
 PCI के **बैचलर ऑफ़ फार्मेसी (बी.फार्मा) कोर्स रेगुलेशन, 2014** के अनुसार पहले साल में दाख़िले के लिए इनमें से एक पास होना चाहिए:
@@ -21,4 +24,6 @@ PCI के **बैचलर ऑफ़ फार्मेसी (बी.फा�
 
 इन रेगुलेशन में न्यूनतम अंक तय नहीं हैं; राज्य और विश्वविद्यालय की दाख़िला सूचनाएँ इन्हें तय कर सकती हैं।
 
-*संपादक के लिए: जाँचें कि PCI के बाद के संशोधनों ने 2014 के इन नियमों (जैसे ओपन स्कूल वाली शर्त) को बदला है या नहीं।*
+PCI के 27 सितंबर 2021 के सर्कुलर में दाख़िले के लिए 2014 के यही रेगुलेशन लागू बताए गए हैं, और PCI के कोर्स-वार रेगुलेशन पेज पर इनका कोई संशोधन नहीं है।
+
+*संपादक के लिए: PCI का संशोधित बी.फार्मा सिलेबस (2026, NEP 2020) 2026-27 बैच से लागू है; जाँचें कि इससे ये नियम बदलते हैं या नहीं।*

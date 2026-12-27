@@ -4,6 +4,9 @@ resources:
   - title: "PCI: B.Pharm Course Regulations, 2014 (PDF)"
     url: https://pci.nic.in/pdf/B.Pharm%20Regulations.pdf
     type: official
+  - title: "PCI: carryover provision for B.Pharm students admitted up to 2025-26"
+    url: https://pci.gov.in/en/blog/carryover-provision-for-existing-b-pharm-students-admitted-up-to-the-academic-year-2025-2026/
+    type: official
   - title: "PCI: approved B.Pharm (degree) institutions"
     url: https://pci.nic.in/approved_degree_institutes_us__12.html
     type: official
@@ -21,3 +24,5 @@ Under PCI's B.Pharm regulations:
 - **Approval:** no institution may start or run B.Pharm **without PCI's prior approval**.
 
 The B.Pharm certificate is the qualification for **registration as a pharmacist** under the Pharmacy Act, 1948.
+
+*Editor to-do: PCI's revised B.Pharm Syllabus (2026, NEP 2020) applies from the 2026-27 batch; check whether it changes these course rules.*

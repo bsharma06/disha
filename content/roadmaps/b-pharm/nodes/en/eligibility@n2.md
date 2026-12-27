@@ -4,8 +4,11 @@ resources:
   - title: "PCI: B.Pharm Course Regulations, 2014 (PDF)"
     url: https://pci.nic.in/pdf/B.Pharm%20Regulations.pdf
     type: official
-  - title: "Pharmacy Council of India"
-    url: https://pci.nic.in/
+  - title: "PCI: circular on prescribed admission qualifications, 27 September 2021 (PDF)"
+    url: https://pci.nic.in/pdf/14-2_circular_28092021.pdf
+    type: official
+  - title: "PCI: course-wise regulations"
+    url: https://pci.gov.in/en/course-wise-regulations/
     type: official
 provenance:
   source: https://pci.nic.in/pdf/B.Pharm%20Regulations.pdf
@@ -25,4 +28,6 @@ The regulations add:
 
 Minimum marks are not set in these regulations; state and university admission notices may set them.
 
-*Editor to-do: check whether later PCI amendments change these 2014 rules (for example the open-schooling clause).*
+PCI's circular of 27 September 2021 lists these 2014 regulations as in force for admission, and PCI's course-wise regulations page lists no amendment to them.
+
+*Editor to-do: PCI's revised B.Pharm Syllabus (2026, NEP 2020) applies from the 2026-27 batch; check whether it changes these rules.*

@@ -4,6 +4,12 @@ resources:
   - title: "PCI: Pharm.D. Regulations, 2008 (PDF)"
     url: https://pci.nic.in/pdf/PharmD-Revised-A.pdf
     type: official
+  - title: "PCI: Pharm.D (Amendment) Regulations, 2014 (PDF)"
+    url: https://pci.nic.in/pdf/Pharm.D_amend_Regu_2014.pdf
+    type: official
+  - title: "PCI: Pharm.D (Amendment) Regulations, 2019 (PDF)"
+    url: https://pci.nic.in/pdf/Pharm.D_amend_Regu_2019.pdf
+    type: official
   - title: "PCI: approved Pharm.D institutions"
     url: https://pci.nic.in/ApprovedInstitutionsForConductofPharmD.html
     type: official
@@ -15,4 +21,4 @@ PCI के **फार्म.डी रेगुलेशन, 2008** में �
 
 बी.फार्मा की तरह फार्म.डी भी फार्मेसी एक्ट, 1948 के तहत फार्मासिस्ट रजिस्ट्रेशन की योग्यता है।
 
-*संपादक के लिए: दिए गए PDF को फार्म.डी रेगुलेशन के PCI के ताज़ा संशोधनों से मिलाएँ।*
+फार्म.डी रेगुलेशन में PCI के 2014 और 2019 के संशोधन सिर्फ़ अपेंडिक्स-B (संस्थाओं के ढाँचे और अस्पताल के नियम) बदलते हैं, अवधि, पात्रता या उम्र का नियम नहीं।

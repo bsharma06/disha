@@ -4,6 +4,12 @@ resources:
   - title: "PCI: Pharm.D. Regulations, 2008 (PDF)"
     url: https://pci.nic.in/pdf/PharmD-Revised-A.pdf
     type: official
+  - title: "PCI: Pharm.D (Amendment) Regulations, 2014 (PDF)"
+    url: https://pci.nic.in/pdf/Pharm.D_amend_Regu_2014.pdf
+    type: official
+  - title: "PCI: Pharm.D (Amendment) Regulations, 2019 (PDF)"
+    url: https://pci.nic.in/pdf/Pharm.D_amend_Regu_2019.pdf
+    type: official
   - title: "PCI: approved Pharm.D institutions"
     url: https://pci.nic.in/ApprovedInstitutionsForConductofPharmD.html
     type: official
@@ -19,4 +25,4 @@ PCI's **Pharm.D. Regulations, 2008** describe two courses:
 
 Like B.Pharm, Pharm.D is a qualification for registration as a pharmacist under the Pharmacy Act, 1948.
 
-*Editor to-do: check the cited PDF against the latest PCI amendments to the Pharm.D regulations.*
+PCI's Pharm.D amendments of 2014 and 2019 change only Appendix-B (infrastructure and hospital rules for institutions), not the duration, eligibility or age rule.

@@ -18,6 +18,6 @@ Each **State Pharmacy Council** maintains the register of pharmacists for its st
 - reside, or carry on the business or profession of pharmacy, in the state
 - have passed an **approved examination** or hold a qualification approved under section 14, or are a registered pharmacist in another state
 
-**Section 42** says that, from the date the state government notifies, **no one other than a registered pharmacist** may compound, prepare, mix or dispense any medicine on a medical practitioner's prescription (with exceptions for doctors dispensing to their own patients).
+**Section 42** says that, from the date the state government notifies (or, failing that, eight years after the Pharmacy (Amendment) Act, 1976), **no one other than a registered pharmacist** may compound, prepare, mix or dispense any medicine on a medical practitioner's prescription (with exceptions for doctors dispensing to their own patients).
 
 *Editor to-do: add PCI's current registration procedure from its circulars on pharmacist registration (the 2021 and 2022 circulars on the PCI site are scanned images).*

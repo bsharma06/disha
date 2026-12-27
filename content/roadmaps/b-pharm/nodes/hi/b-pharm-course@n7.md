@@ -4,6 +4,9 @@ resources:
   - title: "PCI: B.Pharm Course Regulations, 2014 (PDF)"
     url: https://pci.nic.in/pdf/B.Pharm%20Regulations.pdf
     type: official
+  - title: "PCI: carryover provision for B.Pharm students admitted up to 2025-26"
+    url: https://pci.gov.in/en/blog/carryover-provision-for-existing-b-pharm-students-admitted-up-to-the-academic-year-2025-2026/
+    type: official
   - title: "PCI: approved B.Pharm (degree) institutions"
     url: https://pci.nic.in/approved_degree_institutes_us__12.html
     type: official
@@ -17,3 +20,5 @@ PCI के बी.फार्मा रेगुलेशन के अनु�
 - **मान्यता:** कोई भी संस्था **PCI की पूर्व मंज़ूरी के बिना** बी.फार्मा न शुरू कर सकती है, न चला सकती है।
 
 बी.फार्मा का प्रमाणपत्र फार्मेसी एक्ट, 1948 के तहत **फार्मासिस्ट रजिस्ट्रेशन** की योग्यता है।
+
+*संपादक के लिए: PCI का संशोधित बी.फार्मा सिलेबस (2026, NEP 2020) 2026-27 बैच से लागू है; जाँचें कि इससे ये नियम बदलते हैं या नहीं।*

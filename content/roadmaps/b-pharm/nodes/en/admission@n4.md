@@ -20,7 +20,7 @@ provenance:
 ---
 PCI's regulations set eligibility, not the entrance test. Admissions are run by **state bodies and universities**, and the process differs. For example:
 
-- **Uttar Pradesh:** for 2026-27, AKTU runs **UPTAC** counselling. The brochure lists **CUET UG 2026** as the exam for B.Pharm main counselling, and CUET UG 2026 and then Intermediate (10+2) for special counselling. For B.Pharm it asks for a pass in 10+2 with **Physics and Chemistry** compulsory and **Mathematics or Biology** ([UPTAC](https://uptac.samarth.edu.in/)).
+- **Uttar Pradesh:** for 2026-27, AKTU runs **UPTAC** counselling for institutions affiliated to AKTU and some other universities in UP. The brochure lists **CUET UG 2026** as the exam for B.Pharm main counselling, and CUET UG 2026 and then Intermediate (10+2) for special counselling. For B.Pharm it asks for a pass in 10+2 with **Physics and Chemistry** compulsory and **Mathematics or Biology** ([UPTAC](https://uptac.samarth.edu.in/)).
 - **Maharashtra:** the State Common Entrance Test Cell conducts admissions to professional courses, including **Pharmacy** ([CET Cell](https://cetcell.mahacet.org/)).
 - **CUET (UG)** is conducted by the National Testing Agency ([CUET](https://cuet.nta.nic.in/)).
 
