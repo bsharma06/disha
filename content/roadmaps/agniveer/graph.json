@@ -1,0 +1,45 @@
+{
+  "roadmap": "agniveer",
+  "kind": "job-role",
+  "title": {
+    "en": "Agniveer (Agnipath Scheme)",
+    "hi": "अग्निवीर (अग्निपथ योजना)"
+  },
+  "summary": {
+    "en": "From Class 10 or 12 to four years as an Agniveer in the Army, Navy or Air Force: who can apply, each service's selection stages, the pay package and Seva Nidhi, and what comes after.",
+    "hi": "10वीं या 12वीं से थल सेना, नौसेना या वायु सेना में चार साल के अग्निवीर तक: कौन आवेदन कर सकता है, हर सेना के चयन चरण, वेतन पैकेज और सेवा निधि, और उसके बाद का रास्ता।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-10-or-12", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "who-can-apply", "type": "eligibility", "badges": ["age-capped"], "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "army-agniveer-entries", "type": "eligibility", "badges": ["physical-standards"], "position": { "x": 125, "y": 270 } },
+    { "id": "n4", "slug": "navy-agniveer-ssr-mr", "type": "eligibility", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "agniveervayu-air-force", "type": "eligibility", "badges": ["12th-pass"], "position": { "x": 625, "y": 270 } },
+    { "id": "n6", "slug": "army-online-cee", "type": "stage", "position": { "x": 125, "y": 400 } },
+    { "id": "n7", "slug": "army-recruitment-rally", "type": "stage", "badges": ["physical-standards"], "position": { "x": 125, "y": 530 } },
+    { "id": "n8", "slug": "navy-inet-stage-1", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n9", "slug": "navy-stage-2", "type": "stage", "badges": ["physical-standards"], "position": { "x": 375, "y": 530 } },
+    { "id": "n10", "slug": "iaf-phase-1-online-test", "type": "stage", "position": { "x": 625, "y": 400 } },
+    { "id": "n11", "slug": "iaf-phase-2-and-medical", "type": "stage", "badges": ["physical-standards"], "position": { "x": 625, "y": 530 } },
+    { "id": "n12", "slug": "four-years-as-agniveer", "type": "post", "position": { "x": 375, "y": 660 } },
+    { "id": "n13", "slug": "regular-cadre-and-second-engagement", "type": "promotion", "position": { "x": 125, "y": 790 } },
+    { "id": "n14", "slug": "other-routes-after-agniveer", "type": "info", "route": "flexible", "position": { "x": 625, "y": 790 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n2", "to": "n5" },
+    { "from": "n3", "to": "n6" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n4", "to": "n8" },
+    { "from": "n8", "to": "n9" },
+    { "from": "n5", "to": "n10" },
+    { "from": "n10", "to": "n11" },
+    { "from": "n7", "to": "n12" },
+    { "from": "n9", "to": "n12" },
+    { "from": "n11", "to": "n12" },
+    { "from": "n12", "to": "n13" },
+    { "from": "n12", "to": "n14", "route": "flexible" }
+  ]
+}
