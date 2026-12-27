@@ -17,7 +17,7 @@ Qualification, age limits and attempts are set by each state, so they differ. Tw
 **Bihar (Integrated 72nd CCE)** ([BPSC 72nd CCE advertisement](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-Integrated-72th-CCE-PT_BPSC-20260505-p1euvo.pdf)):
 - **Qualification:** a graduate degree from a recognised university, or an equivalent, is mandatory. All certificates had to be issued by the last date of the online application. A few posts need a degree in particular subjects.
 - **Age on 01-08-2026:** minimum **20, 21 or 22** years depending on the service (for example **22** for the Bihar Administrative Service and **20** for DSP). Maximum **37** for unreserved men, **40** for unreserved women and for BC and EBC men and women, and **42** for SC and ST men and women. Candidates with disabilities get **10 years** more on the upper limit.
-- **Attempts:** the limit on attempts was removed by a 2003 resolution; Bihar government employees get at most **five** attempts during their service.
+- **Attempts:** the limit on attempts was removed by a 2003 resolution; Bihar government employees get at most **five** attempts during their service (counted from December 2022).
 - **Reservation** is only for natives of Bihar; women who are natives of Bihar get **35%** horizontal reservation.
 
 **Madhya Pradesh (State Service Examination 2027)** ([MPPSC advertisement 15/2026](https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf)):
