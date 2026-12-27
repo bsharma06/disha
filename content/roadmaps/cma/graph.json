@@ -1,0 +1,37 @@
+{
+  "roadmap": "cma",
+  "kind": "exam",
+  "title": {
+    "en": "CMA (Cost and Management Accountant)",
+    "hi": "सीएमए (कॉस्ट एंड मैनेजमेंट अकाउंटेंट)"
+  },
+  "summary": {
+    "en": "From Class 12 or a degree to a qualified Cost and Management Accountant: ICMAI Foundation, Intermediate, Final, practical training, membership and where a CMA works.",
+    "hi": "12वीं या ग्रेजुएशन से योग्य कॉस्ट एंड मैनेजमेंट अकाउंटेंट तक: ICMAI फाउंडेशन, इंटरमीडिएट, फाइनल, प्रैक्टिकल ट्रेनिंग, मेंबरशिप और सीएमए कहाँ काम करते हैं।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "start", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "foundation-eligibility", "type": "eligibility", "badges": ["12th-pass"], "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "direct-entry-intermediate", "type": "eligibility", "route": "alternative", "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "foundation-exam", "type": "stage", "position": { "x": 125, "y": 270 } },
+    { "id": "n5", "slug": "intermediate", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "practical-training", "type": "stage", "position": { "x": 625, "y": 530 } },
+    { "id": "n7", "slug": "final", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n8", "slug": "membership", "type": "post", "position": { "x": 375, "y": 660 } },
+    { "id": "n9", "slug": "careers", "type": "info", "position": { "x": 375, "y": 790 } },
+    { "id": "n10", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 750, "y": 400 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3", "route": "alternative" },
+    { "from": "n1", "to": "n10", "route": "flexible" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n3", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n6", "to": "n8" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n8", "to": "n9" }
+  ]
+}
