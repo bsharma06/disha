@@ -1,0 +1,33 @@
+{
+  "roadmap": "ugc-net",
+  "kind": "exam",
+  "title": {
+    "en": "UGC NET (National Eligibility Test)",
+    "hi": "यूजीसी नेट (राष्ट्रीय पात्रता परीक्षा)"
+  },
+  "summary": {
+    "en": "From a Master's degree to JRF, Assistant Professor eligibility or PhD admission: who can take UGC NET, the exam, and what each result category opens.",
+    "hi": "मास्टर डिग्री से जेआरएफ, असिस्टेंट प्रोफेसर की पात्रता या पीएचडी एडमिशन तक: यूजीसी नेट कौन दे सकता है, परीक्षा, और हर रिज़ल्ट कैटेगरी से क्या रास्ता खुलता है।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "masters-degree", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "qualifying-degree", "type": "eligibility", "badges": ["category-relaxation"], "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "age-limit", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "net-exam", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n5", "slug": "result-and-cutoffs", "type": "stage", "badges": ["category-relaxation"], "position": { "x": 375, "y": 530 } },
+    { "id": "n6", "slug": "jrf-and-assistant-professor", "type": "info", "badges": ["age-capped"], "position": { "x": 125, "y": 660 } },
+    { "id": "n7", "slug": "assistant-professor-and-phd", "type": "info", "position": { "x": 375, "y": 660 } },
+    { "id": "n8", "slug": "phd-admission-only", "type": "info", "position": { "x": 625, "y": 660 } },
+    { "id": "n9", "slug": "state-set", "type": "info", "route": "alternative", "position": { "x": 750, "y": 270 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n5", "to": "n8" },
+    { "from": "n2", "to": "n9", "route": "alternative" }
+  ]
+}
