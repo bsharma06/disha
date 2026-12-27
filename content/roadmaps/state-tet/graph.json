@@ -6,8 +6,8 @@
     "hi": "राज्य टीईटी (राज्य शिक्षक पात्रता परीक्षा)"
   },
   "summary": {
-    "en": "From a teacher-training course to teaching Classes I to VIII in your state: NCTE's TET rule, who can sit, Paper I and Paper II, the pass mark and certificate, with examples from Haryana and Maharashtra.",
-    "hi": "शिक्षक-प्रशिक्षण कोर्स से अपने राज्य में कक्षा 1 से 8 तक पढ़ाने तक: NCTE का टीईटी नियम, कौन बैठ सकता है, पेपर I और पेपर II, पास अंक और सर्टिफ़िकेट, हरियाणा और महाराष्ट्र के उदाहरणों के साथ।"
+    "en": "From a teacher-training course to teaching Classes I to VIII in your state: NCTE's TET rule, who can sit, Paper I and Paper II, the pass mark and certificate, with examples from Haryana, Maharashtra and Uttar Pradesh.",
+    "hi": "शिक्षक-प्रशिक्षण कोर्स से अपने राज्य में कक्षा 1 से 8 तक पढ़ाने तक: NCTE का टीईटी नियम, कौन बैठ सकता है, पेपर I और पेपर II, पास अंक और सर्टिफ़िकेट, हरियाणा, महाराष्ट्र और उत्तर प्रदेश के उदाहरणों के साथ।"
   },
   "nodes": [
     { "id": "n1", "slug": "aspiring-teacher", "type": "start", "position": { "x": 375, "y": 0 } },
