@@ -24,4 +24,4 @@ The CoA's NATA 2026 brochure accepts an aptitude test by **NTA (JEE)** as well a
 - **Two sessions:** exam dates 20, 21, 22, 23, 24 and 28 January 2027 (Session 1) and 2 to 7 April 2027 (Session 2). Your best NTA score counts.
 - **No age limit.** You must have passed Class 12 in 2025 or 2026, or be appearing in 2027.
 
-For B.Arch at **NITs, IIITs and other centrally funded institutes**, NTA requires Class 12 with **Mathematics, Physics and Chemistry**, and at least **75%** in Class 12 or a place in the **top 20 percentile** of your board (65% for SC/ST). See the separate **JEE Main** roadmap for counselling.
+For B.Arch at **NITs, IIITs and other centrally funded institutes** (seats filled through JoSAA/CSAB), [NTA's JEE (Main) page](https://nta.ac.in/Engineeringexam) requires Class 12 with **Mathematics, Physics and Chemistry**, and at least **75%** in Class 12 or a place in the **top 20 percentile** of your board (65% for SC/ST). See the separate **JEE Main** roadmap for counselling.

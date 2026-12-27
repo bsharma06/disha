@@ -17,8 +17,10 @@ Under the CoA (Minimum Standards of Architectural Education) Regulations, 2020, 
 - The course lasts at least **5 academic years (10 semesters)**, including **six months (one semester) of practical training** in the 8th or 9th semester.
 - You cannot start the 10th-semester thesis until you have completed the practical training.
 - The course must be finished within **8 years**; one extra year may be granted once in special circumstances.
-- An institution may offer an **exit option** if you have earned all credits of the first three years.
+- If you cannot complete the course in the prescribed time, an institution may offer an **exit option**, provided you have earned all credits of the first three years.
 
 The NATA 2026 brochure says about **369 institutions** in India teach architecture leading to recognised qualifications.
 
-*Editor to-do: check whether the 2021 to 2024 amendments changed these course rules.*
+The [2021 amendment](https://www.coa.gov.in/app/myauth/notification/B.ARCH_ELIGIBILITY_RELAXATION_NOTIFICATION_FOR_2021-2022.pdf) changed only the admission rule (Regulation 4(1)), not these course rules.
+
+*Editor to-do: check the 2022 and 2023 B.Arch eligibility relaxation files on coa.gov.in (scanned, no text layer) to confirm they also leave these course rules unchanged.*
