@@ -1,0 +1,35 @@
+{
+  "roadmap": "uceed",
+  "kind": "exam",
+  "title": {
+    "en": "UCEED (B.Des)",
+    "hi": "यूसीड (बी.डेस)"
+  },
+  "summary": {
+    "en": "From Class 12 in any stream to a B.Des at the IITs: who can take UCEED, the two-part exam, ranks and joint seat allocation.",
+    "hi": "किसी भी स्ट्रीम में 12वीं से IIT में बी.डेस तक: यूसीड कौन दे सकता है, दो भागों वाली परीक्षा, रैंक और जॉइंट सीट अलॉटमेंट।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12-any-stream", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "age-attempts-class-12", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "uceed-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "result-and-rank", "type": "stage", "badges": ["category-relaxation"], "position": { "x": 375, "y": 400 } },
+    { "id": "n5", "slug": "bdes-eligibility", "type": "eligibility", "badges": ["12th-pass"], "position": { "x": 125, "y": 530 } },
+    { "id": "n6", "slug": "joint-seat-allocation", "type": "stage", "position": { "x": 125, "y": 660 } },
+    { "id": "n7", "slug": "result-partnering-institutes", "type": "info", "route": "alternative", "position": { "x": 625, "y": 530 } },
+    { "id": "n8", "slug": "bdes-programmes", "type": "info", "position": { "x": 125, "y": 790 } },
+    { "id": "n9", "slug": "ceed-mdes", "type": "info", "route": "flexible", "position": { "x": 125, "y": 920 } },
+    { "id": "n10", "slug": "other-design-entrances", "type": "info", "route": "flexible", "position": { "x": 750, "y": 130 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n10", "route": "flexible" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n4", "to": "n7", "route": "alternative" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n8" },
+    { "from": "n8", "to": "n9", "route": "flexible" }
+  ]
+}
