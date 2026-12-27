@@ -1,4 +1,4 @@
 ---
 title: Other design entrances
 ---
-**NID DAT** (National Institute of Design) and **NIFT** run their own design entrance tests, separate from UCEED. Their roadmaps are coming soon.
+**NID DAT** and **NIFT** are separate design entrances, each with its own Disha roadmap.

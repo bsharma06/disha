@@ -4,6 +4,9 @@ resources:
   - title: "UCEED 2027 official website (IIT Bombay)"
     url: https://www.uceed.iitb.ac.in/2027/
     type: official
+  - title: "UCEED 2027 Information Brochure (PDF)"
+    url: https://www.uceed.iitb.ac.in/2027/assets/downloads/docs/UCEED2027_Information_Brochure.pdf
+    type: official
 provenance:
   source: https://www.uceed.iitb.ac.in/2027/eligibility-exam.html
   verified_on: null
