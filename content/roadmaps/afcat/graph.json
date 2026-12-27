@@ -1,0 +1,39 @@
+{
+  "roadmap": "afcat",
+  "kind": "exam",
+  "title": {
+    "en": "AFCAT (Air Force Common Admission Test)",
+    "hi": "एफकैट (AFCAT - वायु सेना सामान्य प्रवेश परीक्षा)"
+  },
+  "summary": {
+    "en": "From graduation to an Indian Air Force officer's commission: eligibility, the online AFCAT, NCC and GATE entries, the AFSB, medicals and the three branches.",
+    "hi": "ग्रेजुएशन से भारतीय वायु सेना में अफ़सर बनने तक: पात्रता, ऑनलाइन एफकैट, NCC और GATE एंट्री, AFSB, मेडिकल और तीनों ब्रांच।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "graduates", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 750, "y": 0 } },
+    { "id": "n3", "slug": "age-and-marital-status", "type": "eligibility", "badges": ["age-capped"], "position": { "x": 125, "y": 130 } },
+    { "id": "n4", "slug": "qualification", "type": "eligibility", "position": { "x": 625, "y": 130 } },
+    { "id": "n5", "slug": "afcat-online-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n6", "slug": "ncc-and-gate-entry", "type": "stage", "route": "alternative", "position": { "x": 750, "y": 270 } },
+    { "id": "n7", "slug": "afsb-testing", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n8", "slug": "medical-and-merit", "type": "stage", "badges": ["physical-standards"], "position": { "x": 375, "y": 530 } },
+    { "id": "n9", "slug": "flying-branch", "type": "post", "position": { "x": 125, "y": 660 } },
+    { "id": "n10", "slug": "ground-duty-technical", "type": "post", "position": { "x": 375, "y": 660 } },
+    { "id": "n11", "slug": "ground-duty-non-technical", "type": "post", "position": { "x": 625, "y": 660 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2", "route": "flexible" },
+    { "from": "n1", "to": "n3" },
+    { "from": "n1", "to": "n4" },
+    { "from": "n3", "to": "n5" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n4", "to": "n6", "route": "alternative" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n6", "to": "n7", "route": "alternative" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n8", "to": "n9" },
+    { "from": "n8", "to": "n10" },
+    { "from": "n8", "to": "n11" }
+  ]
+}
