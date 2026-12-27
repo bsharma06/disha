@@ -18,6 +18,6 @@ An **online objective test for 100 marks in 1 hour**, with three separately time
 - **Quantitative Aptitude:** 30 questions
 - **Reasoning Ability:** 30 questions
 
-**1/4 of the marks** for a question is deducted for each wrong answer; a blank answer has no penalty. Questions other than English are in English and Hindi.
+**1/4 of the marks** for a question is deducted for each wrong answer; a blank answer has no penalty. Questions other than English are [in English and Hindi](https://sbi.bank.in/documents/77530/57941334/22072026_SBI+%28PO%29+PRE+IH+Eng+2026.pdf/5518888e-7662-47a8-e916-00b1957ca830?t=1784718598145).
 
 There is **no sectional cut-off**. A category-wise merit list is drawn on aggregate marks, and about **10 times** the vacancies in each category are shortlisted for the main exam.

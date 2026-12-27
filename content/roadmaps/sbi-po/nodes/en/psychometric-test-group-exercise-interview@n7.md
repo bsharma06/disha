@@ -12,7 +12,7 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-**Psychometric test:** a personality-profiling test whose findings are placed before the interview panel. In 2026 it was held **online in remote proctored mode** on 31 October 2026, and appearing in it was **mandatory** to be allowed into the group exercise and interview.
+**Psychometric test:** a personality-profiling test whose findings are placed before the interview panel. The advertisement allows it to be held in proctored mode or at exam centres. In 2026 it was held [**online in remote proctored mode** on 31 October 2026, and appearing in it was **mandatory** to be allowed into the group exercise and interview](https://sbi.bank.in/webfiles/uploads/files_2627/10/Important_Notice_for_Psychometric_Test.pdf).
 
 **Group exercise (20 marks) and interview (30 marks):** 50 marks in all; the minimum qualifying marks are decided by the Bank. You produce your original documents (eligibility, category certificate, proof of date of birth) at the interview.
 
