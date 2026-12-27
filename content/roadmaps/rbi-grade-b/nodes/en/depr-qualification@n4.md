@@ -13,6 +13,6 @@ provenance:
 
 - Minimum **55% marks** or an equivalent grade (**50%** for SC/ST/PwBD, if posts are reserved for them).
 - **Desirable:** a doctorate in economics, research or teaching experience, or publications in standard journals.
-- M.Phil. and Ph.D. holders in economics get **2 and 4 years** of upper age relaxation.
+- M.Phil. and Ph.D. holders in economics get **2 and 4 years** of upper age relaxation (not added on top of category relaxations). Research or teaching experience at a recognised university gives up to 3 more years of relaxation, on the same terms.
 
 You can apply for **either DEPR or DSIM**, not both.

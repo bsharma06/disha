@@ -9,4 +9,4 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-This map is for graduates and postgraduates who want to become an officer at the **Reserve Bank of India (RBI)**, India's central bank. Recruitment is run by the **Reserve Bank of India Services Board**. The **General** stream is the main route; **DEPR** (economics and finance) and **DSIM** (statistics and data) are specialist streams for postgraduates.
+This map is for graduates and postgraduates who want to become an officer at the **Reserve Bank of India (RBI)**, India's central bank. Recruitment is run by the **Reserve Bank of India Services Board**. The **General** stream is the main route; **DEPR** (economics and finance) and **DSIM** (statistics and data) are specialist streams: DEPR needs a master's degree, and DSIM a master's or a four-year bachelor's degree in the listed subjects.

@@ -13,8 +13,8 @@ provenance:
 
 - a **Master's degree** with at least **55%** in Statistics, Mathematics, Mathematical or Applied Statistics, Quantitative Economics, Econometrics, Informatics or a related branch;
 - a **Master's degree** with at least **55%** in Data Science, Artificial Intelligence, Machine Learning, Big Data Analytics or a related branch;
-- a **four-year Bachelor's degree** with at least **60%** in one of these subjects (Statistics, Data Science, AI, ML and the others listed).
+- a **four-year Bachelor's degree** with at least **60%** in Statistics, Mathematical or Applied Statistics, Quantitative Economics, Econometrics, Informatics, Data Science, Artificial Intelligence, Machine Learning, Big Data Analytics or a related branch (Mathematics is listed only for the master's route).
 
-SC/ST/PwBD candidates need **50%**, if posts are reserved for them. A doctorate in these subjects gets preference; M.Phil. and Ph.D. holders get **2 and 4 years** of upper age relaxation.
+SC/ST/PwBD candidates need **50%**, if posts are reserved for them. A doctorate in these subjects gets preference; M.Phil. and Ph.D. holders get **2 and 4 years** of upper age relaxation (not added on top of category relaxations). Research or teaching experience at a recognised university gives up to 3 more years of relaxation, on the same terms.
 
 You can apply for **either DEPR or DSIM**, not both.

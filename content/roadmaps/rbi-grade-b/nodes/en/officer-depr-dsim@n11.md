@@ -14,4 +14,4 @@ provenance:
 ---
 Candidates selected through the DEPR or DSIM stream join the **DEPR/DSIM cadre** as Officers in Grade 'B'. The **2026 advertisement** had **10** DEPR and **10** DSIM vacancies.
 
-The same Grade 'B' pay terms apply: starting basic pay **₹78,450 a month** in 2026, two years' probation (extendable up to four), posting anywhere in India, and the National Pension System plus gratuity.
+The same Grade 'B' pay terms apply: starting basic pay **₹78,450 a month** in 2026, two years' probation (extendable up to four), posting anywhere in India, and the Defined Contribution New Pension Scheme (NPS) plus gratuity.

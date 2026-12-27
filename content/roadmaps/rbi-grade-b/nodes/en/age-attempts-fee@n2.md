@@ -15,8 +15,8 @@ Upper age relaxation (2026):
 
 - **SC/ST:** up to 5 years, if posts are reserved for them
 - **OBC:** up to 3 years, if posts are reserved for them
-- **PwBD:** up to 10 years (Gen/EWS), 13 years (OBC), 15 years (SC/ST)
-- **Ex-servicemen** with at least five years' military service: up to 5 years
+- **PwBD:** up to 10 years (Gen/EWS), 13 years (OBC), 15 years (SC/ST), subject to PwBD vacancies being reserved in that post
+- **Ex-servicemen** with at least five years' military service: up to 5 years (not if released at their own request or for misconduct)
 - **M.Phil. / Ph.D.:** upper age limit 32 / 34 years
 - **Officer experience** in scheduled commercial banks, public sector insurers, AIFIs or RBI: up to 3 years (the limit may not exceed 33 years)
 
