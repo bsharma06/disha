@@ -1,0 +1,34 @@
+{
+  "roadmap": "nift",
+  "kind": "exam",
+  "title": {
+    "en": "NIFT (Fashion): B.Des and B.F.Tech",
+    "hi": "निफ्ट (फ़ैशन): बी.डेस और बी.एफ.टेक"
+  },
+  "summary": {
+    "en": "From Class 12 to a B.Des or B.F.Tech at the National Institute of Fashion Technology: eligibility, the NIFT Entrance Examination, the Situation Test, seat allocation, lateral entry and the master's programmes.",
+    "hi": "12वीं से राष्ट्रीय फ़ैशन टेक्नोलॉजी संस्थान (निफ्ट) में बी.डेस या बी.एफ.टेक तक: पात्रता, निफ्ट प्रवेश परीक्षा, सिचुएशन टेस्ट, सीट आवंटन, लैटरल एंट्री और मास्टर्स प्रोग्राम।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "class-12", "type": "start", "badges": ["12th-pass"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "who-can-apply", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "niftee", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "b-des", "type": "stage", "position": { "x": 125, "y": 400 } },
+    { "id": "n5", "slug": "b-ftech", "type": "stage", "position": { "x": 625, "y": 400 } },
+    { "id": "n6", "slug": "situation-test", "type": "stage", "position": { "x": 125, "y": 530 } },
+    { "id": "n7", "slug": "seat-allocation", "type": "stage", "position": { "x": 375, "y": 660 } },
+    { "id": "n8", "slug": "masters-at-nift", "type": "info", "route": "flexible", "position": { "x": 375, "y": 790 } },
+    { "id": "n9", "slug": "lateral-entry", "type": "info", "badges": ["age-capped"], "route": "alternative", "position": { "x": 750, "y": 130 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n3", "to": "n5" },
+    { "from": "n4", "to": "n6" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n7", "to": "n8", "route": "flexible" },
+    { "from": "n1", "to": "n9", "route": "alternative" }
+  ]
+}
