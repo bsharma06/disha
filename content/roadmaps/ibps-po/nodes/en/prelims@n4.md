@@ -15,4 +15,4 @@ The first stage is an **online objective test of 100 questions for 100 marks in 
 - **Quantitative Aptitude:** 35 questions, 30 marks
 - **Reasoning Ability:** 35 questions, 40 marks
 
-You must clear the cut-off in **each of the three tests**. **0.25 of the marks** for a question is deducted for each wrong answer; a blank answer has no penalty. The prelims only shortlists candidates for the main exam.
+You must clear the cut-off in **each of the three tests**. **0.25 of the marks** for a question is deducted for each wrong answer; a blank answer has no penalty. English Language is in English only; the other two tests are in English and Hindi. The prelims only shortlists candidates for the main exam.

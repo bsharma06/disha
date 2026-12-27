@@ -17,4 +17,6 @@ The main exam has **four objective tests (170 questions, 200 marks, 160 minutes)
 - **Data Analysis and Interpretation:** 40 questions, 60 marks, 45 minutes
 - **Descriptive paper (essay and comprehension):** 2 questions, 25 marks, 30 minutes, in English
 
+English Language and the descriptive paper are in English only; Reasoning, the awareness test and Data Analysis are in English and Hindi.
+
 The same **0.25 penalty** applies to wrong objective answers. You need a minimum score in each test and in total. **Only main exam marks** count for the shortlist and the final merit list, not prelims marks.
