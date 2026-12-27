@@ -18,6 +18,6 @@ According to ICSI's Membership FAQ, you can apply for **Associate membership (AC
 - Completed the prescribed **training**, or been exempted from it on the basis of experience (you must generate the TCC before applying online), and
 - Reached the **age of 21** on the date of application, as per your Class 10 or school-leaving certificate.
 
-You apply online on ICSI's Stimulate portal. Members can later apply for **Fellow membership (FCS)** through the same portal.
+You apply online on ICSI's Stimulate portal.
 
-*Editor to-do: add the Fellow membership eligibility from the CS Regulations or ICSI's membership pages.*
+**Fellow membership (FCS)** (Membership FAQ Q 66): members who have been Associates for at least **five continuous years**, with a clean disciplinary record for the past five years and the required Professional Development credit hours, can apply for Fellowship through the same portal.

@@ -10,6 +10,12 @@ resources:
   - title: "ICSI: Training Guidelines, 2024"
     url: https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/training-guidelines-5fc78cf8.pdf
     type: official
+  - title: "ICSI: Qualifying marks for CS examinations"
+    url: https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/qualifying-marks-new.pdf
+    type: official
+  - title: "Company Secretaries Regulations, 1982"
+    url: https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/book-company-secretaies-regulations-1982-8-1-2025_jdV3TVm.pdf
+    type: official
 provenance:
   source: https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/ppt-6eb5a38d.pdf
   verified_on: null
@@ -29,6 +35,8 @@ The Executive Programme has **two groups**, according to ICSI's "About the CS co
 - By **30 November**: both groups in June of the next year
 - By **31 January**: one group in June of the same year
 
-After registering, you attend a **Three Days Orientation Programme (TDOP)** within 3 months; ICSI's Training Guidelines make it a pre-requisite for filling in the examination form. Executive and Professional registrations are valid for **five years** (Student Services FAQ).
+Students registering from **1 January 2026** attend a **Three Days Orientation Programme (TDOP)** within 3 months of registering; ICSI's Training Guidelines make it a pre-requisite for filling in the examination form. Executive and Professional registrations are valid for **five years** (Student Services FAQ).
 
-*Editor to-do: add the Executive Programme pass marks and exam medium from the CS Regulations or an ICSI examination notice.*
+**To pass** (Company Secretaries Regulations, 1982, regulation 36(2)-(3), and ICSI's qualifying-marks notice): to pass a group you need at least **40% in each paper** and **50% in the aggregate** of that group's papers, in one sitting.
+
+*Editor to-do: add the exam medium from an ICSI examination notice.*

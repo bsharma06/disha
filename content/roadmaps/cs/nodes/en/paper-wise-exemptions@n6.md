@@ -1,5 +1,5 @@
 ---
-title: Paper-wise exemptions for graduates
+title: Paper-wise exemptions for higher qualifications
 resources:
   - title: "ICSI: Paper-wise exemption on the basis of higher qualifications (Syllabus 2022)"
     url: https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/attention-students-reciprocal-exemption-new-syllabus-2022.pdf

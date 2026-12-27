@@ -13,6 +13,9 @@ resources:
   - title: "ICSI: Practical Training Exemption"
     url: https://www.icsi.edu/students/practical-training-exemption
     type: official
+  - title: "ICSI: Training Clearance Certificate (TCC) announcement"
+    url: https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/training-clearance-certificate-tcc-for-applying-to-the-associate-membership-w-e-f-01st-november-2020_0Kge9QH.pdf
+    type: official
 ---
 ICSI की **ट्रेनिंग गाइडलाइंस, 2024** (न्यू ट्रेनिंग स्ट्रक्चर 2020) के अनुसार ट्रेनिंग इस क्रम में होती है:
 
@@ -22,4 +25,4 @@ ICSI की **ट्रेनिंग गाइडलाइंस, 2024** (न�
 
 **छूट:** प्रोफेशनल प्रोग्राम पास करने के बाद, तय कार्य-अनुभव वाले छात्र गाइडलाइंस के सेक्शन 7 के तहत प्रैक्टिकल ट्रेनिंग (EDP सहित) से छूट के लिए आवेदन कर सकते हैं।
 
-ट्रेनिंग पूरी होने पर सदस्यता के आवेदन के लिए Stimulate पोर्टल से एक **ट्रेनिंग क्लीयरेंस सर्टिफ़िकेट (TCC)** मिलता है।
+ट्रेनिंग पूरी होने पर सदस्यता के आवेदन के लिए Stimulate पोर्टल से एक **[ट्रेनिंग क्लीयरेंस सर्टिफ़िकेट (TCC)](https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/training-clearance-certificate-tcc-for-applying-to-the-associate-membership-w-e-f-01st-november-2020_0Kge9QH.pdf)** मिलता है।

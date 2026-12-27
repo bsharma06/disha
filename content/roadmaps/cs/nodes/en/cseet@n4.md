@@ -15,7 +15,7 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-From the **June 2026** session, ICSI holds a restructured, **centre-based** CSEET in the first week of **February, June and October**.
+From the **June 2026** session, ICSI holds a restructured, **centre-based** CSEET **three times a year**, in the first week of **February, June and October**.
 
 **Papers** (restructured CSEET), one per day over four days:
 
