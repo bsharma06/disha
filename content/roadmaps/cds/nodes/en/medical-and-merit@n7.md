@@ -17,13 +17,10 @@ provenance:
 - **Merit:** you need UPSC's minimum marks in the written exam and the SSB's minimum marks separately. The merit list is made on the **total of written and SSB marks** (300 + 300 for IMA, INA and AFA; 200 + 200 for OTA). Final selection depends on merit, medical fitness and vacancies.
 - **Physical standards on arrival** at IMA and OTA (from the 2027 notice):
 
-| Activity | Men | Women |
-|---|---|---|
-| 2.4 km run | 10 min 30 s | 13 min |
-| Push-ups | 40 | 15 |
-| Pull-ups | 6 | 2 |
-| Sit-ups | 30 | 25 |
-
-Also two sets of 30 squats and two sets of 10 lunges, and the fundamentals of swimming.
+  - **2.4 km run:** men 10 min 30 s, women 13 min
+  - **Push-ups:** men 40, women 15
+  - **Pull-ups:** men 6, women 2
+  - **Sit-ups:** men 30, women 25
+  - Two sets of 30 squats, two sets of 10 lunges, and the fundamentals of swimming
 
 *Editor to-do: add the height, weight and eyesight standards from the Joint Order Manual on joinindianarmy.nic.in (the notice only points to it).*

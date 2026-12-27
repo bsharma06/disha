@@ -19,12 +19,8 @@ Apply online at **upsconline.nic.in** only. The fee is **Rs. 200**; women, SC an
 
 **Papers (CDS (I) 2027):** all objective, 2 hours each, 100 marks each.
 
-| Paper | IMA, INA, AFA | OTA |
-|---|---|---|
-| English | Yes | Yes |
-| General Knowledge | Yes | Yes |
-| Elementary Mathematics | Yes | No |
-| Written total | 300 | 200 |
+- **IMA, INA and AFA:** English, General Knowledge and Elementary Mathematics (300 marks).
+- **OTA:** English and General Knowledge (200 marks).
 
 - Elementary Mathematics is of **Matriculation (Class 10) level**; the other papers are about graduate level.
 - General Knowledge and Elementary Mathematics papers are set in **Hindi and English**.
