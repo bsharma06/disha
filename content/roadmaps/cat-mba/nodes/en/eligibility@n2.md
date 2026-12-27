@@ -28,4 +28,4 @@ For **CAT 2026**, you must meet **one** of these conditions ([Information Bullet
 - Meeting the minimum eligibility does **not** ensure that an IIM will shortlist you.
 - **No age limit** for taking CAT ([CAT FAQs](https://iimcat.ac.in/)). Appearing in CAT counts as an attempt, and you cannot take it for practice if you are not eligible.
 
-**Reservation at IIMs:** 15% of seats for SC, 7.5% for ST, 27% for NC-OBC, up to 10% for EWS, and 5% for Persons with Benchmark Disabilities (PwBD). For CAT 2026, NC-OBC certificates had to be issued on or after 1 April 2026, and EWS certificates had to be valid for 2026-27. The category cannot be changed after registration.
+**Reservation at IIMs:** 15% of seats for SC, 7.5% for ST, 27% for NC-OBC, up to 10% for EWS, and 5% for Persons with Benchmark Disabilities (PwBD). For CAT 2026, NC-OBC certificates had to be issued on or after 1 April 2026, and EWS certificates had to be valid for 2026-27, based on income for the financial year 2025-26. The category cannot be changed after registration.

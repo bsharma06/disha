@@ -4,12 +4,6 @@ resources:
   - title: "IIM Ahmedabad PGP 2027-29 admission policy (PDF)"
     url: https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf
     type: official
-  - title: "IIM Bangalore PGP 2027-29 admission procedure (PDF)"
-    url: https://www.iimb.ac.in/sites/default/files/inline-files/pgp-admissions-process-2027.pdf
-    type: official
-  - title: "IIM Bangalore website"
-    url: https://www.iimb.ac.in/
-    type: official
 provenance:
   source: https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf
   verified_on: null
@@ -24,8 +18,4 @@ Each IIM sets its **own eligibility, cut-offs and weights** and runs its own sel
 - Minimum CAT 2026 percentile (non-PwD): overall 95 and 85 in each section for General and EWS; 90 and 80 for NC-OBC; 85 and 75 for SC; 75 and 65 for ST. PwD cut-offs are lower.
 - The shortlist for the next round was expected, tentatively, by the second week of January 2027.
 
-**Example: IIM Bangalore, PGP 2027-29** ([admission procedure](https://www.iimb.ac.in/sites/default/files/inline-files/pgp-admissions-process-2027.pdf)):
-
-- You submit IIMB's own online application, with a statement of purpose and **two reference letters**.
-- The first shortlist needs a positive raw score in every CAT section and minimum percentiles.
-- A pre-interview score out of 100: CAT 55, 10th 10, 12th 10, bachelor's 10, work experience or professional course 10, gender diversity 5.
+*Editor to-do: Add a second IIM example (e.g. IIMB PGP 2027-29 admission process) after checking its PDF in a browser.*
