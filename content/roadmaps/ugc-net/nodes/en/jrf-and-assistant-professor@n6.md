@@ -15,6 +15,7 @@ provenance:
 Eligible for **all three**: the Junior Research Fellowship, appointment as Assistant Professor, and PhD admission.
 
 - JRF awardees can do research in the subject of their post-graduation or a related subject. They receive a UGC fellowship under various schemes, **subject to finding a place** in a university, IIT or institution.
+- JRF has an upper age limit: not more than **30 years** as on 01.12.2026, with relaxations (see Age limit).
 - The JRF offer is valid for **three years** from the date of the JRF Award Letter.
 - JRF-qualified candidates are admitted to a PhD on the basis of an **interview**, as per the UGC PhD Regulations, 2022.
 

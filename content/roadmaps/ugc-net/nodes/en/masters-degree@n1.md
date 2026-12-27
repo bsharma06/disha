@@ -12,4 +12,4 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-For students and graduates who want to teach in a college or university, or do a PhD. UGC NET is conducted by the **National Testing Agency (NTA)** for the **University Grants Commission (UGC)**. It decides whether you are eligible for three things, in Indian universities and colleges: the Junior Research Fellowship (JRF), appointment as Assistant Professor, and admission to a PhD.
+For students and graduates who want to teach in a college or university, or do a PhD. UGC NET is conducted by the **National Testing Agency (NTA)** for the **University Grants Commission (UGC)**. It decides whether **Indian nationals** are eligible for three things, in Indian universities and colleges: the Junior Research Fellowship (JRF), appointment as Assistant Professor, and admission to a PhD.
