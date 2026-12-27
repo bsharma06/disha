@@ -12,7 +12,7 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-The **Indian Foreign Service** (India's diplomatic service) is filled through the CSE. Only **citizens of India** can be appointed to it.
+The **Indian Foreign Service** is filled through the CSE. Only **citizens of India** can be appointed to it.
 
 Like the IAS, a member of the IFS appointed through an earlier exam who continues in the service cannot appear in the CSE again.
 

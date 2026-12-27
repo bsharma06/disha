@@ -10,8 +10,8 @@
     "hi": "ग्रेजुएशन से आईएएस, आईपीएस, आईएफएस और दूसरी केंद्रीय सेवाओं तक: पात्रता, प्रयास, प्रीलिम्स, मेन्स, इंटरव्यू (पर्सनैलिटी टेस्ट) और सेवा आवंटन।"
   },
   "nodes": [
-    { "id": "n1", "slug": "graduate", "type": "start", "badges": ["graduate-only"], "position": { "x": 375, "y": 0 } },
-    { "id": "n2", "slug": "qualification-nationality", "type": "eligibility", "badges": ["graduate-only"], "position": { "x": 125, "y": 130 } },
+    { "id": "n1", "slug": "graduate", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "qualification-nationality", "type": "eligibility", "position": { "x": 125, "y": 130 } },
     { "id": "n3", "slug": "age-attempts", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 625, "y": 130 } },
     { "id": "n4", "slug": "prelims", "type": "stage", "position": { "x": 375, "y": 270 } },
     { "id": "n5", "slug": "mains", "type": "stage", "position": { "x": 375, "y": 400 } },
