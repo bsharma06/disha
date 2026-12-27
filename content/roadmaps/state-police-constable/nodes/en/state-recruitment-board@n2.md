@@ -27,7 +27,7 @@ Constable recruitment is run by a **board in each state**, and it publishes the 
 - **Bihar:** the **Central Selection Board of Constable (CSBC)** recruits constables for Bihar Police and Bihar Special Armed Police ([CSBC](https://csbc.bihar.gov.in/)).
 - **Haryana:** the **Haryana Staff Selection Commission (HSSC)** recruits Male and Female Constables (General Duty) and Male Constables (Government Railway Police) under Advertisement 01/2026 ([HSSC](https://hssc.gov.in/)).
 - **Madhya Pradesh:** the **Employees Selection Board (ESB)** conducts the **Police Constable (GD) Recruitment Test 2026** ([ESB](https://esb.mp.gov.in/rulebooks/rule_books.htm)).
-- **Rajasthan:** recruitment notices are published by **Rajasthan Police** ([Rajasthan Police](https://police.rajasthan.gov.in/)).
+- **Rajasthan:** see the official [Rajasthan Police](https://police.rajasthan.gov.in/) website.
 
 Always read your own state's latest advertisement before you apply.
 
