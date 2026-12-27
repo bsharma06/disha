@@ -9,7 +9,7 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-Only for **Havaldar**. Candidates are shortlisted in the ratio of **1:7** (vacancies to candidates) on Session-II marks. CBIC and CBN hold the test at their own centres.
+Only for **Havaldar**. Candidates are shortlisted in the ratio of **1:7** (vacancies to candidates) on Session-II marks. CBIC and CBN hold the test at centres they choose, and you may be called to any centre in India.
 
 **Physical Efficiency Test (walking):**
 
