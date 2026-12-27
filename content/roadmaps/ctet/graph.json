@@ -1,0 +1,35 @@
+{
+  "roadmap": "ctet",
+  "kind": "exam",
+  "title": {
+    "en": "CTET (Central Teacher Eligibility Test)",
+    "hi": "सीटीईटी (केंद्रीय शिक्षक पात्रता परीक्षा)"
+  },
+  "summary": {
+    "en": "From a teacher-training course to teaching Classes I to VIII: the NCTE qualifications for Paper I and Paper II, the exam, the pass mark, and where a CTET certificate counts.",
+    "hi": "शिक्षक-प्रशिक्षण कोर्स से कक्षा 1 से 8 तक पढ़ाने तक: पेपर I और पेपर II के लिए NCTE की योग्यता, परीक्षा, पास अंक, और सीटीईटी सर्टिफ़िकेट कहाँ मान्य है।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "aspiring-teacher", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "paper-1-qualifications", "type": "eligibility", "badges": ["12th-pass", "category-relaxation"], "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "paper-2-qualifications", "type": "eligibility", "badges": ["category-relaxation"], "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "application-and-fee", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "paper-1", "type": "stage", "position": { "x": 125, "y": 400 } },
+    { "id": "n6", "slug": "paper-2", "type": "stage", "position": { "x": 625, "y": 400 } },
+    { "id": "n7", "slug": "result-and-certificate", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n8", "slug": "where-ctet-counts", "type": "info", "position": { "x": 125, "y": 660 } },
+    { "id": "n9", "slug": "state-tet", "type": "info", "route": "flexible", "position": { "x": 625, "y": 660 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n4", "to": "n6" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n7", "to": "n9", "route": "flexible" }
+  ]
+}
