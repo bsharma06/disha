@@ -1,0 +1,34 @@
+{
+  "roadmap": "state-tet",
+  "kind": "exam",
+  "title": {
+    "en": "State TET (State Teacher Eligibility Tests)",
+    "hi": "राज्य टीईटी (राज्य शिक्षक पात्रता परीक्षा)"
+  },
+  "summary": {
+    "en": "From a teacher-training course to teaching Classes I to VIII in your state: NCTE's TET rule, who can sit, Paper I and Paper II, the pass mark and certificate, with examples from Haryana and Maharashtra.",
+    "hi": "शिक्षक-प्रशिक्षण कोर्स से अपने राज्य में कक्षा 1 से 8 तक पढ़ाने तक: NCTE का टीईटी नियम, कौन बैठ सकता है, पेपर I और पेपर II, पास अंक और सर्टिफ़िकेट, हरियाणा और महाराष्ट्र के उदाहरणों के साथ।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "aspiring-teacher", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "ncte-tet-rule", "type": "info", "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "your-state-tet", "type": "info", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "who-can-sit", "type": "eligibility", "badges": ["category-relaxation"], "position": { "x": 375, "y": 400 } },
+    { "id": "n5", "slug": "paper-1", "type": "stage", "position": { "x": 125, "y": 530 } },
+    { "id": "n6", "slug": "paper-2", "type": "stage", "position": { "x": 625, "y": 530 } },
+    { "id": "n7", "slug": "pass-mark-and-certificate", "type": "stage", "position": { "x": 375, "y": 660 } },
+    { "id": "n8", "slug": "teacher-recruitment", "type": "info", "position": { "x": 375, "y": 790 } },
+    { "id": "n9", "slug": "ctet", "type": "info", "route": "flexible", "position": { "x": 750, "y": 270 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n4", "to": "n6" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n6", "to": "n7" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n2", "to": "n9", "route": "flexible" }
+  ]
+}
