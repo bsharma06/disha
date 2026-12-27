@@ -16,4 +16,6 @@ This map is for students who have passed **Class 10** or an **ITI**, and want a 
 
 Railway Recruitment Boards (RRBs) invite the applications on behalf of the Railway Recruitment Cells (RRCs) through a Centralised Employment Notification (CEN). The latest Level 1 notice is **CEN No. 09/2025** ("Recruitment for Various Posts in Level 1 of 7th CPC Pay Matrix").
 
-You apply to **only one RRB**. More than one application, to the same RRB or to different RRBs, leads to rejection of all of them.
+You apply to **only one RRB**. More than one application, to the same RRB or to different RRBs, leads to rejection of all of them and a ban from future RRB and RRC exams.
+
+If a PDF link does not open, open the RRB website first, choose any RRB, then go to **Recruitment (CENs)**, **09/2025** and **Notification**.

@@ -23,4 +23,6 @@ The section split is indicative. **1/3 mark** is deducted for each wrong answer.
 
 Minimum marks to be shortlisted: **40% for UR and EWS**, **30% for OBC-NCL, SC and ST**. These may be relaxed by 2 marks for PwBD candidates if there are not enough PwBD candidates for the reserved vacancies.
 
-Candidates are shortlisted for the PET, railway by railway, at about **three times the vacancies**, on CBT merit.
+Candidates are shortlisted for the PET, railway by railway, at about **three times the vacancies of each community** (the ratio can change), on CBT merit.
+
+If a PDF link does not open, open the RRB website first, choose any RRB, then go to **Recruitment (CENs)**, **09/2025** and **Notification**.

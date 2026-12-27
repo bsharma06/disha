@@ -20,3 +20,5 @@ The PET is **mandatory and qualifying**. Each part is done in **one chance**:
 The weight (a sand bag without a handle) comes first; failing it ends the PET there. The run follows after a recovery gap. Transgender candidates take the women's standards.
 
 **Exempted from the PET:** PwBD candidates, Ex-Servicemen and Course Completed Act Apprentices.
+
+If a PDF link does not open, open the RRB website first, choose any RRB, then go to **Recruitment (CENs)**, **09/2025** and **Notification**.

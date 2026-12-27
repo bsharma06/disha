@@ -15,7 +15,7 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-All posts in CEN 09/2025 are in **Level 1 of the 7th CPC Pay Matrix**, with an **initial pay of Rs. 18,000**. You choose one RRB/railway zone and give your order of preference for its posts; posts you don't opt for are not offered to you.
+All posts in CEN 09/2025 are in **Level 1 of the 7th CPC Pay Matrix**, with an **initial pay of Rs. 18,000**. You choose one RRB/railway zone and give your order of preference for its posts. Posts you don't opt for are treated as unwanted, though the RRC may still allot one in administrative interest if you meet its requirements.
 
 Posts and medical standards (Annexure-A, as revised by Corrigendum 3):
 
@@ -26,5 +26,7 @@ Posts and medical standards (Annexure-A, as revised by Corrigendum 3):
 - **Mechanical:** Assistant Carriage and Wagon (B-1)
 
 Annexure-A also shows which posts suit which benchmark disabilities.
+
+If a PDF link does not open, open the RRB website first, choose any RRB, then go to **Recruitment (CENs)**, **09/2025** and **Notification**.
 
 *Editor to-do: add the Level 1 pay range and the promotion path for each post from the 7th CPC pay matrix and the railway recruitment rules; the CEN gives only the initial pay.*

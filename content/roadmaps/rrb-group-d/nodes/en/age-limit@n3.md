@@ -28,4 +28,6 @@ Upper age relaxation:
 
 The notice lists further relaxations (for example for serving railway staff, and for widowed, divorced or judicially separated women). If you qualify on more than one ground, you get the largest one, not the total. SC, ST and OBC-NCL candidates applying against UR vacancies get no age relaxation.
 
-Your date of birth must match your Class 10 (Matriculation/SSLC) certificate.
+Your date of birth must match your Class 10 (Matriculation/SSLC) certificate (or an equivalent certificate; candidates with only an ITI or NAC may use that certificate).
+
+If a PDF link does not open, open the RRB website first, choose any RRB, then go to **Recruitment (CENs)**, **09/2025** and **Notification**.

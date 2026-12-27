@@ -21,8 +21,8 @@ Then comes the **Medical Examination** for the posts you opted for. The notice g
 - **B-1:** 6/9, 6/12 with or without glasses (up to 4D), plus the same tests.
 - **C-1:** 6/12, 6/18 with or without glasses.
 
-Candidates who had **LASIK** or other surgery to correct refractive error are **not eligible for A-2 and A-3 posts**. If you are found unfit for an opted post, **no other post is offered**; one medical appeal may be allowed on payment.
+Candidates who had **LASIK** or other surgery to correct refractive error are **not eligible for A-2 and A-3 posts**. They may be eligible for B-1 and C-1 posts, subject to the conditions in a Railway Board letter of 25.08.2022, and must submit the Annexure-VII declaration at DV. If you are found unfit for an opted post, **no other post is offered**; one medical appeal may be allowed on payment.
 
 RRBs and RRCs only recommend empanelled names; the railway administration makes the appointment.
 
-*Editor to-do: the CEN FAQ (Q18) says LASIK candidates are "conditionally eligible" for A2 and A3 posts, which conflicts with para 3.0 of the CEN; check which applies.*
+If a PDF link does not open, open the RRB website first, choose any RRB, then go to **Recruitment (CENs)**, **09/2025** and **Notification**.
