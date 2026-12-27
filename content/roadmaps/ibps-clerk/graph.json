@@ -1,0 +1,32 @@
+{
+  "roadmap": "ibps-clerk",
+  "kind": "exam",
+  "title": {
+    "en": "IBPS Clerk (Customer Service Associate)",
+    "hi": "आईबीपीएस क्लर्क (कस्टमर सर्विस एसोसिएट)"
+  },
+  "summary": {
+    "en": "From graduation to a clerical post in a public sector bank: eligibility, the preliminary and main exams, the local language test and provisional allotment.",
+    "hi": "ग्रेजुएशन से सरकारी (पब्लिक सेक्टर) बैंक में क्लर्क पद तक: पात्रता, प्रीलिम्स और मेन्स परीक्षा, स्थानीय भाषा टेस्ट और प्रोविज़नल अलॉटमेंट।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "graduate", "type": "start", "badges": ["graduate-only"], "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "qualification", "type": "eligibility", "badges": ["graduate-only"], "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "age-limit", "type": "eligibility", "badges": ["age-capped", "category-relaxation"], "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "preliminary-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n5", "slug": "main-exam", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "provisional-allotment", "type": "stage", "position": { "x": 375, "y": 530 } },
+    { "id": "n7", "slug": "customer-service-associate", "type": "post", "position": { "x": 375, "y": 660 } },
+    { "id": "n8", "slug": "other-bank-exams", "type": "info", "route": "flexible", "position": { "x": 750, "y": 0 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3" },
+    { "from": "n1", "to": "n8", "route": "flexible" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n6", "to": "n7" }
+  ]
+}
