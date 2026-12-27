@@ -4,12 +4,15 @@ resources:
   - title: "SSC Constable (GD) 2026 notice (PDF)"
     url: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf
     type: official
+  - title: "SSC corrigendum on medical guidelines, 29 April 2026 (PDF)"
+    url: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_29042026.pdf
+    type: official
 provenance:
   source: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf
   verified_on: null
   verified_by: null
 ---
-The CAPFs conduct the PET and PST. Ex-servicemen are exempt from PET, but their measurements are recorded.
+The CAPFs conduct the PET and PST. Ex-servicemen are exempt from the PET and PST. They still attend the PST so that their height, chest and weight can be recorded, and they must pass the medical examination.
 
 **PET (race), 2026 notice:**
 
@@ -27,6 +30,6 @@ The CAPFs conduct the PET and PST. Ex-servicemen are exempt from PET, but their 
 
 **PST, chest (male only):** 80 cm unexpanded with at least 5 cm expansion. Relaxed: 76 cm for all Scheduled Tribes; 78 cm for Garhwalis, Kumaonis, Dogras, Marathas and candidates from Assam, Himachal Pradesh, Jammu & Kashmir and Ladakh; 77 cm for the North-Eastern States named above and GTA (expansion 5 cm in each case). Female chest is not measured.
 
-**Weight:** proportionate to height and age, as per medical standards.
+**Weight:** the PST board records it but does not reject anyone on weight. Under the MHA amendment that SSC's [corrigendum of 29 April 2026](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_29042026.pdf) applies to this exam, weight is measured at the medical examination, and a BMI below 18 or above 25 leads to rejection.
 
 Relaxations other than for ST need a certificate in the notice's prescribed format (Annexure-IX). There is an appeal for height and chest on the same day, but **no appeal against the race**.
