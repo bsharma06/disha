@@ -23,4 +23,4 @@ The preliminary exam is an **objective test of 100 marks in 1 hour**, with three
 - **Numerical Ability:** 35 questions, 35 marks, 20 minutes
 - **Reasoning Ability:** 35 questions, 35 marks, 20 minutes
 
-Apart from English Language, the tests are offered in English, Hindi and, in some States/UTs, the regional language. **0.25 of a question's marks** is deducted for each wrong answer. You must clear the cut-off in **each test**, as decided by IBPS, to be shortlisted for the main exam.
+Apart from English Language, the tests are offered in English, Hindi and, in some States/UTs, the regional language. **0.25 of a question's marks** is deducted for each wrong answer. You must clear the cut-off in **each test** and a minimum **total** score, as decided by IBPS, to be shortlisted for the main exam ([information handout](https://www.ibps.in/wp-content/uploads/CRP-CSA-PRE-XVI-IH-Eng-2026.pdf)).

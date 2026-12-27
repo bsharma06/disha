@@ -4,6 +4,9 @@ resources:
   - title: "CRP CSA-XVI notification (PDF)"
     url: https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf
     type: official
+  - title: "Main exam information handout, CSA-XVI (PDF)"
+    url: https://www.ibps.in/wp-content/uploads/IBPS-MAIN-CRP-CSA-XVI-IH-Eng-2026-Revised.pdf
+    type: official
 provenance:
   source: https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf
   verified_on: null

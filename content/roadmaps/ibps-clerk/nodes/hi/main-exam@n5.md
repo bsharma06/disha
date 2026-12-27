@@ -4,6 +4,9 @@ resources:
   - title: "CRP CSA-XVI notification (PDF)"
     url: https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf
     type: official
+  - title: "Main exam information handout, CSA-XVI (PDF)"
+    url: https://www.ibps.in/wp-content/uploads/IBPS-MAIN-CRP-CSA-XVI-IH-Eng-2026-Revised.pdf
+    type: official
 ---
 **CSA-XVI** के लिए मुख्य परीक्षा **160 प्रश्न, 200 अंक, 125 मिनट** की ऑब्जेक्टिव परीक्षा है, जिसमें चार अलग-अलग समय वाले टेस्ट हैं:
 
