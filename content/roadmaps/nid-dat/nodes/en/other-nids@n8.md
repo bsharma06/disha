@@ -27,4 +27,4 @@ The same DAT admits students to **NID Andhra Pradesh, NID Madhya Pradesh, NID Ha
 
 Under an amendment of 26 November 2026, admissions in 2027-28 to undergraduate programmes at any new NID under DPIIT, subject to its establishment and approvals, will be based strictly on DAT Mains 2027-28 merit scores.
 
-*Editor to-do: add NID Andhra Pradesh's 2027-28 seat numbers and confirm NID Assam's programme from its own website (nidj.ac.in could not be opened when drafting).*
+*Editor to-do: add NID Andhra Pradesh's 2027-28 seat numbers and confirm NID Assam's programme from its own website (nidj.ac.in could not be opened when drafting). NID Haryana's website still has a 4-year B.Des page; confirm whether it has any 4-year B.Des intake in 2027-28.*
