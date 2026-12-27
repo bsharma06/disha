@@ -1,8 +1,11 @@
 ---
 title: NLU दिल्ली में एक साल का एलएल.एम.
 resources:
-  - title: "Counselling notification: LL.M. (PDF)"
+  - title: "Counselling notification: LL.M. (PDF, fee in Annexure-I)"
     url: https://nationallawuniversitydelhi.in/notification/Counelling_Notification_LL.M._Programme_2027.pdf
+    type: official
+  - title: "LL.M. fee details"
+    url: https://nationallawuniversitydelhi.in/llm/fees.html
     type: official
   - title: "AILET 2027 admission notice (7 August 2026, PDF)"
     url: https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf
@@ -12,4 +15,4 @@ resources:
 
 हर साल हर स्पेशलाइज़ेशन नहीं चलता; यह न्यूनतम छात्र संख्या और शिक्षकों की उपलब्धता जैसी बातों पर निर्भर है।
 
-*संपादक के लिए: एलएल.एम. काउंसलिंग नोटिस के Annexure-I से एलएल.एम. की फ़ीस जोड़ें।*
+**फ़ीस (2027-28, भारतीय नागरिक):** एलएल.एम. काउंसलिंग नोटिस के Annexure-I में कुल **₹2,68,000**: एडमिशन फ़ीस ₹10,000 (एक बार), ट्यूशन ₹1,63,000, एकेडमिक सर्विसेज़ ₹43,000, स्टूडेंट वेलफ़ेयर ₹7,000, यूटिलिटी सर्विसेज़ ₹20,000 और ₹25,000 रिफ़ंडेबल एस्टेट डिपॉज़िट (एक बार)। NLU दिल्ली एलएल.एम. छात्रों को हॉस्टल नहीं देती।

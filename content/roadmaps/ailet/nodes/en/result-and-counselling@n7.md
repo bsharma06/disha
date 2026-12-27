@@ -27,6 +27,6 @@ Counselling is **online only** and run by NLU Delhi itself:
 3. Candidates on the first three lists pay a **Provisional Admission Confirmation Fee of Rs. 50,000**; both fees are adjusted against the total fee. Later lists pay the complete fee.
 4. Download the provisional admission offer letter, sign it and upload it with an undertaking from you and your parents.
 
-For B.A.LL.B. (2027-28), the first list was due on **8 January 2027** and the fourth on **5 May 2027**. The counselling fee is fully refunded if you exit the admission process.
+For B.A.LL.B. (2027-28), the first list was due on **8 January 2027** and the fourth on **5 May 2027**. The counselling fee is fully refunded if you exit the admission process. Refunds go to the account you paid from. NLU Delhi may hold some candidates' counselling fees (10% of the seats in each category) until after 30 June 2027 or the end of admissions, whichever is later.
 
 *Editor to-do: the B.A.LL.B. counselling notice asks for the Class 12 marksheet by 1 June 2027 in its document list, but its undertaking form (Annexure-II) says 30 June 2027; confirm the cut-off date.*
