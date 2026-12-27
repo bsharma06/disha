@@ -19,3 +19,5 @@ In both 2026 notices:
 - Candidates who have had **Lasik or other eye surgery** to correct vision are not eligible for posts with standard **A-2** (Graduate notice) or **A-3** (Under Graduate notice).
 - If marks are tied, the **older candidate** ranks higher.
 - The RRB then allots a railway zone or production unit by merit, your options, medical standard and vacancies. The offer of appointment comes from the railway administration.
+
+If a PDF link does not open, open the RRB website first, choose any RRB, then go to **Recruitment (CENs)**, the CEN number and **Notification**.

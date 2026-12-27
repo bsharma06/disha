@@ -18,4 +18,6 @@ Posts notified in **CEN 07/2026** (7th CPC pay level, initial pay, medical stand
 
 The notice lists **1,688 vacancies** across all RRBs; RRB-wise numbers are provisional and may go up or down. The posts can differ from one notice to the next.
 
+If a PDF link does not open, open the RRB website first, choose any RRB, then go to **Recruitment (CENs)**, the CEN number and **Notification**.
+
 *Editor to-do: add the promotion ladder for each post from the railway recruitment and promotion rules; the CEN does not give it.*

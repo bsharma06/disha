@@ -26,6 +26,7 @@
     { "from": "n2", "to": "n4" },
     { "from": "n3", "to": "n5" },
     { "from": "n4", "to": "n5" },
+    { "from": "n3", "to": "n10", "route": "flexible" },
     { "from": "n4", "to": "n10", "route": "flexible" },
     { "from": "n5", "to": "n6" },
     { "from": "n6", "to": "n7" },
