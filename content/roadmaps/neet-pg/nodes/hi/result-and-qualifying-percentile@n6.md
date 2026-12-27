@@ -1,9 +1,9 @@
 ---
 title: रिज़ल्ट और क्वालिफ़ाइंग पर्सेंटाइल
 resources:
-  - title: "NEET-PG 2026 Information Bulletin (NBEMS)"
+  - title: "NEET-PG 2026 Information Bulletin (PDF, Google Drive copy)"
     url: https://drive.google.com/file/d/1WmFcaFZhEAaRFrBBgTGUENX81cQwQkVT/view
-    type: official
+    type: pdf
 ---
 नीट पीजी 2026 बुलेटिन के अनुसार रिज़ल्ट **30-09-2026 तक** natboard.edu.in पर घोषित होना था।
 

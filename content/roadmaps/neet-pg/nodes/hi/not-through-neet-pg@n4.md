@@ -1,9 +1,9 @@
 ---
 title: नीट पीजी से नहीं
 resources:
-  - title: "NEET-PG 2026 Information Bulletin (NBEMS)"
+  - title: "NEET-PG 2026 Information Bulletin (PDF, Google Drive copy)"
     url: https://drive.google.com/file/d/1WmFcaFZhEAaRFrBBgTGUENX81cQwQkVT/view
-    type: official
+    type: pdf
 ---
 नीट पीजी 2026 बुलेटिन के अनुसार ये संस्थान नीट पीजी से होने वाले केंद्रीकृत MD/MS एडमिशन में **शामिल नहीं** हैं:
 

@@ -7,6 +7,12 @@ resources:
   - title: "NMC: Post-Graduate Medical Education Board"
     url: https://www.nmc.org.in/page/about-nmc-autonomous-boards-post-graduate-medical-education-board
     type: official
+  - title: "NBEMS: NEET-PG page"
+    url: https://natboard.edu.in/viewnbeexam?exam=neetpg
+    type: official
+  - title: "NEET-PG 2026 Information Bulletin (PDF, Google Drive copy)"
+    url: https://drive.google.com/file/d/1WmFcaFZhEAaRFrBBgTGUENX81cQwQkVT/view
+    type: pdf
 ---
 NMC के **पोस्ट-ग्रेजुएट मेडिकल एजुकेशन रेगुलेशंस, 2023** (29.12.2023) के अनुसार:
 
@@ -17,4 +23,6 @@ NMC के **पोस्ट-ग्रेजुएट मेडिकल एज�
 
 पीजी योग्यताओं को मान्यता NMC का पोस्ट-ग्रेजुएट मेडिकल एजुकेशन बोर्ड देता है।
 
-*संपादक के लिए: DNB कोर्स की अवधि NBEMS से जोड़ें।*
+[नीट पीजी 2026 बुलेटिन](https://natboard.edu.in/viewnbeexam?exam=neetpg) के अनुसार नीट पीजी से पोस्ट-एमबीबीएस DNB कोर्स, **पोस्ट-एमबीबीएस सीधे 6 साल के DrNB** कोर्स और **2 साल के पोस्ट-एमबीबीएस NBEMS डिप्लोमा** कोर्स में भी एडमिशन होता है।
+
+*संपादक के लिए: पोस्ट-एमबीबीएस (ब्रॉड-स्पेशियलिटी) DNB कोर्स की अवधि NBEMS से जोड़ें।*

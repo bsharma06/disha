@@ -1,9 +1,9 @@
 ---
 title: "भारत से एमबीबीएस: पात्रता"
 resources:
-  - title: "NEET-PG 2026 Information Bulletin (NBEMS)"
+  - title: "NEET-PG 2026 Information Bulletin (PDF, Google Drive copy)"
     url: https://drive.google.com/file/d/1WmFcaFZhEAaRFrBBgTGUENX81cQwQkVT/view
-    type: official
+    type: pdf
   - title: "NBEMS: NEET-PG page"
     url: https://natboard.edu.in/viewnbeexam?exam=neetpg
     type: official

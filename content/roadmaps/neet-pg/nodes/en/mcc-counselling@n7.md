@@ -7,6 +7,12 @@ resources:
   - title: "MCC: About PG Medical counselling"
     url: https://mcc.nic.in/about-pg-medical/
     type: official
+  - title: "NBEMS: NEET-PG page"
+    url: https://natboard.edu.in/viewnbeexam?exam=neetpg
+    type: official
+  - title: "NEET-PG 2026 Information Bulletin (PDF, Google Drive copy)"
+    url: https://drive.google.com/file/d/1WmFcaFZhEAaRFrBBgTGUENX81cQwQkVT/view
+    type: pdf
 provenance:
   source: https://mcc.nic.in/about-pg-medical/
   verified_on: null
@@ -20,8 +26,8 @@ The **Medical Counselling Committee (MCC)** of the DGHS, Ministry of Health and 
 - 50% AIQ PG seats of ESIC colleges.
 - All PG seats of Armed Forces Medical Services institutions (registration part only).
 
-The NEET-PG 2026 bulletin adds that MCC also handles **100% all-India open DNB seats**, while in-service seats are counselled by each state.
+The [NEET-PG 2026 bulletin](https://natboard.edu.in/viewnbeexam?exam=neetpg) adds that MCC also handles **100% all-India open DNB seats**, while in-service seats are counselled by the respective state's counselling authority.
 
-You register and pay a non-refundable registration fee and a refundable security deposit at registration. MCC's 2026 PG counselling ran in rounds (its notices list Round 1, Round 2 and Round 3).
+You register and pay a non-refundable registration fee and a refundable security deposit at registration. MCC's PG counselling runs in rounds; in December 2026, Round 3 of the 2026 counselling was under way ([MCC PG counselling page](https://mcc.nic.in/pg-medical-counselling/)).
 
 *Editor to-do: add the round structure, fees and security deposit from MCC's PG counselling information bulletin.*

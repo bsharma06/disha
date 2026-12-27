@@ -1,9 +1,9 @@
 ---
 title: "विदेश से एमबीबीएस: पात्रता"
 resources:
-  - title: "NEET-PG 2026 Information Bulletin (NBEMS)"
+  - title: "NEET-PG 2026 Information Bulletin (PDF, Google Drive copy)"
     url: https://drive.google.com/file/d/1WmFcaFZhEAaRFrBBgTGUENX81cQwQkVT/view
-    type: official
+    type: pdf
 ---
 नीट पीजी 2026 के लिए, जिन भारतीय नागरिकों या ओवरसीज़ सिटिज़न ऑफ़ इंडिया (OCI) ने प्राथमिक मेडिकल योग्यता **भारत से बाहर** के कॉलेज से ली है, उन्हें:
 

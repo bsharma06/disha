@@ -1,9 +1,9 @@
 ---
 title: राज्य कोटा काउंसलिंग
 resources:
-  - title: "NEET-PG 2026 Information Bulletin (NBEMS)"
+  - title: "NEET-PG 2026 Information Bulletin (PDF, Google Drive copy)"
     url: https://drive.google.com/file/d/1WmFcaFZhEAaRFrBBgTGUENX81cQwQkVT/view
-    type: official
+    type: pdf
 ---
 राज्य कोटा सीटें, और राज्य सरकार, राज्य विश्वविद्यालयों, नगर निकायों, ट्रस्ट, सोसाइटी, कंपनी या अल्पसंख्यक संस्थानों की सीटें **नीट पीजी मेरिट लिस्ट** से भरी जाती हैं। कोई राज्य या निजी कॉलेज अपनी अलग प्रवेश परीक्षा नहीं करवा सकता।
 
