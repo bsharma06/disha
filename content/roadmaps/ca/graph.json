@@ -1,0 +1,39 @@
+{
+  "roadmap": "ca",
+  "kind": "exam",
+  "title": {
+    "en": "CA (Chartered Accountant)",
+    "hi": "सीए (चार्टर्ड अकाउंटेंट)"
+  },
+  "summary": {
+    "en": "From Class 10 or a degree to ICAI membership: the Foundation and direct-entry routes, Intermediate, practical training (articleship), the Final exam and where a CA can work.",
+    "hi": "10वीं या ग्रेजुएशन से ICAI मेंबरशिप तक: फ़ाउंडेशन और डायरेक्ट एंट्री रूट, इंटरमीडिएट, प्रैक्टिकल ट्रेनिंग (आर्टिकलशिप), फ़ाइनल परीक्षा और सीए के बाद करियर।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "who-can-start", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "foundation-registration", "type": "eligibility", "position": { "x": 125, "y": 130 } },
+    { "id": "n3", "slug": "direct-entry", "type": "eligibility", "route": "alternative", "position": { "x": 625, "y": 130 } },
+    { "id": "n4", "slug": "foundation-exam", "type": "stage", "position": { "x": 125, "y": 270 } },
+    { "id": "n5", "slug": "intermediate", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "practical-training", "type": "stage", "position": { "x": 125, "y": 530 } },
+    { "id": "n7", "slug": "self-paced-modules", "type": "stage", "position": { "x": 625, "y": 530 } },
+    { "id": "n8", "slug": "final-exam", "type": "stage", "position": { "x": 375, "y": 660 } },
+    { "id": "n9", "slug": "baa-certificate", "type": "info", "route": "alternative", "position": { "x": 750, "y": 660 } },
+    { "id": "n10", "slug": "membership", "type": "post", "position": { "x": 375, "y": 790 } },
+    { "id": "n11", "slug": "careers", "type": "info", "position": { "x": 375, "y": 920 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n1", "to": "n3", "route": "alternative" },
+    { "from": "n2", "to": "n4" },
+    { "from": "n4", "to": "n5" },
+    { "from": "n3", "to": "n5", "route": "alternative" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n5", "to": "n7" },
+    { "from": "n6", "to": "n8" },
+    { "from": "n7", "to": "n8" },
+    { "from": "n7", "to": "n9", "route": "alternative" },
+    { "from": "n8", "to": "n10" },
+    { "from": "n10", "to": "n11" }
+  ]
+}
