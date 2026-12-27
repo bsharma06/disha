@@ -1,0 +1,33 @@
+{
+  "roadmap": "cat-mba",
+  "kind": "exam",
+  "title": {
+    "en": "CAT (Common Admission Test) for MBA",
+    "hi": "कैट (कॉमन एडमिशन टेस्ट) से एमबीए"
+  },
+  "summary": {
+    "en": "From a bachelor's degree to an MBA or PGP at an IIM: who can take CAT, the exam, the score, IIM shortlisting, WAT/GD/PI and other colleges that use CAT.",
+    "hi": "ग्रेजुएशन से IIM में एमबीए या PGP तक: कैट कौन दे सकता है, परीक्षा, स्कोर, IIM की शॉर्टलिस्टिंग, WAT/GD/PI और कैट स्कोर लेने वाले दूसरे कॉलेज।"
+  },
+  "nodes": [
+    { "id": "n1", "slug": "graduate", "type": "start", "position": { "x": 375, "y": 0 } },
+    { "id": "n2", "slug": "eligibility", "type": "eligibility", "badges": ["category-relaxation"], "position": { "x": 375, "y": 130 } },
+    { "id": "n3", "slug": "cat-exam", "type": "stage", "position": { "x": 375, "y": 270 } },
+    { "id": "n4", "slug": "other-routes", "type": "info", "route": "flexible", "position": { "x": 750, "y": 270 } },
+    { "id": "n5", "slug": "cat-score", "type": "stage", "position": { "x": 375, "y": 400 } },
+    { "id": "n6", "slug": "iim-shortlisting", "type": "stage", "position": { "x": 125, "y": 530 } },
+    { "id": "n7", "slug": "non-iim-institutions", "type": "info", "route": "alternative", "position": { "x": 625, "y": 530 } },
+    { "id": "n8", "slug": "wat-gd-pi", "type": "stage", "position": { "x": 125, "y": 660 } },
+    { "id": "n9", "slug": "iim-mba", "type": "info", "position": { "x": 125, "y": 790 } }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n2", "to": "n4", "route": "flexible" },
+    { "from": "n3", "to": "n5" },
+    { "from": "n5", "to": "n6" },
+    { "from": "n5", "to": "n7", "route": "alternative" },
+    { "from": "n6", "to": "n8" },
+    { "from": "n8", "to": "n9" }
+  ]
+}
