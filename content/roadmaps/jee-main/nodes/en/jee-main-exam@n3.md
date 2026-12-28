@@ -15,12 +15,12 @@ provenance:
   verified_on: null
   verified_by: null
 ---
-**JEE (Main)** is conducted by the **National Testing Agency (NTA)**; the Ministry of Education has entrusted it to NTA since 2019.
+**JEE (Main)** is conducted by the **National Testing Agency (NTA)**; the Ministry of Education has entrusted it to NTA since 2019. Until 2018 it was conducted by CBSE ([NTA](https://nta.ac.in/Engineeringexam)).
 
 - **Paper 1 (B.E./B.Tech):** for admission to NITs, IIITs, other centrally funded technical institutions (CFTIs) and institutions funded or recognised by participating State governments. It is also the qualifying test for **JEE (Advanced)**, which is used for IIT admission.
 - **Paper 2A (B.Arch)** and **Paper 2B (B.Planning)**.
 - **Mode:** computer-based test (CBT), except the B.Arch Drawing Test, which is on paper.
-- **Languages (13):** English, Hindi, Assamese, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu and Urdu. The paper comes in English and your chosen language; if they differ, the English version counts.
+- **Languages (13):** English, Hindi, Assamese, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu and Urdu. The paper comes in English and your chosen language; if they differ, the English version counts. Hindi and Urdu are offered at all centres in India; the other regional languages only at centres in their States (Punjabi by address in Punjab, Chandigarh and Delhi NCR). Centres outside India offer English only. You cannot change the language after the correction window.
 
 **Two sessions in 2027.** Each paper takes 3 hours (3 hours 30 minutes if you take B.Arch and B.Planning together).
 

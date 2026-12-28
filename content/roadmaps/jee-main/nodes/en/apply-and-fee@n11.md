@@ -25,6 +25,8 @@ You apply **online only**, on **jeemain.nta.nic.in**, and submit **one applicati
 | With late fee (Rs 500 extra) | 23 to 26 Nov 2026 | 4 to 7 Feb 2027 |
 | Correct the form | 27 to 29 Nov 2026 | 8 to 10 Feb 2027 |
 
+Session 2 dates are from the bulletin; NTA will confirm them in a separate public notice.
+
 **Fee per session (2027)**, centres in India (centres outside India in brackets):
 
 | Category | One paper | Two or three papers |
@@ -38,4 +40,4 @@ You apply **online only**, on **jeemain.nta.nic.in**, and submit **one applicati
 
 The late fee of **Rs 500** is the same for every category. Processing charges and GST are extra. You can pay by net banking, credit or debit card, or UPI.
 
-**Withdrawal (Session 1, 2027):** a public notice of 24 December 2026 allowed Session 1 candidates to withdraw from **24 to 28 December 2026**, with a refund of **80%** of the application fee (correction and late fees are not refunded). A withdrawal cannot be reversed. The notice says **14,20,542** candidates registered for Session 1.
+**Withdrawal (Session 1, 2027):** in [a public notice of 24 December 2026](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/20261224838335182.pdf), NTA allowed Session 1 candidates to withdraw from **24 to 28 December 2026 (up to 11:50 PM)**, with a refund of **80%** of the application fee (correction and late fees are not refunded). A withdrawal cannot be reversed. The notice says **14,20,542** candidates registered for Session 1.

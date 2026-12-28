@@ -17,6 +17,7 @@ JEE (Main) is also the first step to the IITs. The **top 2,50,000** candidates (
 - **Age:** born on or after **1 October 2002**; SC, ST and PwD candidates get five years' relaxation (born on or after 1 October 1997).
 - **Attempts:** at most **two**, in two consecutive years.
 - **Class 12:** first appeared in **2026 or 2027**, with Physics, Chemistry and Mathematics compulsory (the page lists an exception for boards that declared 2024-25 results on or after 12 June 2025).
+- **Earlier IIT admission:** you must not have been admitted to an IIT or IISc before (a first-time 2026 preparatory-course admission, or a JoSAA 2026 seat you did not report for or gave up before the last round, does not count).
 - Foreign nationals do not need JEE (Main); they can register for JEE (Advanced) directly.
 
 The JEE (Advanced) website says **JEE (Advanced) 2027** will be held on **23 May 2027 (Sunday)**, organised by **IIT Delhi**.

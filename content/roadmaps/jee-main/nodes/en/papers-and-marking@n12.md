@@ -38,6 +38,6 @@ Pattern in the JEE (Main) 2027 bulletin:
 
 For numerical questions you type the answer, rounded off to the nearest integer, on an on-screen keypad. The two Drawing Test questions are evaluated out of 100 marks, with no negative marking.
 
-**Duration:** 3 hours for one paper; 3 hours 30 minutes if you take both B.Arch and B.Planning. PwD/PwBD candidates who are eligible for a scribe get 4 hours (4 hours 40 minutes for both). Shifts run 9:00 AM to 12:00 noon and 3:00 PM to 6:00 PM (IST).
+**Duration:** 3 hours for one paper; 3 hours 30 minutes if you take both B.Arch and B.Planning. PwD/PwBD candidates who are eligible for a scribe get 4 hours (4 hours 40 minutes for both). Shifts run 9:00 AM to 12:00 noon and 3:00 PM to 6:00 PM (IST); the 3 hours 30 minutes paper (B.Arch and B.Planning together) runs to 12:30 PM or 6:30 PM.
 
 **Syllabus:** the official syllabus PDF (linked below) lists 14 units in Mathematics, 20 in Physics and 20 in Chemistry for Paper 1.

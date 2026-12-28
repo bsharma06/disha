@@ -7,7 +7,7 @@
 - label: Papers
   value: "Paper 1 (B.E./B.Tech), Paper 2A (B.Arch), Paper 2B (B.Planning)"
 - label: Admission to
-  value: "NITs, IIITs, other centrally funded technical institutions and participating State institutions"
+  value: "Paper 1: NITs, IIITs, other centrally funded technical institutions, and institutions funded or recognised by participating State governments"
 - label: Also used for
   value: "Qualifying for **JEE (Advanced)**: top 2,50,000 in Paper 1 (2027)"
 - label: Mode
@@ -17,9 +17,9 @@
 - label: Duration
   value: "3 hours per paper (3 hours 30 minutes for B.Arch and B.Planning together)"
 - label: Languages
-  value: "13, including English and Hindi"
+  value: "13, including English and Hindi (regional languages only in their States)"
 - label: Marking
-  value: "+4 correct, −1 wrong, 0 unanswered"
+  value: "MCQs and numerical questions: +4 correct, −1 wrong, 0 unanswered (B.Arch Drawing Test: out of 100, no negative marking)"
 - label: Who can appear
   value: "No age limit; Class 12 passed in 2025 or 2026, or appearing in 2027"
 - label: Ranking basis
