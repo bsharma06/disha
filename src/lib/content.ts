@@ -11,6 +11,7 @@ import {
   NodeFrontmatterSchema,
   ExamCycleSchema,
   FaqFileSchema,
+  QuickFactsFileSchema,
   CatalogSchema,
   type Catalog,
   LOCALES,
@@ -35,6 +36,14 @@ export interface LoadedRoadmap {
   cycle: ExamCycle | null;
   /** FAQs per locale (empty when the roadmap has none in that locale). */
   faq: Record<Locale, FaqEntry[]>;
+  /** Quick-summary rows per locale (empty when the roadmap has none in that locale). */
+  quickFacts: Record<Locale, QuickFact[]>;
+}
+
+export interface QuickFact {
+  label: string;
+  /** Value rendered from inline Markdown. */
+  html: string;
 }
 
 export interface FaqEntry {
@@ -58,6 +67,24 @@ function loadFaq(base: string): Record<Locale, FaqEntry[]> {
     });
   }
   return out;
+}
+
+function loadQuickFacts(base: string): Record<Locale, QuickFact[]> {
+  const out = {} as Record<Locale, QuickFact[]>;
+  for (const locale of LOCALES) {
+    const file = join(base, 'quick-facts', `${locale}.yaml`);
+    out[locale] = [];
+    if (!existsSync(file)) continue;
+    const parsed = QuickFactsFileSchema.safeParse(parseYaml(readFileSync(file, 'utf8')));
+    if (!parsed.success) throw new Error(`${file}:\n${parsed.error.message}`);
+    out[locale] = parsed.data.map(({ label, value }) => ({ label, html: marked.parseInline(value, { async: false }) }));
+  }
+  return out;
+}
+
+/** Quick-summary rows for a locale, falling back to English. */
+export function quickFactsFor(r: LoadedRoadmap, locale: Locale): QuickFact[] {
+  return r.quickFacts[locale].length ? r.quickFacts[locale] : r.quickFacts.en;
 }
 
 /** FAQs for a locale, falling back to English. */
@@ -119,7 +146,7 @@ export function loadRoadmap(slug: string): LoadedRoadmap {
       if (!byId.has(post.node)) throw new Error(`exam cycle ${graph.exam_cycle}: post "${post.name}" points at unknown node ${post.node}`);
     }
   }
-  return { graph, nodes, cycle, faq: loadFaq(base) };
+  return { graph, nodes, cycle, faq: loadFaq(base), quickFacts: loadQuickFacts(base) };
 }
 
 /** Node content for a locale, falling back to English so a half-translated roadmap still renders. */

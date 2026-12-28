@@ -53,6 +53,7 @@ content/                        ALL roadmap content (Git is the CMS)
   roadmaps/<slug>/graph.json    nodes (id, slug, type, route, badges, nco?, position) + edges
   roadmaps/<slug>/nodes/<locale>/<node-slug>@<node-id>.md   node text; frontmatter: title, resources[], provenance? (en file is the source of truth)
   roadmaps/<slug>/faq/<locale>.yaml   FAQ list [{q, a(markdown)}]; answers restate only sourced facts
+  roadmaps/<slug>/quick-facts/<locale>.yaml   optional "Quick summary" table [{label, value(inline markdown)}], max 12 rows; rows restate only sourced node facts
   exams/<exam>/<cycle>.yaml     exam-cycle facts (status, age_ref_date, qualification, vacancies, posts[])
 src/
   lib/schema.ts                 Zod schemas: the content contract. Change it here first.
@@ -69,6 +70,7 @@ src/
   components/EligibilityChecker.tsx   form + results, rendered inside a Sheet from the toolbar icon
   components/Footer.astro       site footer
   components/FaqSection.astro   FAQ accordion + FAQPage JSON-LD
+  components/QuickFacts.astro   "Quick summary" table at the top of a roadmap page
   components/RoadmapMeta.astro  trust strip under every roadmap title (verification status, last updated)
   layouts/Base.astro            header, language switch, hreflang
   pages/index.astro             redirects to /en/
@@ -105,6 +107,7 @@ reviews/<slug>/<date>.md        review reports and verifier checklists (audit tr
   - **Never add a URL you haven't opened.** Check that each link loads and matches its title. Prefer Hindi resources, then Hinglish, then English.
   - Order within a group follows the file, so put the best resource first.
 - **Catalog** (`content/catalog.yaml`): every published roadmap must be listed under one category, or validation fails. A slug without a roadmap folder is a "Coming soon" placeholder and needs a title in every locale. When you build a placeholder, create `content/roadmaps/<same-slug>/`; its catalog `title` may stay as a short card label (the roadmap page uses the full title from `graph.json`). A new category id goes in `CATEGORY_IDS` (`schema.ts`) and `CATEGORY_ICON` (`icons.ts`). Names only in the catalog, never facts.
+- **Quick summary** (`quick-facts/<locale>.yaml`, optional): a table shown between the trust strip and the map. Like FAQ answers, each row only restates a fact a node already carries with provenance, so it never adds a new figure. English is the source of truth; Hindi needs the same rows (a missing or shorter Hindi file is a warning). Keep vacancy totals out of it.
 - After any content change, run `npm run validate`.
 
 ## 7. UI and design conventions

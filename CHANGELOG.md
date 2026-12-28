@@ -7,6 +7,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 ## [Unreleased]
 
 ### Added
+- Roadmap pages can now open with a "Quick summary" table of the key facts (who conducts the exam, papers, mode, sessions and more), in English and Hindi. Each row repeats a sourced fact from the steps below.
 - Every roadmap page now shows the same two badges under its title: verification status (verified, partly verified or not yet verified) and when the roadmap was last updated. Both are computed from the content, never typed in.
 - Roadmap steps can now carry their own source link and verification status, so roadmaps without an exam-cycle file (like the stream roadmaps) still show where each fact comes from.
 - Licence: Disha's code and content are proprietary (all rights reserved). Third-party parts keep their own licences.
