@@ -26,6 +26,10 @@ for (const slug of listRoadmaps()) {
       if (loc !== 'en' && r.faq.en.length && !r.faq[loc].length) warnings.push(`${slug}: FAQ missing ${loc} translation`);
       if (loc !== 'en' && r.faq[loc].length && r.faq[loc].length !== r.faq.en.length)
         warnings.push(`${slug}: FAQ ${loc} has ${r.faq[loc].length} items, en has ${r.faq.en.length}`);
+      if (loc !== 'en' && r.quickFacts.en.length && !r.quickFacts[loc].length) warnings.push(`${slug}: quick facts missing ${loc} translation`);
+      if (loc !== 'en' && r.quickFacts[loc].length && r.quickFacts[loc].length !== r.quickFacts.en.length)
+        warnings.push(`${slug}: quick facts ${loc} has ${r.quickFacts[loc].length} rows, en has ${r.quickFacts.en.length}`);
+      if (r.quickFacts[loc].length && !r.quickFacts.en.length) errors.push(`${slug}: quick facts in ${loc} but not in en (en is the source of truth)`);
     }
     const unverifiedNodes = Object.values(r.nodes.en).filter((n) => n.provenance && !n.provenance.verified_on).length;
     if (unverifiedNodes) (strict ? errors : warnings).push(`${slug}: ${unverifiedNodes} node(s) with unverified provenance`);

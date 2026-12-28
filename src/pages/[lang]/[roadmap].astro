@@ -3,10 +3,11 @@ import Base from '../../layouts/Base.astro';
 import RoadmapViewer from '../../components/RoadmapViewer.tsx';
 import { ArrowLeft } from 'lucide-react';
 import { LOCALES, type Locale } from '../../lib/schema.ts';
-import { listRoadmaps, loadRoadmap, faqFor, trustMeta } from '../../lib/content.ts';
+import { listRoadmaps, loadRoadmap, faqFor, quickFactsFor, trustMeta } from '../../lib/content.ts';
 import { lastUpdated } from '../../lib/updated.ts';
 import RoadmapMeta from '../../components/RoadmapMeta.astro';
 import FaqSection from '../../components/FaqSection.astro';
+import QuickFacts from '../../components/QuickFacts.astro';
 import { toView } from '../../lib/viewmodel.ts';
 import { KIND_ICON } from '../../lib/icons.ts';
 import { t } from '../../lib/i18n.ts';
@@ -44,6 +45,8 @@ const updated = lastUpdated([
 
     <RoadmapMeta locale={locale} meta={meta} updated={updated} />
   </section>
+
+  <QuickFacts locale={locale} rows={quickFactsFor(loaded, locale)} />
 
   <RoadmapViewer client:load roadmap={view} locale={locale} cycle={cycle} />
 
