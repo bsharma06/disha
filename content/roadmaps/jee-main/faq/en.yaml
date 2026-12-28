@@ -2,7 +2,7 @@
 # which cites an official source. All are unverified until an editor checks them.
 - q: "Who conducts JEE Main?"
   a: |
-    The **National Testing Agency (NTA)**, since 2019. CBSE ran it until 2018.
+    The **National Testing Agency (NTA)**. The Ministry of Education has entrusted it to NTA since 2019. Until 2018 it was conducted by CBSE.
 - q: "Which subjects do I need for B.Tech at NITs?"
   a: |
     **Physics and Mathematics** are compulsory, plus one of Chemistry, Biotechnology, Biology or a technical vocational subject.
@@ -15,3 +15,21 @@
 - q: "Can JEE Main get me into an IIT?"
   a: |
     Not directly. The top 2,50,000 candidates in the B.E./B.Tech paper can take **JEE (Advanced)**, which is used for IIT admission.
+- q: "Is there an age limit, and who can take JEE Main 2027?"
+  a: |
+    There is **no age limit**. You can take JEE (Main) 2027 if you passed Class 12 in **2025 or 2026**, or are appearing in **2027**. If you passed in 2024 or earlier, you cannot.
+- q: "When is JEE Main 2027?"
+  a: |
+    In two sessions: **Session 1** on 20, 21, 22, 23, 24 and 28 January 2027, and **Session 2** on 2, 3, 4, 5, 6 and 7 April 2027. You need not take both; if you take both, the better NTA score counts.
+- q: "What is the JEE Main Paper 1 pattern and marking?"
+  a: |
+    **75 questions for 300 marks** in 3 hours: Mathematics, Physics and Chemistry each have 20 MCQs and 5 numerical questions (100 marks). A correct answer gets **+4**, a wrong one **−1**, and an unanswered one 0.
+- q: "What is the JEE Main 2027 application fee?"
+  a: |
+    For one paper at a centre in India, per session: **Rs 1,000** (General male), **Rs 800** (General female, and Gen-EWS/OBC (NCL) female), **Rs 900** (Gen-EWS/OBC (NCL) male) and **Rs 500** (SC/ST/PwD/PwBD and third gender). Processing charges and GST are extra.
+- q: "In which languages can I take JEE Main?"
+  a: |
+    In **13 languages**: English, Hindi, Assamese, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu and Urdu. Hindi and Urdu are offered at all centres in India; the other regional languages only at centres in their States (Punjabi by address in Punjab, Chandigarh and Delhi NCR). Centres outside India offer English only.
+- q: "Is the NTA score my percentage of marks?"
+  a: |
+    No. It is a **percentile** for your shift: the percentage of candidates in that shift who scored the same as you or less. The topper of each shift gets 100.
