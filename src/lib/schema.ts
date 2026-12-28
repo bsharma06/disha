@@ -146,6 +146,18 @@ export const FaqItemSchema = z.object({
 export const FaqFileSchema = z.array(FaqItemSchema).min(1).max(12);
 
 /**
+ * `roadmaps/<slug>/quick-facts/<locale>.yaml`: the "quick summary" table shown
+ * at the top of a roadmap page. Like FAQ answers, each row may only restate a
+ * fact that already exists (with provenance) in the roadmap's nodes or
+ * exam-cycle file. `value` is inline Markdown (bold, links).
+ */
+export const QuickFactSchema = z.object({
+  label: z.string().min(1).max(40),
+  value: z.string().min(1).max(300),
+});
+export const QuickFactsFileSchema = z.array(QuickFactSchema).min(1).max(12);
+
+/**
  * Every fact carries provenance. `verified_on` stays null until an editor has
  * checked it against the official notification PDF; the UI shows an
  * "unverified" banner for any null.

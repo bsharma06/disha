@@ -1,0 +1,49 @@
+---
+/**
+ * "Quick summary" table at the top of a roadmap page, from
+ * roadmaps/<slug>/quick-facts/<locale>.yaml. Rows only restate facts that the
+ * roadmap's nodes already carry with provenance, so the table adds no new
+ * figures and needs no provenance of its own.
+ */
+import { ListChecks } from 'lucide-react';
+import type { QuickFact } from '../lib/content.ts';
+import { t } from '../lib/i18n.ts';
+import type { Locale } from '../lib/schema.ts';
+
+interface Props {
+  locale: Locale;
+  rows: QuickFact[];
+}
+const { locale, rows } = Astro.props;
+const s = t(locale);
+---
+
+{
+  rows.length > 0 && (
+    <section class="mb-8 sm:mb-10" aria-labelledby="quick-facts-title">
+      <div class="mb-4 flex items-center gap-3">
+        <span class="grid size-10 place-items-center rounded-xl bg-orange-50 text-orange-600">
+          <ListChecks size={20} />
+        </span>
+        <h2 id="quick-facts-title" class="text-xl font-bold tracking-tight text-zinc-900 sm:text-2xl">
+          {s.quickFactsTitle}
+        </h2>
+      </div>
+      <div class="overflow-hidden rounded-3xl border border-zinc-200">
+        <table class="quick-facts w-full text-left text-sm sm:text-base">
+          <tbody class="divide-y divide-zinc-100">
+            {rows.map((row) => (
+              <tr class="align-top">
+                <th scope="row" class="w-[38%] bg-zinc-50 px-4 py-3 font-medium text-zinc-600 sm:w-1/4 sm:px-6">
+                  {row.label}
+                </th>
+                <td class="px-4 py-3 text-zinc-900 sm:px-6" set:html={row.html} />
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-2 px-1 text-xs text-zinc-500">{s.quickFactsNote}</p>
+    </section>
+  )
+}

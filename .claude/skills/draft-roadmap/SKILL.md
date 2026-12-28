@@ -64,6 +64,7 @@ Content rules that matter most:
 - **Editor to-dos** go in italics at the end of the node body, in both languages: `*Editor to-do: …*` / `*संपादक के लिए: …*`.
 - **Hindi** must be natural and use the words aspirants search for: keep exam and body names recognisable (जेईई मेन, एसएससी सीजीएल, सीयूईटी, NTA, IIT), write numbers with the digits 0-9 as the existing files do, and keep the same facts and to-dos as the English text, no more, no less.
 - **FAQs:** 4 to 6 questions a student would actually ask. Answers restate only facts already in the node files; if a natural question has no sourced answer, leave it out.
+- **Quick summary (optional, recommended for exams):** `quick-facts/en.yaml` and `quick-facts/hi.yaml`, a list of 6 to 12 rows `{label, value}` shown as a table at the top of the page (conducting body, official website, purpose, papers, mode, sessions, duration, languages and so on). `value` is short inline Markdown. Like FAQ answers, every row restates a fact already in a node with provenance; Hindi has the same rows. Write these files by hand after running the script.
 - **Never** put vacancies, dates or the year in the roadmap title or summary. Year-specific facts belong in node text.
 - Exam-cycle YAML (`content/exams/<exam>/<cycle>.yaml`) is only needed when you have sourced post-wise rules for the eligibility checker. For a first draft, node provenance is enough; mention the cycle file as a next step if it applies.
 

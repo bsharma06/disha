@@ -61,6 +61,7 @@ Also check that the editor to-dos are honest: if the source does state something
 
 - **Hindi matches English:** the same facts, numbers, conditions and to-dos, no more and no less. The sheet's parity hints point at number differences; Hindi that writes "तीसरे" for "3rd" is fine. Also flag Hindi that aspirants wouldn't search for, or exam names that aren't recognisable.
 - **FAQs:** every answer must restate a fact that is in a node file and supported. An answer with no node behind it is a finding.
+- **Quick summary** (`quick-facts/<locale>.yaml`, if present): the same rule as FAQs. Every row must restate a supported fact from a node file, and the Hindi rows must match the English ones.
 - **Links:** open every resource URL. It must load and match its title. Official links must be on the body's own domain. Premium items need a provider, and a price only if published.
 - **Map and badges:** each badge must be backed by a sourced fact on that node (for example `graduate-only` on a node that admits 3rd-year students is wrong). Node types and routes should fit the journey, and the title and summary must not carry a year or vacancies.
 - **Provenance:** a node that states facts needs a `source`. Navigation nodes (start, "Other routes", grouping nodes) don't.

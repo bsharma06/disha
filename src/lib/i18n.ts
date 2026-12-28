@@ -72,6 +72,8 @@ const strings = {
     categoryCounts: (live: number, soon: number) =>
       [live && `${live} available`, soon && `${soon} coming soon`].filter(Boolean).join(' · '),
     faqTitle: 'Frequently asked questions',
+    quickFactsTitle: 'Quick summary',
+    quickFactsNote: 'Each row repeats a fact from the steps below. Open a step to see its official source.',
     themeToggle: 'Switch light / dark theme',
     freeResources: 'Free resources',
     premiumResources: 'Premium resources',
@@ -163,6 +165,8 @@ const strings = {
     categoryCounts: (live: number, soon: number) =>
       [live && `${live} उपलब्ध`, soon && `${soon} जल्द आ रहे हैं`].filter(Boolean).join(' · '),
     faqTitle: 'अक्सर पूछे जाने वाले प्रश्न',
+    quickFactsTitle: 'एक नज़र में',
+    quickFactsNote: 'हर पंक्ति नीचे के चरणों की ही जानकारी है। उसका आधिकारिक स्रोत देखने के लिए चरण खोलें।',
     themeToggle: 'लाइट / डार्क थीम बदलें',
     freeResources: 'मुफ़्त संसाधन',
     premiumResources: 'प्रीमियम संसाधन',

@@ -38,3 +38,12 @@ test('node provenance is optional but must have a valid source when present', ()
   assert.equal(NodeFrontmatterSchema.safeParse({ title: 'Step', provenance: { ...prov, source: 'not a url' } }).success, false);
   assert.equal(NodeFrontmatterSchema.safeParse({ title: 'Step', provenance: { ...prov, verified_on: '25-12-2026' } }).success, false);
 });
+
+test('quick facts need a label and value and allow at most 12 rows', async () => {
+  const { QuickFactsFileSchema } = await import('../src/lib/schema.ts');
+  const row = { label: 'Conducting body', value: '**Example Agency**' };
+  assert.equal(QuickFactsFileSchema.safeParse([row]).success, true);
+  assert.equal(QuickFactsFileSchema.safeParse([]).success, false);
+  assert.equal(QuickFactsFileSchema.safeParse([{ label: '', value: 'x' }]).success, false);
+  assert.equal(QuickFactsFileSchema.safeParse(Array(13).fill(row)).success, false);
+});
